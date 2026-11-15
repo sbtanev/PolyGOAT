@@ -1,5 +1,5 @@
 {
- "version": "1.0.0",
+ "version": "1.1.0",
  "language": {
   "code": "es",
   "name": {
@@ -1197,6 +1197,443 @@
     "fr": "le boulot"
    },
    "frequencyRank": 131
+  },
+  {
+   "id": "es-que-hora-es",
+   "text": "¿qué hora es?",
+   "kind": "phrase",
+   "translations": {
+    "en": "what time is it?",
+    "bg": "колко е часът?",
+    "de": "wie spät ist es?",
+    "fr": "quelle heure est-il ?"
+   },
+   "translationStatus": {
+    "en": "auto",
+    "bg": "auto",
+    "de": "auto",
+    "fr": "auto"
+   }
+  },
+  {
+   "id": "es-es-la-una",
+   "text": "es la una",
+   "kind": "phrase",
+   "translations": {
+    "en": "it's one o'clock",
+    "bg": "часът е един",
+    "de": "es ist ein Uhr",
+    "fr": "il est une heure"
+   },
+   "translationStatus": {
+    "en": "auto",
+    "bg": "auto",
+    "de": "auto",
+    "fr": "auto"
+   }
+  },
+  {
+   "id": "es-son-las-tres-y-media",
+   "text": "son las tres y media",
+   "kind": "sentence",
+   "translations": {
+    "en": "it's half past three",
+    "bg": "часът е три и половина",
+    "de": "es ist halb vier",
+    "fr": "il est trois heures et demie"
+   },
+   "translationStatus": {
+    "en": "auto",
+    "bg": "auto",
+    "de": "auto",
+    "fr": "auto"
+   }
+  },
+  {
+   "id": "es-a-que-hora",
+   "text": "¿a qué hora?",
+   "kind": "phrase",
+   "translations": {
+    "en": "at what time?",
+    "bg": "в колко часа?",
+    "de": "um wie viel Uhr?",
+    "fr": "à quelle heure ?"
+   },
+   "translationStatus": {
+    "en": "auto",
+    "bg": "auto",
+    "de": "auto",
+    "fr": "auto"
+   }
+  },
+  {
+   "id": "es-hoy",
+   "text": "hoy",
+   "kind": "word",
+   "translations": {
+    "en": "today",
+    "bg": "днес",
+    "de": "heute",
+    "fr": "aujourd'hui"
+   },
+   "translationStatus": {
+    "en": "auto",
+    "bg": "auto",
+    "de": "auto",
+    "fr": "auto"
+   }
+  },
+  {
+   "id": "es-manana",
+   "text": "mañana",
+   "kind": "word",
+   "translations": {
+    "en": "tomorrow",
+    "bg": "утре",
+    "de": "morgen",
+    "fr": "demain"
+   },
+   "translationStatus": {
+    "en": "auto",
+    "bg": "auto",
+    "de": "auto",
+    "fr": "auto"
+   },
+   "notes": {
+    "en": "With an article, “la mañana” means “the morning”: mañana por la mañana = tomorrow morning.",
+    "bg": "С член „la mañana“ значи „сутринта“: mañana por la mañana = утре сутринта.",
+    "de": "Mit Artikel heißt „la mañana“ „der Morgen“: mañana por la mañana = morgen früh.",
+    "fr": "Avec l'article, « la mañana » veut dire « le matin » : mañana por la mañana = demain matin."
+   }
+  },
+  {
+   "id": "es-quedamos",
+   "text": "¿quedamos?",
+   "kind": "phrase",
+   "translations": {
+    "en": "shall we meet up?",
+    "bg": "да се видим ли?",
+    "de": "treffen wir uns?",
+    "fr": "on se voit ?"
+   },
+   "translationStatus": {
+    "en": "auto",
+    "bg": "auto",
+    "de": "auto",
+    "fr": "auto"
+   },
+   "native": "¿quedamos?",
+   "slang": {
+    "es-ES": "¿quedamos?",
+    "es-MX": "¿nos vemos?",
+    "es-AR": "¿nos juntamos?",
+    "es-CO": "¿cuadramos algo?"
+   },
+   "notes": {
+    "en": "“Quedar” = to arrange to meet. “Quedamos a las ocho” = let's meet at eight.",
+    "bg": "„Quedar“ = уговарям среща. „Quedamos a las ocho“ = виждаме се в осем.",
+    "de": "„Quedar“ = sich verabreden. „Quedamos a las ocho“ = wir treffen uns um acht.",
+    "fr": "« Quedar » = se donner rendez-vous. « Quedamos a las ocho » = on se retrouve à huit heures."
+   }
+  },
+  {
+   "id": "es-te-viene-bien",
+   "text": "¿te viene bien a las ocho?",
+   "kind": "sentence",
+   "translations": {
+    "en": "does eight o'clock work for you?",
+    "bg": "удобно ли ти е в осем?",
+    "de": "passt dir acht Uhr?",
+    "fr": "ça te va à huit heures ?"
+   },
+   "translationStatus": {
+    "en": "auto",
+    "bg": "auto",
+    "de": "auto",
+    "fr": "auto"
+   },
+   "slang": {
+    "es-MX": "¿te late a las ocho?"
+   }
+  },
+  {
+   "id": "es-no-puedo",
+   "text": "no puedo, lo siento",
+   "kind": "sentence",
+   "translations": {
+    "en": "I can't, sorry",
+    "bg": "не мога, съжалявам",
+    "de": "ich kann nicht, tut mir leid",
+    "fr": "je ne peux pas, désolé(e)"
+   },
+   "translationStatus": {
+    "en": "auto",
+    "bg": "auto",
+    "de": "auto",
+    "fr": "auto"
+   }
+  },
+  {
+   "id": "es-hecho",
+   "text": "¡hecho!",
+   "kind": "word",
+   "translations": {
+    "en": "deal! / done!",
+    "bg": "дадено!",
+    "de": "abgemacht!",
+    "fr": "marché conclu !"
+   },
+   "translationStatus": {
+    "en": "auto",
+    "bg": "auto",
+    "de": "auto",
+    "fr": "auto"
+   },
+   "slang": {
+    "es-ES": "¡hecho! / ¡vale!",
+    "es-MX": "¡va!",
+    "es-AR": "¡dale!",
+    "es-CO": "¡listo!"
+   }
+  },
+  {
+   "id": "es-me-gusta",
+   "text": "me gusta",
+   "kind": "phrase",
+   "translations": {
+    "en": "I like (one thing / doing)",
+    "bg": "харесва ми",
+    "de": "ich mag / es gefällt mir",
+    "fr": "j'aime"
+   },
+   "translationStatus": {
+    "en": "auto",
+    "bg": "auto",
+    "de": "auto",
+    "fr": "auto"
+   }
+  },
+  {
+   "id": "es-me-gustan",
+   "text": "me gustan",
+   "kind": "phrase",
+   "translations": {
+    "en": "I like (several things)",
+    "bg": "харесват ми",
+    "de": "ich mag (mehrere Dinge)",
+    "fr": "j'aime (plusieurs choses)"
+   },
+   "translationStatus": {
+    "en": "auto",
+    "bg": "auto",
+    "de": "auto",
+    "fr": "auto"
+   }
+  },
+  {
+   "id": "es-no-me-gusta",
+   "text": "no me gusta",
+   "kind": "phrase",
+   "translations": {
+    "en": "I don't like",
+    "bg": "не ми харесва",
+    "de": "ich mag nicht / es gefällt mir nicht",
+    "fr": "je n'aime pas"
+   },
+   "translationStatus": {
+    "en": "auto",
+    "bg": "auto",
+    "de": "auto",
+    "fr": "auto"
+   }
+  },
+  {
+   "id": "es-te-gusta",
+   "text": "¿te gusta…?",
+   "kind": "phrase",
+   "translations": {
+    "en": "do you like…?",
+    "bg": "харесва ли ти…?",
+    "de": "magst du…?",
+    "fr": "tu aimes… ?"
+   },
+   "translationStatus": {
+    "en": "auto",
+    "bg": "auto",
+    "de": "auto",
+    "fr": "auto"
+   }
+  },
+  {
+   "id": "es-me-encanta",
+   "text": "me encanta",
+   "kind": "phrase",
+   "translations": {
+    "en": "I love (it)",
+    "bg": "много ми харесва / обожавам",
+    "de": "ich liebe es",
+    "fr": "j'adore"
+   },
+   "translationStatus": {
+    "en": "auto",
+    "bg": "auto",
+    "de": "auto",
+    "fr": "auto"
+   }
+  },
+  {
+   "id": "es-a-mi-tambien",
+   "text": "a mí también",
+   "kind": "phrase",
+   "translations": {
+    "en": "me too",
+    "bg": "и на мен",
+    "de": "ich auch",
+    "fr": "moi aussi"
+   },
+   "translationStatus": {
+    "en": "auto",
+    "bg": "auto",
+    "de": "auto",
+    "fr": "auto"
+   }
+  },
+  {
+   "id": "es-a-mi-tampoco",
+   "text": "a mí tampoco",
+   "kind": "phrase",
+   "translations": {
+    "en": "me neither",
+    "bg": "и на мен не",
+    "de": "ich auch nicht",
+    "fr": "moi non plus"
+   },
+   "translationStatus": {
+    "en": "auto",
+    "bg": "auto",
+    "de": "auto",
+    "fr": "auto"
+   }
+  },
+  {
+   "id": "es-la-musica",
+   "text": "la música",
+   "kind": "word",
+   "translations": {
+    "en": "music",
+    "bg": "музиката",
+    "de": "die Musik",
+    "fr": "la musique"
+   },
+   "translationStatus": {
+    "en": "auto",
+    "bg": "auto",
+    "de": "auto",
+    "fr": "auto"
+   }
+  },
+  {
+   "id": "es-el-futbol",
+   "text": "el fútbol",
+   "kind": "word",
+   "translations": {
+    "en": "football (soccer)",
+    "bg": "футболът",
+    "de": "der Fußball",
+    "fr": "le football"
+   },
+   "translationStatus": {
+    "en": "auto",
+    "bg": "auto",
+    "de": "auto",
+    "fr": "auto"
+   }
+  },
+  {
+   "id": "es-me-mola",
+   "text": "¡me mola!",
+   "kind": "phrase",
+   "translations": {
+    "en": "I love it! / that's cool! (Spain, slang)",
+    "bg": "кефи ме! (испански жаргон)",
+    "de": "find ich cool! (Spanien, Slang)",
+    "fr": "ça me plaît trop ! (Espagne, argot)"
+   },
+   "translationStatus": {
+    "en": "auto",
+    "bg": "auto",
+    "de": "auto",
+    "fr": "auto"
+   },
+   "slang": {
+    "es-ES": "¡me mola!",
+    "es-MX": "¡me late!",
+    "es-AR": "¡me copa!",
+    "es-CO": "¡qué bacano!"
+   }
+  },
+  {
+   "id": "es-que-chevere",
+   "text": "¡qué chévere!",
+   "kind": "phrase",
+   "translations": {
+    "en": "how cool! (Colombia, Venezuela)",
+    "bg": "страхотно! (Колумбия, Венецуела)",
+    "de": "wie toll! (Kolumbien, Venezuela)",
+    "fr": "trop bien ! (Colombie, Venezuela)"
+   },
+   "translationStatus": {
+    "en": "auto",
+    "bg": "auto",
+    "de": "auto",
+    "fr": "auto"
+   }
+  },
+  {
+   "id": "es-parce",
+   "text": "parce",
+   "kind": "word",
+   "translations": {
+    "en": "buddy / mate (Colombia)",
+    "bg": "приятел / брато (Колумбия)",
+    "de": "Kumpel (Kolumbien)",
+    "fr": "pote (Colombie)"
+   },
+   "translationStatus": {
+    "en": "auto",
+    "bg": "auto",
+    "de": "auto",
+    "fr": "auto"
+   },
+   "notes": {
+    "en": "Short for “parcero”. Very informal: use it with friends only.",
+    "bg": "Съкратено от „parcero“. Много неформално: само с приятели.",
+    "de": "Kurz für „parcero“. Sehr locker: nur unter Freunden.",
+    "fr": "Abréviation de « parcero ». Très familier : seulement entre amis."
+   }
+  },
+  {
+   "id": "es-un-tinto",
+   "text": "un tinto",
+   "kind": "phrase",
+   "translations": {
+    "en": "a small black coffee (Colombia)",
+    "bg": "малко черно кафе (Колумбия)",
+    "de": "ein kleiner schwarzer Kaffee (Kolumbien)",
+    "fr": "un petit café noir (Colombie)"
+   },
+   "translationStatus": {
+    "en": "auto",
+    "bg": "auto",
+    "de": "auto",
+    "fr": "auto"
+   },
+   "notes": {
+    "en": "Careful: in Spain “un tinto” is a glass of red wine!",
+    "bg": "Внимание: в Испания „un tinto“ е чаша червено вино!",
+    "de": "Vorsicht: In Spanien ist „un tinto“ ein Glas Rotwein!",
+    "fr": "Attention : en Espagne, « un tinto » est un verre de vin rouge !"
+   }
   }
  ],
  "grammarNotes": [
@@ -1242,6 +1679,38 @@
     "bg": "За *къде се намира* нещо испанският използва **estar**, не *ser*:\n\n- **¿Dónde está** el baño? = Къде е тоалетната?\n- La estación **está** cerca. = Гарата е близо.\n\n*ser* = какво е нещо; *estar* = къде е / как е.",
     "de": "Für *wo etwas ist* benutzt man **estar**, nicht *ser*:\n\n- **¿Dónde está** el baño? = Wo ist die Toilette?\n- La estación **está** cerca. = Der Bahnhof ist in der Nähe.\n\n*ser* = was etwas ist; *estar* = wo / wie es ist.",
     "fr": "Pour dire *où* se trouve quelque chose, on utilise **estar**, pas *ser* :\n\n- **¿Dónde está** el baño? = Où sont les toilettes ?\n- La estación **está** cerca. = La gare est près.\n\n*ser* = ce qu'est une chose ; *estar* = où / comment elle est."
+   }
+  },
+  {
+   "id": "es-g-la-hora",
+   "level": "A1",
+   "title": {
+    "en": "¿Qué hora es? – telling the time",
+    "bg": "¿Qué hora es? – как казваме часа",
+    "de": "¿Qué hora es? – die Uhrzeit",
+    "fr": "¿Qué hora es ? – dire l'heure"
+   },
+   "body": {
+    "en": "Use **ser** with the time and the article *la / las* (because *hora* is feminine):\n\n- **Es la** una. = It's one o'clock. (singular: only one!)\n- **Son las** dos / tres / diez. = It's two / three / ten.\n- y **media** = half past · y **cuarto** = quarter past · menos **cuarto** = quarter to\n\nFor appointments use **a las**: Quedamos **a las** ocho. = Let's meet at eight.",
+    "bg": "С часа се използва **ser** и членът *la / las* (защото *hora* е от женски род):\n\n- **Es la** una. = Часът е един. (единствено число: само един!)\n- **Son las** dos / tres / diez. = Часът е два / три / десет.\n- y **media** = и половина · y **cuarto** = и четвърт · menos **cuarto** = без четвърт\n\nЗа уговорки се казва **a las**: Quedamos **a las** ocho. = Виждаме се в осем.",
+    "de": "Bei der Uhrzeit benutzt man **ser** und den Artikel *la / las* (denn *hora* ist weiblich):\n\n- **Es la** una. = Es ist ein Uhr. (Singular: nur eins!)\n- **Son las** dos / tres / diez. = Es ist zwei / drei / zehn.\n- y **media** = halb (nach) · y **cuarto** = Viertel nach · menos **cuarto** = Viertel vor\n\nFür Verabredungen sagt man **a las**: Quedamos **a las** ocho. = Wir treffen uns um acht.",
+    "fr": "Pour l'heure on utilise **ser** et l'article *la / las* (car *hora* est féminin) :\n\n- **Es la** una. = Il est une heure. (singulier : une seule !)\n- **Son las** dos / tres / diez. = Il est deux / trois / dix heures.\n- y **media** = et demie · y **cuarto** = et quart · menos **cuarto** = moins le quart\n\nPour un rendez-vous on dit **a las** : Quedamos **a las** ocho. = On se retrouve à huit heures."
+   }
+  },
+  {
+   "id": "es-g-gustar",
+   "level": "A1",
+   "title": {
+    "en": "Me gusta – liking works “backwards”",
+    "bg": "Me gusta – точно като „харесва ми“",
+    "de": "Me gusta – „es gefällt mir“",
+    "fr": "Me gusta – « ça me plaît »"
+   },
+   "body": {
+    "en": "In Spanish the thing you like is the subject, like in “it pleases me”:\n\n- **Me gusta** el café. = I like coffee. (one thing)\n- **Me gusta** bailar. = I like dancing. (a verb)\n- **Me gustan** las tapas. = I like tapas. (plural → gust**an**)\n\nAsk with **¿Te gusta…?** Agree with **a mí también** (me too) or, after a negative, **a mí tampoco** (me neither).",
+    "bg": "Точно като в българския: харесваното нещо е подлогът.\n\n- **Me gusta** el café. = Харесва ми кафето. (едно нещо)\n- **Me gusta** bailar. = Харесва ми да танцувам. (глагол)\n- **Me gustan** las tapas. = Харесват ми тапасите. (множествено число → gust**an**)\n\nПиташ с **¿Te gusta…?** Съгласяваш се с **a mí también** (и на мен) или след отрицание с **a mí tampoco** (и на мен не).",
+    "de": "Im Spanischen ist das, was man mag, das Subjekt, wie bei „es gefällt mir“:\n\n- **Me gusta** el café. = Ich mag Kaffee. (eine Sache)\n- **Me gusta** bailar. = Ich tanze gern. (ein Verb)\n- **Me gustan** las tapas. = Ich mag Tapas. (Plural → gust**an**)\n\nFragen mit **¿Te gusta…?** Zustimmen mit **a mí también** (ich auch) oder nach einer Verneinung mit **a mí tampoco** (ich auch nicht).",
+    "fr": "En espagnol, la chose aimée est le sujet, comme dans « ça me plaît » :\n\n- **Me gusta** el café. = J'aime le café. (une chose)\n- **Me gusta** bailar. = J'aime danser. (un verbe)\n- **Me gustan** las tapas. = J'aime les tapas. (pluriel → gust**an**)\n\nOn demande avec **¿Te gusta…?** On approuve avec **a mí también** (moi aussi) ou, après une négation, **a mí tampoco** (moi non plus)."
    }
   }
  ],
@@ -1300,6 +1769,21 @@
     "bg": "Мексиканците са много учтиви: „¿mande?“ вместо „¿qué?“ и много умалителни: „un cafecito“, „ahorita“.",
     "de": "Mexikaner sind sehr höflich: „¿mande?“ statt „¿qué?“ und viele Verkleinerungen: „un cafecito“, „ahorita“.",
     "fr": "Les Mexicains sont très polis : « ¿mande? » au lieu de « ¿qué? », et beaucoup de diminutifs : « un cafecito », « ahorita »."
+   }
+  },
+  {
+   "id": "es-c-colombia",
+   "title": {
+    "en": "“¿Me regala…?” – Colombian politeness",
+    "bg": "„¿Me regala…?“ – колумбийска учтивост",
+    "de": "„¿Me regala…?“ – kolumbianische Höflichkeit",
+    "fr": "« ¿Me regala…? » – la politesse colombienne"
+   },
+   "body": {
+    "en": "In a Bogotá café you'll hear “¿me regala un tinto?” – literally “will you gift me a coffee?”. It just means “can I have…”, and of course you still pay. Many people in Bogotá also say *usted* to friends and even family, so don't be surprised if your new “parce” uses it with you.",
+    "bg": "В кафене в Богота ще чуеш „¿me regala un tinto?“ – буквално „ще ми подарите ли едно кафе?“. Това просто значи „може ли…“, и разбира се плащаш. Много хора в Богота говорят на *usted* дори на приятели и роднини, така че не се учудвай, ако новият ти „parce“ ти говори на „Вие“.",
+    "de": "In einem Café in Bogotá hörst du „¿me regala un tinto?“ – wörtlich „schenken Sie mir einen Kaffee?“. Es heißt einfach „ich hätte gern…“, und bezahlen musst du natürlich trotzdem. Viele Menschen in Bogotá siezen sogar Freunde und Familie – wundere dich also nicht, wenn dein neuer „parce“ dich mit *usted* anspricht.",
+    "fr": "Dans un café de Bogotá, tu entendras « ¿me regala un tinto? » – littéralement « vous m'offrez un café ? ». Cela veut juste dire « je voudrais… », et bien sûr on paie. Beaucoup de gens à Bogotá vouvoient (*usted*) même leurs amis et leur famille : ne sois pas surpris si ton nouveau « parce » te vouvoie."
    }
   }
  ],
@@ -1754,6 +2238,279 @@
      ]
     }
    ]
+  },
+  {
+   "id": "es-a1-07",
+   "level": "A1",
+   "section": "core",
+   "title": {
+    "en": "¿Quedamos? – Making plans",
+    "bg": "¿Quedamos? – Уговаряне на среща",
+    "de": "¿Quedamos? – Sich verabreden",
+    "fr": "¿Quedamos ? – Se donner rendez-vous"
+   },
+   "description": {
+    "en": "Tell the time and arrange to meet friends",
+    "bg": "Кажи колко е часът и си уговори среща с приятели",
+    "de": "Die Uhrzeit sagen und sich mit Freunden verabreden",
+    "fr": "Dire l'heure et donner rendez-vous à des amis"
+   },
+   "items": [
+    "es-que-hora-es",
+    "es-es-la-una",
+    "es-son-las-tres-y-media",
+    "es-a-que-hora",
+    "es-hoy",
+    "es-manana",
+    "es-quedamos",
+    "es-te-viene-bien",
+    "es-no-puedo",
+    "es-hecho"
+   ],
+   "grammar": [
+    "es-g-la-hora"
+   ],
+   "exercises": [
+    {
+     "type": "fill_blank",
+     "prompt": "___ las cuatro.",
+     "answer": "Son",
+     "options": [
+      "Son",
+      "Es",
+      "Está"
+     ],
+     "itemId": "es-son-las-tres-y-media",
+     "explanation": {
+      "en": "More than one o'clock → plural: son las…",
+      "bg": "Повече от един часа → множествено число: son las…",
+      "de": "Mehr als ein Uhr → Plural: son las…",
+      "fr": "Plus d'une heure → pluriel : son las…"
+     }
+    },
+    {
+     "type": "fill_blank",
+     "prompt": "Es ___ una y media.",
+     "answer": "la",
+     "options": [
+      "la",
+      "las",
+      "el"
+     ],
+     "itemId": "es-es-la-una",
+     "explanation": {
+      "en": "“Hora” is feminine and “una” is singular → la.",
+      "bg": "„Hora“ е от женски род, а „una“ е единствено число → la.",
+      "de": "„Hora“ ist weiblich und „una“ ist Singular → la.",
+      "fr": "« Hora » est féminin et « una » est au singulier → la."
+     }
+    },
+    {
+     "type": "choose",
+     "prompt": {
+      "en": "Your friend texts “¿Quedamos mañana?”. What does she want?",
+      "bg": "Приятелка ти пише „¿Quedamos mañana?“. Какво иска?",
+      "de": "Deine Freundin schreibt „¿Quedamos mañana?“. Was möchte sie?",
+      "fr": "Ton amie t'écrit « ¿Quedamos mañana? ». Que veut-elle ?"
+     },
+     "options": [
+      {
+       "en": "To meet tomorrow",
+       "bg": "Да се видите утре",
+       "de": "Sich morgen treffen",
+       "fr": "Se voir demain"
+      },
+      {
+       "en": "To stay at home today",
+       "bg": "Да си стои вкъщи днес",
+       "de": "Heute zu Hause bleiben",
+       "fr": "Rester à la maison aujourd'hui"
+      },
+      {
+       "en": "To know the time",
+       "bg": "Да разбере колко е часът",
+       "de": "Die Uhrzeit wissen",
+       "fr": "Savoir l'heure"
+      }
+     ],
+     "answer": {
+      "en": "To meet tomorrow",
+      "bg": "Да се видите утре",
+      "de": "Sich morgen treffen",
+      "fr": "Se voir demain"
+     },
+     "itemId": "es-quedamos"
+    },
+    {
+     "type": "choose",
+     "prompt": {
+      "en": "An Argentinian friend answers your plan with “¡Dale!”. That means…",
+      "bg": "Приятел от Аржентина отговаря на предложението ти с „¡Dale!“. Това значи…",
+      "de": "Ein argentinischer Freund antwortet auf deinen Vorschlag mit „¡Dale!“. Das heißt…",
+      "fr": "Un ami argentin répond à ta proposition par « ¡Dale! ». Cela veut dire…"
+     },
+     "options": [
+      {
+       "en": "OK, deal!",
+       "bg": "Добре, дадено!",
+       "de": "Okay, abgemacht!",
+       "fr": "OK, ça marche !"
+      },
+      {
+       "en": "No way!",
+       "bg": "Няма начин!",
+       "de": "Auf keinen Fall!",
+       "fr": "Pas question !"
+      },
+      {
+       "en": "Hit him!",
+       "bg": "Удари го!",
+       "de": "Schlag ihn!",
+       "fr": "Frappe-le !"
+      }
+     ],
+     "answer": {
+      "en": "OK, deal!",
+      "bg": "Добре, дадено!",
+      "de": "Okay, abgemacht!",
+      "fr": "OK, ça marche !"
+     },
+     "itemId": "es-hecho",
+     "explanation": {
+      "en": "“¡Dale!” is Argentina's all-purpose “yes, let's do it”. In Spain you'd say “¡vale!” or “¡hecho!”.",
+      "bg": "„¡Dale!“ е универсалното аржентинско „да, хайде“. В Испания казват „¡vale!“ или „¡hecho!“.",
+      "de": "„¡Dale!“ ist das argentinische Allzweck-„ja, machen wir“. In Spanien sagt man „¡vale!“ oder „¡hecho!“.",
+      "fr": "« ¡Dale! » est le « oui, on y va » argentin à tout faire. En Espagne on dit « ¡vale! » ou « ¡hecho! »."
+     }
+    },
+    {
+     "type": "order_words",
+     "sentence": "quedamos mañana a las nueve",
+     "translation": {
+      "en": "let's meet tomorrow at nine",
+      "bg": "виждаме се утре в девет",
+      "de": "wir treffen uns morgen um neun",
+      "fr": "on se voit demain à neuf heures"
+     }
+    }
+   ]
+  },
+  {
+   "id": "es-a1-08",
+   "level": "A1",
+   "section": "core",
+   "title": {
+    "en": "Me gusta – Likes and dislikes",
+    "bg": "Me gusta – Какво харесваш",
+    "de": "Me gusta – Vorlieben",
+    "fr": "Me gusta – Ce que tu aimes"
+   },
+   "description": {
+    "en": "Say what you like, agree and disagree in small talk",
+    "bg": "Кажи какво харесваш, съгласи се или не в непринуден разговор",
+    "de": "Sagen, was du magst, und im Smalltalk zustimmen oder widersprechen",
+    "fr": "Dire ce que tu aimes, être d'accord ou non dans une conversation"
+   },
+   "items": [
+    "es-me-gusta",
+    "es-me-gustan",
+    "es-no-me-gusta",
+    "es-te-gusta",
+    "es-me-encanta",
+    "es-a-mi-tambien",
+    "es-a-mi-tampoco",
+    "es-la-musica",
+    "es-el-futbol",
+    "es-me-mola"
+   ],
+   "grammar": [
+    "es-g-gustar"
+   ],
+   "exercises": [
+    {
+     "type": "fill_blank",
+     "prompt": "Me ___ las tapas.",
+     "answer": "gustan",
+     "options": [
+      "gustan",
+      "gusta",
+      "gusto"
+     ],
+     "itemId": "es-me-gustan",
+     "explanation": {
+      "en": "“Las tapas” is plural → gustan.",
+      "bg": "„Las tapas“ е множествено число → gustan.",
+      "de": "„Las tapas“ ist Plural → gustan.",
+      "fr": "« Las tapas » est au pluriel → gustan."
+     }
+    },
+    {
+     "type": "fill_blank",
+     "prompt": "—No me gusta el fútbol. —A mí ___.",
+     "answer": "tampoco",
+     "options": [
+      "tampoco",
+      "también",
+      "gusta"
+     ],
+     "itemId": "es-a-mi-tampoco",
+     "explanation": {
+      "en": "Agreeing with a negative sentence → tampoco.",
+      "bg": "Съгласие с отрицателно изречение → tampoco.",
+      "de": "Zustimmung zu einem verneinten Satz → tampoco.",
+      "fr": "Être d'accord avec une phrase négative → tampoco."
+     }
+    },
+    {
+     "type": "choose",
+     "prompt": {
+      "en": "A friend in Madrid would say “I love it!” casually like this:",
+      "bg": "Приятел в Мадрид би казал небрежно „Кефи ме!“ така:",
+      "de": "Ein Freund in Madrid sagt locker „Find ich cool!“ so:",
+      "fr": "Un ami à Madrid dirait « Ça me plaît trop ! » comme ça :"
+     },
+     "options": [
+      "¡Me mola!",
+      "¡Me late!",
+      "¡Me copa!"
+     ],
+     "answer": "¡Me mola!",
+     "itemId": "es-me-mola",
+     "explanation": {
+      "en": "“¡Me late!” is Mexican and “¡Me copa!” Argentinian.",
+      "bg": "„¡Me late!“ е мексиканско, а „¡Me copa!“ – аржентинско.",
+      "de": "„¡Me late!“ ist mexikanisch, „¡Me copa!“ argentinisch.",
+      "fr": "« ¡Me late! » est mexicain et « ¡Me copa! » argentin."
+     }
+    },
+    {
+     "type": "fill_blank",
+     "prompt": "¿Te ___ bailar?",
+     "answer": "gusta",
+     "options": [
+      "gusta",
+      "gustan",
+      "gustas"
+     ],
+     "itemId": "es-te-gusta",
+     "explanation": {
+      "en": "A verb (bailar) counts as singular → gusta.",
+      "bg": "Глагол (bailar) се брои като единствено число → gusta.",
+      "de": "Ein Verb (bailar) zählt als Singular → gusta.",
+      "fr": "Un verbe (bailar) compte comme un singulier → gusta."
+     }
+    },
+    {
+     "type": "order_words",
+     "sentence": "me encanta la música latina",
+     "translation": {
+      "en": "I love Latin music",
+      "bg": "обожавам латино музика",
+      "de": "ich liebe Latino-Musik",
+      "fr": "j'adore la musique latino"
+     }
+    }
+   ]
   }
  ],
  "phrasePacks": [
@@ -2115,6 +2872,190 @@
       "bg": "Няма защо. Всичко хубаво!",
       "de": "Gern geschehen. Alles Gute!",
       "fr": "De rien. Bonne continuation !"
+     }
+    }
+   ]
+  },
+  {
+   "id": "es-d-bogota",
+   "level": "A1",
+   "icon": "☕",
+   "title": {
+    "en": "Plans in Bogotá",
+    "bg": "Планове в Богота",
+    "de": "Pläne in Bogotá",
+    "fr": "Des projets à Bogotá"
+   },
+   "situation": {
+    "en": "Your friend Camila calls to make plans for Saturday.",
+    "bg": "Приятелката ти Камила се обажда, за да се уговорите за събота.",
+    "de": "Deine Freundin Camila ruft an, um etwas für Samstag auszumachen.",
+    "fr": "Ton amie Camila t'appelle pour organiser samedi."
+   },
+   "speakers": {
+    "camila": {
+     "name": "Camila",
+     "accessory": "sombrero"
+    },
+    "you": {
+     "name": "Tú",
+     "accessory": "sombrero"
+    }
+   },
+   "lines": [
+    {
+     "speaker": "camila",
+     "text": "¡Quiubo, parce! ¿Cuadramos algo para el sábado?",
+     "translations": {
+      "en": "Hey, buddy! Shall we plan something for Saturday?",
+      "bg": "Здрасти, приятел! Да си уговорим ли нещо за събота?",
+      "de": "Hey, Kumpel! Machen wir was für Samstag aus?",
+      "fr": "Salut, mon pote ! On organise quelque chose pour samedi ?"
+     }
+    },
+    {
+     "speaker": "you",
+     "text": "",
+     "translations": {},
+     "choices": [
+      {
+       "text": "¡Sí, claro! ¿A qué hora?",
+       "correct": true,
+       "translations": {
+        "en": "Yes, of course! At what time?",
+        "bg": "Да, разбира се! В колко часа?",
+        "de": "Ja, klar! Um wie viel Uhr?",
+        "fr": "Oui, bien sûr ! À quelle heure ?"
+       }
+      },
+      {
+       "text": "Soy de Bulgaria.",
+       "correct": false,
+       "translations": {
+        "en": "I'm from Bulgaria.",
+        "bg": "От България съм.",
+        "de": "Ich komme aus Bulgarien.",
+        "fr": "Je viens de Bulgarie."
+       },
+       "feedback": {
+        "en": "She already knows where you're from – she wants to make plans!",
+        "bg": "Тя вече знае откъде си – иска да се уговорите!",
+        "de": "Sie weiß schon, woher du kommst – sie will etwas ausmachen!",
+        "fr": "Elle sait déjà d'où tu viens – elle veut organiser une sortie !"
+       }
+      }
+     ]
+    },
+    {
+     "speaker": "camila",
+     "text": "¿Te viene bien a las cuatro? Hay un concierto en el parque.",
+     "translations": {
+      "en": "Does four o'clock work for you? There's a concert in the park.",
+      "bg": "Удобно ли ти е в четири? Има концерт в парка.",
+      "de": "Passt dir vier Uhr? Im Park gibt es ein Konzert.",
+      "fr": "Ça te va à quatre heures ? Il y a un concert dans le parc."
+     }
+    },
+    {
+     "speaker": "you",
+     "text": "",
+     "translations": {},
+     "choices": [
+      {
+       "text": "¡Qué chévere! Me encanta la música.",
+       "correct": true,
+       "translations": {
+        "en": "How cool! I love music.",
+        "bg": "Страхотно! Обожавам музиката.",
+        "de": "Wie toll! Ich liebe Musik.",
+        "fr": "Trop bien ! J'adore la musique."
+       }
+      },
+      {
+       "text": "A mí tampoco.",
+       "correct": false,
+       "translations": {
+        "en": "Me neither.",
+        "bg": "И на мен не.",
+        "de": "Ich auch nicht.",
+        "fr": "Moi non plus."
+       },
+       "feedback": {
+        "en": "“Tampoco” answers a negative sentence – but Camila made a nice suggestion!",
+        "bg": "„Tampoco“ е отговор на отрицателно изречение – а Камила ти предлага нещо хубаво!",
+        "de": "„Tampoco“ antwortet auf einen verneinten Satz – Camila hat aber etwas Nettes vorgeschlagen!",
+        "fr": "« Tampoco » répond à une phrase négative – or Camila te propose quelque chose de sympa !"
+       }
+      },
+      {
+       "text": "No me gustan las tapas.",
+       "correct": false,
+       "translations": {
+        "en": "I don't like tapas.",
+        "bg": "Не обичам тапас.",
+        "de": "Ich mag keine Tapas.",
+        "fr": "Je n'aime pas les tapas."
+       },
+       "feedback": {
+        "en": "Nobody mentioned tapas – she's talking about a concert.",
+        "bg": "Никой не спомена тапас – тя говори за концерт.",
+        "de": "Niemand hat Tapas erwähnt – es geht um ein Konzert.",
+        "fr": "Personne n'a parlé de tapas – elle parle d'un concert."
+       }
+      }
+     ]
+    },
+    {
+     "speaker": "camila",
+     "text": "¡Listo! ¿Y tomamos un tinto antes, a las tres y media?",
+     "translations": {
+      "en": "Great! And shall we have a coffee before, at half past three?",
+      "bg": "Чудесно! А да пием ли по едно кафе преди това, в три и половина?",
+      "de": "Super! Und trinken wir vorher einen Kaffee, um halb vier?",
+      "fr": "Parfait ! Et on prend un café avant, à trois heures et demie ?"
+     }
+    },
+    {
+     "speaker": "you",
+     "text": "",
+     "translations": {},
+     "choices": [
+      {
+       "text": "¡Hecho! Nos vemos a las tres y media.",
+       "correct": true,
+       "translations": {
+        "en": "Deal! See you at half past three.",
+        "bg": "Дадено! Виждаме се в три и половина.",
+        "de": "Abgemacht! Bis halb vier.",
+        "fr": "Marché conclu ! À trois heures et demie."
+       }
+      },
+      {
+       "text": "Son las tres y media.",
+       "correct": false,
+       "translations": {
+        "en": "It's half past three.",
+        "bg": "Часът е три и половина.",
+        "de": "Es ist halb vier.",
+        "fr": "Il est trois heures et demie."
+       },
+       "feedback": {
+        "en": "That tells her the time right now – confirm the plan instead!",
+        "bg": "Така ѝ казваш колко е часът сега – по-добре потвърди уговорката!",
+        "de": "Damit sagst du die aktuelle Uhrzeit – bestätige lieber die Verabredung!",
+        "fr": "Là, tu lui donnes l'heure actuelle – confirme plutôt le rendez-vous !"
+       }
+      }
+     ]
+    },
+    {
+     "speaker": "camila",
+     "text": "¡Bacano! Chao, parce.",
+     "translations": {
+      "en": "Awesome! Bye, buddy.",
+      "bg": "Супер! Чао, приятел.",
+      "de": "Super! Tschüss, Kumpel.",
+      "fr": "Génial ! Salut, mon pote."
      }
     }
    ]
@@ -2596,6 +3537,27 @@
    ],
    "cultureNote": "es-c-vos",
    "reading": "es-r-baires"
+  },
+  {
+   "id": "es-p-bogota",
+   "section": "core",
+   "name": "Bogotá",
+   "country": "Colombia",
+   "lat": 4.71,
+   "lng": -74.07,
+   "unlockAfterLesson": "es-a1-08",
+   "description": {
+    "en": "Colombia's capital, 2,600 m up in the Andes – famous for its polite, clear Spanish.",
+    "bg": "Столицата на Колумбия, на 2600 м височина в Андите – известна с учтивия си и ясен испански.",
+    "de": "Kolumbiens Hauptstadt, 2600 m hoch in den Anden – bekannt für ihr höfliches, klares Spanisch.",
+    "fr": "La capitale de la Colombie, à 2 600 m dans les Andes – réputée pour son espagnol poli et clair."
+   },
+   "localItems": [
+    "es-que-chevere",
+    "es-parce",
+    "es-un-tinto"
+   ],
+   "cultureNote": "es-c-colombia"
   }
  ]
 }

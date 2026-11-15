@@ -1,5 +1,5 @@
 {
- "version": "1.0.0",
+ "version": "1.1.0",
  "language": {
   "code": "fr",
   "name": {
@@ -1172,6 +1172,372 @@
     "es": "¡de nada! (Quebec)"
    },
    "frequencyRank": 165
+  },
+  {
+   "id": "fr-quelle-heure",
+   "text": "quelle heure est-il ?",
+   "kind": "phrase",
+   "translations": {
+    "en": "what time is it?",
+    "bg": "колко е часът?",
+    "de": "wie spät ist es?",
+    "es": "¿qué hora es?"
+   },
+   "translationStatus": {
+    "en": "auto",
+    "bg": "auto",
+    "de": "auto",
+    "es": "auto"
+   },
+   "native": "il est quelle heure ?"
+  },
+  {
+   "id": "fr-il-est-heures",
+   "text": "il est … heures",
+   "kind": "phrase",
+   "translations": {
+    "en": "it's … o'clock",
+    "bg": "часът е …",
+    "de": "es ist … Uhr",
+    "es": "son las …"
+   },
+   "translationStatus": {
+    "en": "auto",
+    "bg": "auto",
+    "de": "auto",
+    "es": "auto"
+   }
+  },
+  {
+   "id": "fr-et-demie",
+   "text": "et demie",
+   "kind": "phrase",
+   "translations": {
+    "en": "half past (il est trois heures et demie)",
+    "bg": "и половина (il est trois heures et demie)",
+    "de": "halb (il est trois heures et demie = halb vier)",
+    "es": "y media (il est trois heures et demie)"
+   },
+   "translationStatus": {
+    "en": "auto",
+    "bg": "auto",
+    "de": "auto",
+    "es": "auto"
+   },
+   "notes": {
+    "en": "Also: et quart = quarter past, moins le quart = quarter to.",
+    "bg": "Също: et quart = и четвърт, moins le quart = без четвърт.",
+    "de": "Auch: et quart = Viertel nach, moins le quart = Viertel vor.",
+    "es": "También: et quart = y cuarto, moins le quart = menos cuarto."
+   }
+  },
+  {
+   "id": "fr-a-quelle-heure",
+   "text": "à quelle heure ?",
+   "kind": "phrase",
+   "translations": {
+    "en": "at what time?",
+    "bg": "в колко часа?",
+    "de": "um wie viel Uhr?",
+    "es": "¿a qué hora?"
+   },
+   "translationStatus": {
+    "en": "auto",
+    "bg": "auto",
+    "de": "auto",
+    "es": "auto"
+   }
+  },
+  {
+   "id": "fr-aujourdhui",
+   "text": "aujourd'hui",
+   "kind": "word",
+   "translations": {
+    "en": "today",
+    "bg": "днес",
+    "de": "heute",
+    "es": "hoy"
+   },
+   "translationStatus": {
+    "en": "auto",
+    "bg": "auto",
+    "de": "auto",
+    "es": "auto"
+   }
+  },
+  {
+   "id": "fr-demain",
+   "text": "demain",
+   "kind": "word",
+   "translations": {
+    "en": "tomorrow",
+    "bg": "утре",
+    "de": "morgen",
+    "es": "mañana"
+   },
+   "translationStatus": {
+    "en": "auto",
+    "bg": "auto",
+    "de": "auto",
+    "es": "auto"
+   }
+  },
+  {
+   "id": "fr-ce-soir",
+   "text": "ce soir",
+   "kind": "phrase",
+   "translations": {
+    "en": "tonight / this evening",
+    "bg": "довечера",
+    "de": "heute Abend",
+    "es": "esta noche"
+   },
+   "translationStatus": {
+    "en": "auto",
+    "bg": "auto",
+    "de": "auto",
+    "es": "auto"
+   }
+  },
+  {
+   "id": "fr-on-se-voit-quand",
+   "text": "on se voit quand ?",
+   "kind": "sentence",
+   "translations": {
+    "en": "when shall we meet?",
+    "bg": "кога ще се видим?",
+    "de": "wann treffen wir uns?",
+    "es": "¿cuándo nos vemos?"
+   },
+   "translationStatus": {
+    "en": "auto",
+    "bg": "auto",
+    "de": "auto",
+    "es": "auto"
+   },
+   "notes": {
+    "en": "Everyday French: “on” instead of “nous” and the question word at the end.",
+    "bg": "Разговорен френски: „on“ вместо „nous“ и въпросителната дума накрая.",
+    "de": "Alltagsfranzösisch: „on“ statt „nous“ und das Fragewort am Ende.",
+    "es": "Francés cotidiano: «on» en lugar de «nous» y la palabra interrogativa al final."
+   }
+  },
+  {
+   "id": "fr-ca-te-dit",
+   "text": "ça te dit ?",
+   "kind": "phrase",
+   "translations": {
+    "en": "do you fancy it? / how about it?",
+    "bg": "какво ще кажеш? / искаш ли?",
+    "de": "hast du Lust?",
+    "es": "¿te apetece?"
+   },
+   "translationStatus": {
+    "en": "auto",
+    "bg": "auto",
+    "de": "auto",
+    "es": "auto"
+   },
+   "slang": {
+    "fr-FR": "ça te dit ? / chaud ?",
+    "fr-CA": "ça te tente ?",
+    "fr-BE": "ça te dit ?"
+   }
+  },
+  {
+   "id": "fr-pas-dispo",
+   "text": "je ne suis pas dispo",
+   "kind": "sentence",
+   "translations": {
+    "en": "I'm not free / not available",
+    "bg": "не съм свободен / свободна",
+    "de": "ich habe keine Zeit",
+    "es": "no estoy libre"
+   },
+   "translationStatus": {
+    "en": "auto",
+    "bg": "auto",
+    "de": "auto",
+    "es": "auto"
+   },
+   "native": "j'suis pas dispo",
+   "notes": {
+    "en": "“Dispo” is short for “disponible”. Natives drop the “ne” when speaking.",
+    "bg": "„Dispo“ е съкратено от „disponible“. В говоримия език французите изпускат „ne“.",
+    "de": "„Dispo“ ist kurz für „disponible“. Beim Sprechen lassen Muttersprachler das „ne“ weg.",
+    "es": "«Dispo» es la forma corta de «disponible». Al hablar, los nativos omiten el «ne»."
+   }
+  },
+  {
+   "id": "fr-allo",
+   "text": "allô ?",
+   "kind": "word",
+   "translations": {
+    "en": "hello? (on the phone)",
+    "bg": "ало?",
+    "de": "hallo? (am Telefon)",
+    "es": "¿diga? / ¿aló?"
+   },
+   "translationStatus": {
+    "en": "auto",
+    "bg": "auto",
+    "de": "auto",
+    "es": "auto"
+   }
+  },
+  {
+   "id": "fr-de-la-part-de-qui",
+   "text": "c'est de la part de qui ?",
+   "kind": "sentence",
+   "translations": {
+    "en": "who's calling, please?",
+    "bg": "кой го търси?",
+    "de": "wer ist am Apparat, bitte?",
+    "es": "¿de parte de quién?"
+   },
+   "translationStatus": {
+    "en": "auto",
+    "bg": "auto",
+    "de": "auto",
+    "es": "auto"
+   }
+  },
+  {
+   "id": "fr-ne-quittez-pas",
+   "text": "ne quittez pas",
+   "kind": "phrase",
+   "translations": {
+    "en": "hold the line, please",
+    "bg": "изчакайте на линия",
+    "de": "bleiben Sie dran",
+    "es": "no cuelgue"
+   },
+   "translationStatus": {
+    "en": "auto",
+    "bg": "auto",
+    "de": "auto",
+    "es": "auto"
+   }
+  },
+  {
+   "id": "fr-il-est-en-reunion",
+   "text": "il est en réunion",
+   "kind": "sentence",
+   "translations": {
+    "en": "he's in a meeting",
+    "bg": "той е на среща",
+    "de": "er ist in einer Besprechung",
+    "es": "está en una reunión"
+   },
+   "translationStatus": {
+    "en": "auto",
+    "bg": "auto",
+    "de": "auto",
+    "es": "auto"
+   }
+  },
+  {
+   "id": "fr-laisser-un-message",
+   "text": "je peux laisser un message ?",
+   "kind": "sentence",
+   "translations": {
+    "en": "can I leave a message?",
+    "bg": "може ли да оставя съобщение?",
+    "de": "kann ich eine Nachricht hinterlassen?",
+    "es": "¿puedo dejar un mensaje?"
+   },
+   "translationStatus": {
+    "en": "auto",
+    "bg": "auto",
+    "de": "auto",
+    "es": "auto"
+   }
+  },
+  {
+   "id": "fr-je-vais-rappeler",
+   "text": "je vais rappeler plus tard",
+   "kind": "sentence",
+   "translations": {
+    "en": "I'll call back later",
+    "bg": "ще се обадя пак по-късно",
+    "de": "ich rufe später zurück",
+    "es": "volveré a llamar más tarde"
+   },
+   "translationStatus": {
+    "en": "auto",
+    "bg": "auto",
+    "de": "auto",
+    "es": "auto"
+   }
+  },
+  {
+   "id": "fr-un-mail",
+   "text": "un mail",
+   "kind": "word",
+   "translations": {
+    "en": "an email",
+    "bg": "имейл",
+    "de": "eine E-Mail",
+    "es": "un correo"
+   },
+   "translationStatus": {
+    "en": "auto",
+    "bg": "auto",
+    "de": "auto",
+    "es": "auto"
+   },
+   "slang": {
+    "fr-FR": "un mail",
+    "fr-CA": "un courriel",
+    "fr-BE": "un mail",
+    "fr-CH": "un mail / un courriel"
+   },
+   "notes": {
+    "en": "In formal texts write “un courriel” or “un e-mail”; in Québec “courriel” is the normal word.",
+    "bg": "В официални текстове пиши „un courriel“ или „un e-mail“; в Квебек „courriel“ е обичайната дума.",
+    "de": "In formellen Texten schreibt man „un courriel“ oder „un e-mail“; in Québec ist „courriel“ das normale Wort.",
+    "es": "En textos formales se escribe «un courriel» o «un e-mail»; en Quebec «courriel» es la palabra habitual."
+   }
+  },
+  {
+   "id": "fr-le-numero",
+   "text": "le numéro de téléphone",
+   "kind": "phrase",
+   "translations": {
+    "en": "the phone number",
+    "bg": "телефонният номер",
+    "de": "die Telefonnummer",
+    "es": "el número de teléfono"
+   },
+   "translationStatus": {
+    "en": "auto",
+    "bg": "auto",
+    "de": "auto",
+    "es": "auto"
+   }
+  },
+  {
+   "id": "fr-le-portable",
+   "text": "le portable",
+   "kind": "word",
+   "translations": {
+    "en": "the mobile phone",
+    "bg": "мобилният телефон",
+    "de": "das Handy",
+    "es": "el móvil"
+   },
+   "translationStatus": {
+    "en": "auto",
+    "bg": "auto",
+    "de": "auto",
+    "es": "auto"
+   },
+   "slang": {
+    "fr-FR": "le portable / le tél",
+    "fr-BE": "le GSM",
+    "fr-CH": "le natel",
+    "fr-CA": "le cellulaire / le cell"
+   }
   }
  ],
  "grammarNotes": [
@@ -1205,6 +1571,38 @@
     "bg": "Историческите книги използват **passé simple**, минало време, което почти никога не се говори. Трябва само да го **разпознаваш**:\n\n- il **fut** = il a été (той беше)\n- il **eut** = il a eu (той имаше)\n- il **prit** = il a pris (той взе / превзе)\n- il **devint** = il est devenu (той стана)\n- ils **proclamèrent** = ils ont proclamé (те провъзгласиха)\n\nСъвет: окончания **-a, -it, -ut, -èrent, -irent** в исторически текст = passé simple.",
     "de": "Geschichtsbücher verwenden das **passé simple**, das kaum gesprochen wird. Du musst es nur **erkennen**:\n\n- il **fut** = er war\n- il **eut** = er hatte\n- il **prit** = er nahm\n- il **devint** = er wurde\n- ils **proclamèrent** = sie riefen aus",
     "es": "Los libros de historia usan el **passé simple**, que casi no se habla. Solo hace falta **reconocerlo**:\n\n- il **fut** = fue\n- il **eut** = tuvo\n- il **prit** = tomó\n- il **devint** = se convirtió\n- ils **proclamèrent** = proclamaron"
+   }
+  },
+  {
+   "id": "fr-g-on",
+   "level": "A1",
+   "title": {
+    "en": "On = we (everyday French)",
+    "bg": "On = ние (разговорен френски)",
+    "de": "On = wir (Alltagsfranzösisch)",
+    "es": "On = nosotros (francés cotidiano)"
+   },
+   "body": {
+    "en": "In speech, French people say **on** much more often than *nous*. It means “we” but takes the **il / elle** form of the verb:\n\n- **On** va au cinéma ? = Shall we go to the cinema?\n- **On se voit** demain. = We'll see each other tomorrow.\n- **On** mange à huit heures. = We eat at eight.\n\n*Nous allons* is correct, but in a chat with friends it sounds bookish.",
+    "bg": "В говоримия език французите казват **on** много по-често от *nous*. Значи „ние“, но глаголът е във формата за **il / elle**:\n\n- **On** va au cinéma ? = Ще отидем ли на кино?\n- **On se voit** demain. = Ще се видим утре.\n- **On** mange à huit heures. = Ядем в осем.\n\n*Nous allons* е правилно, но в разговор с приятели звучи книжно.",
+    "de": "Im Gespräch sagen Franzosen viel öfter **on** als *nous*. Es heißt „wir“, aber das Verb steht in der **il / elle**-Form:\n\n- **On** va au cinéma ? = Gehen wir ins Kino?\n- **On se voit** demain. = Wir sehen uns morgen.\n- **On** mange à huit heures. = Wir essen um acht.\n\n*Nous allons* ist richtig, klingt unter Freunden aber nach Buch.",
+    "es": "Al hablar, los franceses dicen **on** mucho más que *nous*. Significa «nosotros», pero el verbo va en la forma de **il / elle**:\n\n- **On** va au cinéma ? = ¿Vamos al cine?\n- **On se voit** demain. = Nos vemos mañana.\n- **On** mange à huit heures. = Comemos a las ocho.\n\n*Nous allons* es correcto, pero entre amigos suena libresco."
+   }
+  },
+  {
+   "id": "fr-g-futur-proche",
+   "level": "A1",
+   "title": {
+    "en": "Je vais + infinitive – the near future",
+    "bg": "Je vais + инфинитив – близко бъдеще",
+    "de": "Je vais + Infinitiv – die nahe Zukunft",
+    "es": "Je vais + infinitivo – el futuro próximo"
+   },
+   "body": {
+    "en": "The easiest way to talk about the future: **aller** + infinitive, like English “going to”.\n\n- je **vais** · tu **vas** · il / elle / on **va** · nous **allons** · vous **allez** · ils / elles **vont**\n\n- Je **vais rappeler** plus tard. = I'll call back later.\n- Il **va envoyer** un mail. = He's going to send an email.\n- On **va se voir** demain. = We're going to meet tomorrow.",
+    "bg": "Най-лесният начин да говориш за бъдещето: **aller** + инфинитив, като българското „ще“ / „ей сега ще“.\n\n- je **vais** · tu **vas** · il / elle / on **va** · nous **allons** · vous **allez** · ils / elles **vont**\n\n- Je **vais rappeler** plus tard. = Ще се обадя пак по-късно.\n- Il **va envoyer** un mail. = Той ще изпрати имейл.\n- On **va se voir** demain. = Ще се видим утре.",
+    "de": "Die einfachste Art, über die Zukunft zu sprechen: **aller** + Infinitiv, wie „ich werde gleich…“.\n\n- je **vais** · tu **vas** · il / elle / on **va** · nous **allons** · vous **allez** · ils / elles **vont**\n\n- Je **vais rappeler** plus tard. = Ich rufe später zurück.\n- Il **va envoyer** un mail. = Er wird eine E-Mail schicken.\n- On **va se voir** demain. = Wir sehen uns morgen.",
+    "es": "La forma más fácil de hablar del futuro: **aller** + infinitivo, igual que «ir a» en español.\n\n- je **vais** · tu **vas** · il / elle / on **va** · nous **allons** · vous **allez** · ils / elles **vont**\n\n- Je **vais rappeler** plus tard. = Voy a llamar más tarde.\n- Il **va envoyer** un mail. = Va a enviar un correo.\n- On **va se voir** demain. = Nos vamos a ver mañana."
    }
   }
  ],
@@ -1800,6 +2198,296 @@
      }
     }
    ]
+  },
+  {
+   "id": "fr-a1-06",
+   "section": "core",
+   "level": "A1",
+   "title": {
+    "en": "On se voit quand ?",
+    "bg": "Кога ще се видим?",
+    "de": "Wann sehen wir uns?",
+    "es": "¿Cuándo nos vemos?"
+   },
+   "description": {
+    "en": "Tell the time and make plans like a native",
+    "bg": "Кажи колко е часът и си уговори среща като французин",
+    "de": "Die Uhrzeit sagen und sich wie ein Muttersprachler verabreden",
+    "es": "Decir la hora y quedar como un nativo"
+   },
+   "items": [
+    "fr-quelle-heure",
+    "fr-il-est-heures",
+    "fr-et-demie",
+    "fr-a-quelle-heure",
+    "fr-aujourdhui",
+    "fr-demain",
+    "fr-ce-soir",
+    "fr-on-se-voit-quand",
+    "fr-ca-te-dit",
+    "fr-pas-dispo"
+   ],
+   "grammar": [
+    "fr-g-on"
+   ],
+   "exercises": [
+    {
+     "type": "fill_blank",
+     "prompt": "Il est trois heures et ___.",
+     "answer": "demie",
+     "options": [
+      "demie",
+      "moitié",
+      "milieu"
+     ],
+     "itemId": "fr-et-demie",
+     "explanation": {
+      "en": "“Heure” is feminine → et demie.",
+      "bg": "„Heure“ е от женски род → et demie.",
+      "de": "„Heure“ ist weiblich → et demie.",
+      "es": "«Heure» es femenino → et demie."
+     }
+    },
+    {
+     "type": "fill_blank",
+     "prompt": "On ___ voit demain ?",
+     "answer": "se",
+     "options": [
+      "se",
+      "nous",
+      "te"
+     ],
+     "itemId": "fr-on-se-voit-quand",
+     "explanation": {
+      "en": "With “on” the reflexive pronoun is “se”: on se voit.",
+      "bg": "С „on“ възвратното местоимение е „se“: on se voit.",
+      "de": "Mit „on“ heißt das Reflexivpronomen „se“: on se voit.",
+      "es": "Con «on» el pronombre reflexivo es «se»: on se voit."
+     }
+    },
+    {
+     "type": "choose",
+     "prompt": {
+      "en": "You want to say “Shall we go to the cinema?” like a native:",
+      "bg": "Искаш да кажеш „Ще отидем ли на кино?“ като французин:",
+      "de": "Du willst „Gehen wir ins Kino?“ wie ein Muttersprachler sagen:",
+      "es": "Quieres decir «¿Vamos al cine?» como un nativo:"
+     },
+     "options": [
+      "On va au cinéma ?",
+      "On allons au cinéma ?",
+      "Nous va au cinéma ?"
+     ],
+     "answer": "On va au cinéma ?",
+     "explanation": {
+      "en": "“On” takes the il/elle form: on va.",
+      "bg": "„On“ изисква формата за il/elle: on va.",
+      "de": "„On“ steht mit der il/elle-Form: on va.",
+      "es": "«On» lleva la forma de il/elle: on va."
+     }
+    },
+    {
+     "type": "choose",
+     "prompt": {
+      "en": "A friend from Québec asks “Ça te tente ?”. She means…",
+      "bg": "Приятелка от Квебек пита „Ça te tente ?“. Тя иска да каже…",
+      "de": "Eine Freundin aus Québec fragt „Ça te tente ?“. Sie meint…",
+      "es": "Una amiga de Quebec pregunta «Ça te tente ?». Quiere decir…"
+     },
+     "options": [
+      {
+       "en": "Do you fancy it?",
+       "bg": "Искаш ли?",
+       "de": "Hast du Lust?",
+       "es": "¿Te apetece?"
+      },
+      {
+       "en": "Are you tired?",
+       "bg": "Уморен ли си?",
+       "de": "Bist du müde?",
+       "es": "¿Estás cansado?"
+      },
+      {
+       "en": "What time is it?",
+       "bg": "Колко е часът?",
+       "de": "Wie spät ist es?",
+       "es": "¿Qué hora es?"
+      }
+     ],
+     "answer": {
+      "en": "Do you fancy it?",
+      "bg": "Искаш ли?",
+      "de": "Hast du Lust?",
+      "es": "¿Te apetece?"
+     },
+     "itemId": "fr-ca-te-dit",
+     "explanation": {
+      "en": "In France you'd hear “ça te dit ?”.",
+      "bg": "Във Франция ще чуеш „ça te dit ?“.",
+      "de": "In Frankreich hört man „ça te dit ?“.",
+      "es": "En Francia se oye «ça te dit ?»."
+     }
+    },
+    {
+     "type": "order_words",
+     "sentence": "on se voit ce soir à huit heures",
+     "translation": {
+      "en": "let's meet tonight at eight",
+      "bg": "ще се видим довечера в осем",
+      "de": "wir sehen uns heute Abend um acht",
+      "es": "nos vemos esta noche a las ocho"
+     }
+    }
+   ]
+  },
+  {
+   "id": "fr-a1-07",
+   "section": "core",
+   "level": "A1",
+   "title": {
+    "en": "Au téléphone",
+    "bg": "По телефона",
+    "de": "Am Telefon",
+    "es": "Al teléfono"
+   },
+   "description": {
+    "en": "Professional phone calls: ask for someone, leave a message, call back",
+    "bg": "Служебни разговори по телефона: търсиш някого, оставяш съобщение, обаждаш се пак",
+    "de": "Geschäftliche Telefonate: jemanden verlangen, eine Nachricht hinterlassen, zurückrufen",
+    "es": "Llamadas profesionales: preguntar por alguien, dejar un mensaje, volver a llamar"
+   },
+   "items": [
+    "fr-allo",
+    "fr-de-la-part-de-qui",
+    "fr-ne-quittez-pas",
+    "fr-il-est-en-reunion",
+    "fr-laisser-un-message",
+    "fr-je-vais-rappeler",
+    "fr-un-mail",
+    "fr-le-numero",
+    "fr-le-portable"
+   ],
+   "grammar": [
+    "fr-g-futur-proche"
+   ],
+   "exercises": [
+    {
+     "type": "fill_blank",
+     "prompt": "Je ___ rappeler plus tard.",
+     "answer": "vais",
+     "options": [
+      "vais",
+      "va",
+      "allons"
+     ],
+     "itemId": "fr-je-vais-rappeler",
+     "explanation": {
+      "en": "je → vais (aller).",
+      "bg": "je → vais (aller).",
+      "de": "je → vais (aller).",
+      "es": "je → vais (aller)."
+     }
+    },
+    {
+     "type": "fill_blank",
+     "prompt": "C'est de la ___ de qui ?",
+     "answer": "part",
+     "options": [
+      "part",
+      "place",
+      "porte"
+     ],
+     "itemId": "fr-de-la-part-de-qui"
+    },
+    {
+     "type": "choose",
+     "prompt": {
+      "en": "The receptionist says “Ne quittez pas”. You should…",
+      "bg": "Рецепционистката казва „Ne quittez pas“. Трябва да…",
+      "de": "Die Empfangsdame sagt „Ne quittez pas“. Du solltest…",
+      "es": "La recepcionista dice «Ne quittez pas». Debes…"
+     },
+     "options": [
+      {
+       "en": "stay on the line",
+       "bg": "изчакаш на линия",
+       "de": "dranbleiben",
+       "es": "esperar sin colgar"
+      },
+      {
+       "en": "hang up",
+       "bg": "затвориш",
+       "de": "auflegen",
+       "es": "colgar"
+      },
+      {
+       "en": "leave the building",
+       "bg": "напуснеш сградата",
+       "de": "das Gebäude verlassen",
+       "es": "salir del edificio"
+      }
+     ],
+     "answer": {
+      "en": "stay on the line",
+      "bg": "изчакаш на линия",
+      "de": "dranbleiben",
+      "es": "esperar sin colgar"
+     },
+     "itemId": "fr-ne-quittez-pas"
+    },
+    {
+     "type": "choose",
+     "prompt": {
+      "en": "In Geneva a colleague asks for your “natel”. He wants…",
+      "bg": "В Женева колега ти иска „natel“-а. Той иска…",
+      "de": "In Genf fragt ein Kollege nach deinem „Natel“. Er möchte…",
+      "es": "En Ginebra un colega te pide tu «natel». Quiere…"
+     },
+     "options": [
+      {
+       "en": "your mobile number",
+       "bg": "мобилния ти номер",
+       "de": "deine Handynummer",
+       "es": "tu número de móvil"
+      },
+      {
+       "en": "your hotel address",
+       "bg": "адреса на хотела ти",
+       "de": "deine Hoteladresse",
+       "es": "la dirección de tu hotel"
+      },
+      {
+       "en": "a meeting",
+       "bg": "среща",
+       "de": "eine Besprechung",
+       "es": "una reunión"
+      }
+     ],
+     "answer": {
+      "en": "your mobile number",
+      "bg": "мобилния ти номер",
+      "de": "deine Handynummer",
+      "es": "tu número de móvil"
+     },
+     "itemId": "fr-le-portable",
+     "explanation": {
+      "en": "“Natel” is the Swiss word for a mobile phone; Belgians say “GSM”.",
+      "bg": "„Natel“ е швейцарската дума за мобилен телефон; белгийците казват „GSM“.",
+      "de": "„Natel“ ist das Schweizer Wort für Handy; Belgier sagen „GSM“.",
+      "es": "«Natel» es la palabra suiza para el móvil; los belgas dicen «GSM»."
+     }
+    },
+    {
+     "type": "order_words",
+     "sentence": "il est en réunion jusqu'à midi",
+     "translation": {
+      "en": "he's in a meeting until noon",
+      "bg": "той е на среща до обяд",
+      "de": "er ist bis Mittag in einer Besprechung",
+      "es": "está en una reunión hasta mediodía"
+     }
+    }
+   ]
   }
  ],
  "phrasePacks": [
@@ -2193,6 +2881,217 @@
        }
       }
      ]
+    }
+   ]
+  },
+  {
+   "id": "fr-d-telephone",
+   "level": "A1",
+   "icon": "📞",
+   "title": {
+    "en": "A call to the office",
+    "bg": "Обаждане в офиса",
+    "de": "Ein Anruf im Büro",
+    "es": "Una llamada a la oficina"
+   },
+   "situation": {
+    "en": "You call a travel agency in Lyon to speak to Monsieur Martin.",
+    "bg": "Обаждаш се в туристическа агенция в Лион, за да говориш с господин Мартен.",
+    "de": "Du rufst ein Reisebüro in Lyon an, um mit Herrn Martin zu sprechen.",
+    "es": "Llamas a una agencia de viajes de Lyon para hablar con el señor Martin."
+   },
+   "speakers": {
+    "claire": {
+     "name": "Claire",
+     "accessory": "beret"
+    },
+    "you": {
+     "name": "Vous",
+     "accessory": "beret"
+    }
+   },
+   "lines": [
+    {
+     "speaker": "claire",
+     "text": "Agence Soleil, bonjour !",
+     "translations": {
+      "en": "Soleil Agency, good morning!",
+      "bg": "Агенция „Солей“, добър ден!",
+      "de": "Agentur Soleil, guten Tag!",
+      "es": "¡Agencia Soleil, buenos días!"
+     }
+    },
+    {
+     "speaker": "you",
+     "text": "",
+     "translations": {},
+     "choices": [
+      {
+       "text": "Bonjour, je voudrais parler à Monsieur Martin, s'il vous plaît.",
+       "correct": true,
+       "translations": {
+        "en": "Good morning, I'd like to speak to Mr Martin, please.",
+        "bg": "Добър ден, бих искал(а) да говоря с господин Мартен, моля.",
+        "de": "Guten Tag, ich möchte bitte Herrn Martin sprechen.",
+        "es": "Buenos días, quisiera hablar con el señor Martin, por favor."
+       }
+      },
+      {
+       "text": "Salut ! Ça va ?",
+       "correct": false,
+       "translations": {
+        "en": "Hi! How's it going?",
+        "bg": "Здрасти! Как е?",
+        "de": "Hi! Wie geht's?",
+        "es": "¡Hola! ¿Qué tal?"
+       },
+       "feedback": {
+        "en": "A bit too casual for a company – start with “bonjour”.",
+        "bg": "Малко прекалено неформално за фирма – започни с „bonjour“.",
+        "de": "Etwas zu locker für eine Firma – fang mit „bonjour“ an.",
+        "es": "Demasiado informal para una empresa: empieza con «bonjour»."
+       }
+      }
+     ]
+    },
+    {
+     "speaker": "claire",
+     "text": "C'est de la part de qui ?",
+     "translations": {
+      "en": "Who's calling, please?",
+      "bg": "Кой го търси?",
+      "de": "Wer ist am Apparat, bitte?",
+      "es": "¿De parte de quién?"
+     }
+    },
+    {
+     "speaker": "you",
+     "text": "",
+     "translations": {},
+     "choices": [
+      {
+       "text": "De la part d'Anna Petrova, de Sofia.",
+       "correct": true,
+       "translations": {
+        "en": "It's Anna Petrova, from Sofia.",
+        "bg": "Анна Петрова от София.",
+        "de": "Anna Petrova aus Sofia.",
+        "es": "De parte de Anna Petrova, de Sofía."
+       }
+      },
+      {
+       "text": "Une baguette, s'il vous plaît.",
+       "correct": false,
+       "translations": {
+        "en": "A baguette, please.",
+        "bg": "Една багета, моля.",
+        "de": "Ein Baguette, bitte.",
+        "es": "Una baguette, por favor."
+       },
+       "feedback": {
+        "en": "You're not at the bakery – she's asking for your name!",
+        "bg": "Не си в пекарната – тя пита за името ти!",
+        "de": "Du bist nicht beim Bäcker – sie fragt nach deinem Namen!",
+        "es": "No estás en la panadería: ¡te pregunta tu nombre!"
+       }
+      }
+     ]
+    },
+    {
+     "speaker": "claire",
+     "text": "Ne quittez pas… Désolée, il est en réunion jusqu'à midi.",
+     "translations": {
+      "en": "Hold the line… Sorry, he's in a meeting until noon.",
+      "bg": "Изчакайте на линия… Съжалявам, той е на среща до обяд.",
+      "de": "Bleiben Sie dran… Tut mir leid, er ist bis Mittag in einer Besprechung.",
+      "es": "No cuelgue… Lo siento, está en una reunión hasta mediodía."
+     }
+    },
+    {
+     "speaker": "you",
+     "text": "",
+     "translations": {},
+     "choices": [
+      {
+       "text": "D'accord. Je peux laisser un message ?",
+       "correct": true,
+       "translations": {
+        "en": "OK. Can I leave a message?",
+        "bg": "Добре. Може ли да оставя съобщение?",
+        "de": "Okay. Kann ich eine Nachricht hinterlassen?",
+        "es": "De acuerdo. ¿Puedo dejar un mensaje?"
+       }
+      },
+      {
+       "text": "Bon appétit !",
+       "correct": false,
+       "translations": {
+        "en": "Enjoy your meal!",
+        "bg": "Добър апетит!",
+        "de": "Guten Appetit!",
+        "es": "¡Buen provecho!"
+       },
+       "feedback": {
+        "en": "It's not lunchtime yet – ask to leave a message instead.",
+        "bg": "Още не е време за обяд – по-добре помоли да оставиш съобщение.",
+        "de": "Es ist noch keine Mittagszeit – frag lieber, ob du eine Nachricht hinterlassen kannst.",
+        "es": "Todavía no es la hora de comer: mejor pide dejar un mensaje."
+       }
+      }
+     ]
+    },
+    {
+     "speaker": "claire",
+     "text": "Bien sûr. Il peut vous rappeler cet après-midi ?",
+     "translations": {
+      "en": "Of course. Can he call you back this afternoon?",
+      "bg": "Разбира се. Може ли да ви се обади следобед?",
+      "de": "Natürlich. Kann er Sie heute Nachmittag zurückrufen?",
+      "es": "Por supuesto. ¿Puede devolverle la llamada esta tarde?"
+     }
+    },
+    {
+     "speaker": "you",
+     "text": "",
+     "translations": {},
+     "choices": [
+      {
+       "text": "Oui, merci. Je vais aussi lui envoyer un mail.",
+       "correct": true,
+       "translations": {
+        "en": "Yes, thank you. I'll also send him an email.",
+        "bg": "Да, благодаря. Ще му изпратя и имейл.",
+        "de": "Ja, danke. Ich schicke ihm auch eine E-Mail.",
+        "es": "Sí, gracias. También le voy a enviar un correo."
+       }
+      },
+      {
+       "text": "Il est trois heures et demie.",
+       "correct": false,
+       "translations": {
+        "en": "It's half past three.",
+        "bg": "Часът е три и половина.",
+        "de": "Es ist halb vier.",
+        "es": "Son las tres y media."
+       },
+       "feedback": {
+        "en": "She didn't ask the time – just say yes or no.",
+        "bg": "Тя не пита колко е часът – просто кажи да или не.",
+        "de": "Sie hat nicht nach der Uhrzeit gefragt – sag einfach ja oder nein.",
+        "es": "No te ha preguntado la hora: di simplemente sí o no."
+       }
+      }
+     ]
+    },
+    {
+     "speaker": "claire",
+     "text": "Parfait. Merci, et bonne journée !",
+     "translations": {
+      "en": "Perfect. Thank you, and have a nice day!",
+      "bg": "Чудесно. Благодаря и приятен ден!",
+      "de": "Perfekt. Danke, und einen schönen Tag noch!",
+      "es": "Perfecto. ¡Gracias y que tenga un buen día!"
+     }
     }
    ]
   }
