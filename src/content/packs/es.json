@@ -1,5 +1,5 @@
 {
- "version": "1.1.0",
+ "version": "1.2.0",
  "language": {
   "code": "es",
   "name": {
@@ -1634,6 +1634,525 @@
     "de": "Vorsicht: In Spanien ist „un tinto“ ein Glas Rotwein!",
     "fr": "Attention : en Espagne, « un tinto » est un verre de vin rouge !"
    }
+  },
+  {
+   "id": "es-mi-familia",
+   "text": "mi familia",
+   "kind": "phrase",
+   "translations": {
+    "en": "my family",
+    "bg": "моето семейство",
+    "de": "meine Familie",
+    "fr": "ma famille"
+   },
+   "translationStatus": {
+    "en": "auto",
+    "bg": "auto",
+    "de": "auto",
+    "fr": "auto"
+   }
+  },
+  {
+   "id": "es-la-madre",
+   "text": "la madre",
+   "kind": "word",
+   "translations": {
+    "en": "the mother",
+    "bg": "майката",
+    "de": "die Mutter",
+    "fr": "la mère"
+   },
+   "translationStatus": {
+    "en": "auto",
+    "bg": "auto",
+    "de": "auto",
+    "fr": "auto"
+   },
+   "native": "mi mamá",
+   "slang": {
+    "es-ES": "mi madre / mi mamá",
+    "es-MX": "mi jefa",
+    "es-AR": "mi vieja",
+    "es-CO": "mi cucha"
+   },
+   "notes": {
+    "en": "In everyday speech people say “mi mamá”. “Mi jefa” (Mexico), “mi vieja” (Argentina) and “mi cucha” (Medellín) are affectionate, not rude.",
+    "bg": "В ежедневието се казва „mi mamá“. „Mi jefa“ (Мексико), „mi vieja“ (Аржентина) и „mi cucha“ (Меделин) са гальовни, а не груби.",
+    "de": "Im Alltag sagt man „mi mamá“. „Mi jefa“ (Mexiko), „mi vieja“ (Argentinien) und „mi cucha“ (Medellín) sind liebevoll, nicht unhöflich.",
+    "fr": "Au quotidien, on dit « mi mamá ». « Mi jefa » (Mexique), « mi vieja » (Argentine) et « mi cucha » (Medellín) sont affectueux, pas impolis."
+   }
+  },
+  {
+   "id": "es-el-padre",
+   "text": "el padre",
+   "kind": "word",
+   "translations": {
+    "en": "the father",
+    "bg": "бащата",
+    "de": "der Vater",
+    "fr": "le père"
+   },
+   "translationStatus": {
+    "en": "auto",
+    "bg": "auto",
+    "de": "auto",
+    "fr": "auto"
+   },
+   "native": "mi papá",
+   "slang": {
+    "es-ES": "mi padre / mi papá",
+    "es-MX": "mi jefe",
+    "es-AR": "mi viejo",
+    "es-CO": "mi cucho"
+   }
+  },
+  {
+   "id": "es-los-padres",
+   "text": "los padres",
+   "kind": "word",
+   "translations": {
+    "en": "the parents",
+    "bg": "родителите",
+    "de": "die Eltern",
+    "fr": "les parents"
+   },
+   "translationStatus": {
+    "en": "auto",
+    "bg": "auto",
+    "de": "auto",
+    "fr": "auto"
+   },
+   "notes": {
+    "en": "Careful: “los padres” means the parents, not “the fathers”. Relatives in general are “los parientes”.",
+    "bg": "Внимание: „los padres“ значи родителите, а не „бащите“. Роднините изобщо са „los parientes“.",
+    "de": "Achtung: „los padres“ heißt die Eltern, nicht „die Väter“. Verwandte allgemein sind „los parientes“.",
+    "fr": "Attention : « los padres » veut dire les parents, pas « les pères ». La famille élargie, ce sont « los parientes »."
+   }
+  },
+  {
+   "id": "es-el-hermano",
+   "text": "el hermano / la hermana",
+   "kind": "phrase",
+   "translations": {
+    "en": "the brother / the sister",
+    "bg": "братът / сестрата",
+    "de": "der Bruder / die Schwester",
+    "fr": "le frère / la sœur"
+   },
+   "translationStatus": {
+    "en": "auto",
+    "bg": "auto",
+    "de": "auto",
+    "fr": "auto"
+   },
+   "slang": {
+    "es-MX": "mi carnal (also a very close friend)"
+   }
+  },
+  {
+   "id": "es-tienes-hermanos",
+   "text": "¿tienes hermanos?",
+   "kind": "sentence",
+   "translations": {
+    "en": "do you have brothers and sisters?",
+    "bg": "имаш ли братя и сестри?",
+    "de": "hast du Geschwister?",
+    "fr": "tu as des frères et sœurs ?"
+   },
+   "translationStatus": {
+    "en": "auto",
+    "bg": "auto",
+    "de": "auto",
+    "fr": "auto"
+   },
+   "notes": {
+    "en": "The masculine plural covers both: “hermanos” = brothers and sisters, “hijos” = sons and daughters.",
+    "bg": "Мъжкото множествено число обхваща и двата пола: „hermanos“ = братя и сестри, „hijos“ = синове и дъщери (деца).",
+    "de": "Der männliche Plural gilt für beide: „hermanos“ = Geschwister, „hijos“ = Kinder.",
+    "fr": "Le masculin pluriel inclut les deux : « hermanos » = frères et sœurs, « hijos » = enfants."
+   }
+  },
+  {
+   "id": "es-tengo-un-hermano",
+   "text": "tengo un hermano y una hermana",
+   "kind": "sentence",
+   "translations": {
+    "en": "I have a brother and a sister",
+    "bg": "имам един брат и една сестра",
+    "de": "ich habe einen Bruder und eine Schwester",
+    "fr": "j'ai un frère et une sœur"
+   },
+   "translationStatus": {
+    "en": "auto",
+    "bg": "auto",
+    "de": "auto",
+    "fr": "auto"
+   }
+  },
+  {
+   "id": "es-los-hijos",
+   "text": "los hijos",
+   "kind": "word",
+   "translations": {
+    "en": "the children (sons and daughters)",
+    "bg": "децата (синове и дъщери)",
+    "de": "die Kinder (Söhne und Töchter)",
+    "fr": "les enfants (fils et filles)"
+   },
+   "translationStatus": {
+    "en": "auto",
+    "bg": "auto",
+    "de": "auto",
+    "fr": "auto"
+   },
+   "notes": {
+    "en": "“Hijos” are your own children. Children in general are “los niños”.",
+    "bg": "„Hijos“ са твоите собствени деца. Деца изобщо са „los niños“.",
+    "de": "„Hijos“ sind die eigenen Kinder. Kinder allgemein sind „los niños“.",
+    "fr": "« Hijos », ce sont tes propres enfants. Les enfants en général, ce sont « los niños »."
+   }
+  },
+  {
+   "id": "es-estoy-casado",
+   "text": "estoy casado / casada",
+   "kind": "phrase",
+   "translations": {
+    "en": "I'm married",
+    "bg": "женен съм / омъжена съм",
+    "de": "ich bin verheiratet",
+    "fr": "je suis marié / mariée"
+   },
+   "translationStatus": {
+    "en": "auto",
+    "bg": "auto",
+    "de": "auto",
+    "fr": "auto"
+   },
+   "notes": {
+    "en": "With marital status Spanish uses estar: estoy casado, estoy soltero (single), estoy divorciado.",
+    "bg": "За семейно положение испанският използва estar: estoy casado, estoy soltero (необвързан), estoy divorciado (разведен).",
+    "de": "Beim Familienstand benutzt man estar: estoy casado, estoy soltero (ledig), estoy divorciado (geschieden).",
+    "fr": "Pour la situation familiale, l'espagnol emploie estar : estoy casado, estoy soltero (célibataire), estoy divorciado (divorcé)."
+   }
+  },
+  {
+   "id": "es-mi-novio",
+   "text": "mi novio / mi novia",
+   "kind": "phrase",
+   "translations": {
+    "en": "my boyfriend / my girlfriend",
+    "bg": "приятелят ми / приятелката ми (гаджето ми)",
+    "de": "mein Freund / meine Freundin (Partner)",
+    "fr": "mon copain / ma copine"
+   },
+   "translationStatus": {
+    "en": "auto",
+    "bg": "auto",
+    "de": "auto",
+    "fr": "auto"
+   },
+   "notes": {
+    "en": "“Novio” is a romantic partner, never just a friend. At a wedding, “los novios” are the bride and groom.",
+    "bg": "„Novio“ е романтичен партньор, никога просто приятел. На сватба „los novios“ са булката и младоженецът.",
+    "de": "„Novio“ ist immer ein Liebespartner, nie nur ein Kumpel. Bei einer Hochzeit sind „los novios“ das Brautpaar.",
+    "fr": "« Novio » désigne toujours un partenaire amoureux, jamais un simple ami. À un mariage, « los novios » sont les mariés."
+   }
+  },
+  {
+   "id": "es-tiene",
+   "text": "¿tiene…?",
+   "kind": "phrase",
+   "translations": {
+    "en": "do you have…? (in a shop)",
+    "bg": "имате ли…?",
+    "de": "haben Sie…?",
+    "fr": "vous avez… ?"
+   },
+   "translationStatus": {
+    "en": "auto",
+    "bg": "auto",
+    "de": "auto",
+    "fr": "auto"
+   },
+   "notes": {
+    "en": "The polite usted form. Friends would ask “¿tienes…?”.",
+    "bg": "Учтивата форма с usted. На приятел казваш „¿tienes…?“.",
+    "de": "Die höfliche usted-Form. Freunde fragen „¿tienes…?“.",
+    "fr": "La forme polie avec usted. Entre amis : « ¿tienes…? »."
+   },
+   "slang": {
+    "es-ES": "¿tiene…?",
+    "es-MX": "¿tiene…? / ¿no tendrá…?",
+    "es-AR": "¿tenés…? (to a young shop assistant)",
+    "es-CO": "¿me regala…?"
+   }
+  },
+  {
+   "id": "es-solo-estoy-mirando",
+   "text": "solo estoy mirando, gracias",
+   "kind": "sentence",
+   "translations": {
+    "en": "I'm just looking, thanks",
+    "bg": "само разглеждам, благодаря",
+    "de": "ich schaue nur, danke",
+    "fr": "je regarde seulement, merci"
+   },
+   "translationStatus": {
+    "en": "auto",
+    "bg": "auto",
+    "de": "auto",
+    "fr": "auto"
+   },
+   "slang": {
+    "es-ES": "solo estoy mirando, gracias",
+    "es-MX": "nada más estoy viendo, gracias",
+    "es-AR": "estoy mirando nomás, gracias",
+    "es-CO": "solo estoy mirando, gracias"
+   }
+  },
+  {
+   "id": "es-me-lo-puedo-probar",
+   "text": "¿me lo puedo probar?",
+   "kind": "sentence",
+   "translations": {
+    "en": "can I try it on?",
+    "bg": "може ли да го пробвам?",
+    "de": "kann ich es anprobieren?",
+    "fr": "je peux l'essayer ?"
+   },
+   "translationStatus": {
+    "en": "auto",
+    "bg": "auto",
+    "de": "auto",
+    "fr": "auto"
+   },
+   "notes": {
+    "en": "For a feminine thing (la camiseta): ¿me la puedo probar? The fitting room is “el probador”.",
+    "bg": "За нещо от женски род (la camiseta): ¿me la puedo probar? Пробната е „el probador“.",
+    "de": "Für ein weibliches Wort (la camiseta): ¿me la puedo probar? Die Umkleide heißt „el probador“.",
+    "fr": "Pour un mot féminin (la camiseta) : ¿me la puedo probar? La cabine d'essayage, c'est « el probador »."
+   }
+  },
+  {
+   "id": "es-la-talla",
+   "text": "la talla",
+   "kind": "word",
+   "translations": {
+    "en": "the size (clothes)",
+    "bg": "размерът (на дреха)",
+    "de": "die Größe (Kleidung)",
+    "fr": "la taille (vêtements)"
+   },
+   "translationStatus": {
+    "en": "auto",
+    "bg": "auto",
+    "de": "auto",
+    "fr": "auto"
+   },
+   "slang": {
+    "es-ES": "la talla",
+    "es-MX": "la talla",
+    "es-AR": "el talle",
+    "es-CO": "la talla"
+   }
+  },
+  {
+   "id": "es-este",
+   "text": "este / esta",
+   "kind": "word",
+   "translations": {
+    "en": "this (one)",
+    "bg": "този / тази",
+    "de": "dieser / diese",
+    "fr": "ce… -ci / celui-ci"
+   },
+   "translationStatus": {
+    "en": "auto",
+    "bg": "auto",
+    "de": "auto",
+    "fr": "auto"
+   },
+   "pos": "determiner"
+  },
+  {
+   "id": "es-la-camiseta",
+   "text": "la camiseta",
+   "kind": "word",
+   "translations": {
+    "en": "the T-shirt",
+    "bg": "тениската",
+    "de": "das T-Shirt",
+    "fr": "le T-shirt"
+   },
+   "translationStatus": {
+    "en": "auto",
+    "bg": "auto",
+    "de": "auto",
+    "fr": "auto"
+   },
+   "slang": {
+    "es-ES": "la camiseta",
+    "es-MX": "la playera",
+    "es-AR": "la remera",
+    "es-CO": "la camiseta"
+   }
+  },
+  {
+   "id": "es-me-lo-llevo",
+   "text": "me lo llevo",
+   "kind": "phrase",
+   "translations": {
+    "en": "I'll take it",
+    "bg": "ще го взема",
+    "de": "ich nehme es",
+    "fr": "je le prends"
+   },
+   "translationStatus": {
+    "en": "auto",
+    "bg": "auto",
+    "de": "auto",
+    "fr": "auto"
+   },
+   "native": "me lo llevo",
+   "notes": {
+    "en": "Feminine: me la llevo. Plural: me los / me las llevo.",
+    "bg": "Женски род: me la llevo. Множествено число: me los / me las llevo.",
+    "de": "Weiblich: me la llevo. Plural: me los / me las llevo.",
+    "fr": "Au féminin : me la llevo. Au pluriel : me los / me las llevo."
+   }
+  },
+  {
+   "id": "es-pagar-con-tarjeta",
+   "text": "¿puedo pagar con tarjeta?",
+   "kind": "sentence",
+   "translations": {
+    "en": "can I pay by card?",
+    "bg": "може ли да платя с карта?",
+    "de": "kann ich mit Karte zahlen?",
+    "fr": "je peux payer par carte ?"
+   },
+   "translationStatus": {
+    "en": "auto",
+    "bg": "auto",
+    "de": "auto",
+    "fr": "auto"
+   }
+  },
+  {
+   "id": "es-en-efectivo",
+   "text": "en efectivo",
+   "kind": "phrase",
+   "translations": {
+    "en": "in cash",
+    "bg": "в брой",
+    "de": "bar",
+    "fr": "en espèces"
+   },
+   "translationStatus": {
+    "en": "auto",
+    "bg": "auto",
+    "de": "auto",
+    "fr": "auto"
+   },
+   "notes": {
+    "en": "The cashier often asks: “¿En efectivo o con tarjeta?”",
+    "bg": "Касиерът често пита: „¿En efectivo o con tarjeta?“ (В брой или с карта?)",
+    "de": "An der Kasse hörst du oft: „¿En efectivo o con tarjeta?“",
+    "fr": "À la caisse, on entend souvent : « ¿En efectivo o con tarjeta? »"
+   }
+  },
+  {
+   "id": "es-el-dinero",
+   "text": "el dinero",
+   "kind": "word",
+   "translations": {
+    "en": "money",
+    "bg": "парите",
+    "de": "das Geld",
+    "fr": "l'argent"
+   },
+   "translationStatus": {
+    "en": "auto",
+    "bg": "auto",
+    "de": "auto",
+    "fr": "auto"
+   },
+   "native": "la plata (Latin America)",
+   "slang": {
+    "es-ES": "la pasta",
+    "es-MX": "la lana",
+    "es-AR": "la guita / la plata",
+    "es-CO": "la plata"
+   }
+  },
+  {
+   "id": "es-que-bacan",
+   "text": "¡qué bacán!",
+   "kind": "phrase",
+   "translations": {
+    "en": "how cool! (Peru, Chile)",
+    "bg": "страхотно! (Перу, Чили)",
+    "de": "wie cool! (Peru, Chile)",
+    "fr": "trop bien ! (Pérou, Chili)"
+   },
+   "translationStatus": {
+    "en": "auto",
+    "bg": "auto",
+    "de": "auto",
+    "fr": "auto"
+   },
+   "slang": {
+    "es-ES": "¡qué guay!",
+    "es-MX": "¡qué chido!",
+    "es-AR": "¡qué copado!",
+    "es-CO": "¡qué bacano!"
+   }
+  },
+  {
+   "id": "es-causa",
+   "text": "causa",
+   "kind": "word",
+   "translations": {
+    "en": "buddy / mate (Peru)",
+    "bg": "братле / приятел (Перу)",
+    "de": "Kumpel (Peru)",
+    "fr": "pote (Pérou)"
+   },
+   "translationStatus": {
+    "en": "auto",
+    "bg": "auto",
+    "de": "auto",
+    "fr": "auto"
+   },
+   "notes": {
+    "en": "“¿Qué tal, causa?” = What's up, mate? Peruvians also say “pata” for a friend. And a “causa limeña” is a delicious potato dish!",
+    "bg": "„¿Qué tal, causa?“ = Какво става, братле? Перуанците казват и „pata“ за приятел. А „causa limeña“ е вкусно ястие от картофи!",
+    "de": "„¿Qué tal, causa?“ = Na, Kumpel? Peruaner sagen auch „pata“ zu einem Freund. Und „causa limeña“ ist ein leckeres Kartoffelgericht!",
+    "fr": "« ¿Qué tal, causa? » = Ça va, mon pote ? Les Péruviens disent aussi « pata » pour un ami. Et la « causa limeña » est un délicieux plat de pommes de terre !"
+   }
+  },
+  {
+   "id": "es-al-toque",
+   "text": "al toque",
+   "kind": "phrase",
+   "translations": {
+    "en": "right away (Peru, Argentina)",
+    "bg": "веднага, на момента (Перу, Аржентина)",
+    "de": "sofort (Peru, Argentinien)",
+    "fr": "tout de suite (Pérou, Argentine)"
+   },
+   "translationStatus": {
+    "en": "auto",
+    "bg": "auto",
+    "de": "auto",
+    "fr": "auto"
+   },
+   "slang": {
+    "es-ES": "ahora mismo / enseguida",
+    "es-MX": "ahorita",
+    "es-AR": "al toque",
+    "es-CO": "de una"
+   }
   }
  ],
  "grammarNotes": [
@@ -1712,6 +2231,38 @@
     "de": "Im Spanischen ist das, was man mag, das Subjekt, wie bei „es gefällt mir“:\n\n- **Me gusta** el café. = Ich mag Kaffee. (eine Sache)\n- **Me gusta** bailar. = Ich tanze gern. (ein Verb)\n- **Me gustan** las tapas. = Ich mag Tapas. (Plural → gust**an**)\n\nFragen mit **¿Te gusta…?** Zustimmen mit **a mí también** (ich auch) oder nach einer Verneinung mit **a mí tampoco** (ich auch nicht).",
     "fr": "En espagnol, la chose aimée est le sujet, comme dans « ça me plaît » :\n\n- **Me gusta** el café. = J'aime le café. (une chose)\n- **Me gusta** bailar. = J'aime danser. (un verbe)\n- **Me gustan** las tapas. = J'aime les tapas. (pluriel → gust**an**)\n\nOn demande avec **¿Te gusta…?** On approuve avec **a mí también** (moi aussi) ou, après une négation, **a mí tampoco** (moi non plus)."
    }
+  },
+  {
+   "id": "es-g-posesivos",
+   "level": "A1",
+   "title": {
+    "en": "Mi, tu, su + tener – talking about family",
+    "bg": "Mi, tu, su + tener – за семейството",
+    "de": "Mi, tu, su + tener – über die Familie sprechen",
+    "fr": "Mi, tu, su + tener – parler de sa famille"
+   },
+   "body": {
+    "en": "Possessives agree with the **thing owned**, not with the owner, and only change for plural:\n\n- **mi** hermano · **mis** hermanos = my\n- **tu** madre · **tus** padres = your (friend)\n- **su** hija · **sus** hijos = his / her / your (usted)\n\n**Tener** (to have) is irregular:\n\n- yo **tengo** · tú **tienes** · él / ella / usted **tiene**\n- nosotros **tenemos** · ellos / ustedes **tienen**\n\n¿**Tienes** hermanos? – Sí, **tengo** una hermana.",
+    "bg": "Притежателните думи се съгласуват с **притежаваното**, не с притежателя, и се променят само в множествено число:\n\n- **mi** hermano · **mis** hermanos = моят / моите\n- **tu** madre · **tus** padres = твоята / твоите\n- **su** hija · **sus** hijos = неговата / нейната / Вашата (usted)\n\n**Tener** (имам) е неправилен глагол:\n\n- yo **tengo** · tú **tienes** · él / ella / usted **tiene**\n- nosotros **tenemos** · ellos / ustedes **tienen**\n\n¿**Tienes** hermanos? – Sí, **tengo** una hermana. = Имаш ли братя и сестри? – Да, имам една сестра.",
+    "de": "Possessivbegleiter richten sich nach dem **Besitz**, nicht nach dem Besitzer, und ändern sich nur im Plural:\n\n- **mi** hermano · **mis** hermanos = mein / meine\n- **tu** madre · **tus** padres = deine\n- **su** hija · **sus** hijos = sein / ihr / Ihr (usted)\n\n**Tener** (haben) ist unregelmäßig:\n\n- yo **tengo** · tú **tienes** · él / ella / usted **tiene**\n- nosotros **tenemos** · ellos / ustedes **tienen**\n\n¿**Tienes** hermanos? – Sí, **tengo** una hermana.",
+    "fr": "Les possessifs s'accordent avec **la chose possédée** et ne changent qu'au pluriel – pas de masculin/féminin :\n\n- **mi** hermano · **mis** hermanos = mon / mes\n- **tu** madre · **tus** padres = ta / tes\n- **su** hija · **sus** hijos = sa / ses / votre (usted)\n\n**Tener** (avoir) est irrégulier :\n\n- yo **tengo** · tú **tienes** · él / ella / usted **tiene**\n- nosotros **tenemos** · ellos / ustedes **tienen**\n\n¿**Tienes** hermanos? – Sí, **tengo** una hermana."
+   }
+  },
+  {
+   "id": "es-g-este-lo",
+   "level": "A1",
+   "title": {
+    "en": "Este, esta – and “me lo llevo”",
+    "bg": "Este, esta – и „me lo llevo“",
+    "de": "Este, esta – und „me lo llevo“",
+    "fr": "Este, esta – et « me lo llevo »"
+   },
+   "body": {
+    "en": "**This** changes with gender and number:\n\n- **este** pantalón · **estos** pantalones\n- **esta** camiseta · **estas** camisetas\n\nTo avoid repeating the thing, use **lo** (masculine) or **la** (feminine) before the verb:\n\n- ¿Y el pantalón? – Me **lo** llevo. = I'll take it.\n- ¿Y la camiseta? – Me **la** pruebo. = I'll try it on.\n- ¿Me **la** puedo probar? = Can I try it on?",
+    "bg": "**Този / тази** се променя по род и число:\n\n- **este** pantalón · **estos** pantalones = този панталон · тези панталони\n- **esta** camiseta · **estas** camisetas = тази тениска · тези тениски\n\nЗа да не повтаряш нещото, слагаш **lo** (мъжки род) или **la** (женски род) пред глагола – като българското „го“ / „я“:\n\n- ¿Y el pantalón? – Me **lo** llevo. = Ще го взема.\n- ¿Y la camiseta? – Me **la** pruebo. = Ще я пробвам.\n- ¿Me **la** puedo probar? = Може ли да я пробвам?",
+    "de": "**Dieser / diese** richtet sich nach Genus und Zahl:\n\n- **este** pantalón · **estos** pantalones\n- **esta** camiseta · **estas** camisetas\n\nUm das Wort nicht zu wiederholen, setzt man **lo** (männlich) oder **la** (weiblich) vor das Verb:\n\n- ¿Y el pantalón? – Me **lo** llevo. = Ich nehme sie (die Hose).\n- ¿Y la camiseta? – Me **la** pruebo. = Ich probiere es an.\n- ¿Me **la** puedo probar? = Darf ich es anprobieren?",
+    "fr": "**Ce / cette** varie en genre et en nombre :\n\n- **este** pantalón · **estos** pantalones\n- **esta** camiseta · **estas** camisetas\n\nPour ne pas répéter le mot, on met **lo** (masculin) ou **la** (féminin) avant le verbe, comme « le / la » en français :\n\n- ¿Y el pantalón? – Me **lo** llevo. = Je le prends.\n- ¿Y la camiseta? – Me **la** pruebo. = Je l'essaie.\n- ¿Me **la** puedo probar? = Je peux l'essayer ?"
+   }
   }
  ],
  "cultureNotes": [
@@ -1784,6 +2335,21 @@
     "bg": "В кафене в Богота ще чуеш „¿me regala un tinto?“ – буквално „ще ми подарите ли едно кафе?“. Това просто значи „може ли…“, и разбира се плащаш. Много хора в Богота говорят на *usted* дори на приятели и роднини, така че не се учудвай, ако новият ти „parce“ ти говори на „Вие“.",
     "de": "In einem Café in Bogotá hörst du „¿me regala un tinto?“ – wörtlich „schenken Sie mir einen Kaffee?“. Es heißt einfach „ich hätte gern…“, und bezahlen musst du natürlich trotzdem. Viele Menschen in Bogotá siezen sogar Freunde und Familie – wundere dich also nicht, wenn dein neuer „parce“ dich mit *usted* anspricht.",
     "fr": "Dans un café de Bogotá, tu entendras « ¿me regala un tinto? » – littéralement « vous m'offrez un café ? ». Cela veut juste dire « je voudrais… », et bien sûr on paie. Beaucoup de gens à Bogotá vouvoient (*usted*) même leurs amis et leur famille : ne sois pas surpris si ton nouveau « parce » te vouvoie."
+   }
+  },
+  {
+   "id": "es-c-peru",
+   "title": {
+    "en": "Ceviche is a lunch thing",
+    "bg": "Севичето е за обед",
+    "de": "Ceviche gibt's mittags",
+    "fr": "Le ceviche, ça se mange à midi"
+   },
+   "body": {
+    "en": "In Lima, ceviche – raw fish “cooked” in lime juice with chili and onion – is eaten at lunchtime, when the fish is freshest. Many cevicherías close in the late afternoon, so don't plan a ceviche dinner! Peruvians also love “al toque” (right away) and call their friends “causa” or “pata”.",
+    "bg": "В Лима севичето – сурова риба, „сготвена“ в сок от лайм с люта чушка и лук – се яде на обед, когато рибата е най-прясна. Много „cevicherías“ затварят следобед, така че не планирай вечеря със севиче! Перуанците обичат и израза „al toque“ (веднага), а приятелите си наричат „causa“ или „pata“.",
+    "de": "In Lima isst man Ceviche – rohen Fisch, in Limettensaft mit Chili und Zwiebeln „gegart“ – zum Mittagessen, wenn der Fisch am frischesten ist. Viele Cevicherías schließen am späten Nachmittag, also plane kein Ceviche-Abendessen! Peruaner sagen auch gern „al toque“ (sofort) und nennen ihre Freunde „causa“ oder „pata“.",
+    "fr": "À Lima, le ceviche – du poisson cru « cuit » dans du jus de citron vert avec du piment et de l'oignon – se mange au déjeuner, quand le poisson est le plus frais. Beaucoup de cevicherías ferment en fin d'après-midi : ne prévois pas un dîner ceviche ! Les Péruviens adorent aussi dire « al toque » (tout de suite) et appellent leurs amis « causa » ou « pata »."
    }
   }
  ],
@@ -2508,6 +3074,306 @@
       "bg": "обожавам латино музика",
       "de": "ich liebe Latino-Musik",
       "fr": "j'adore la musique latino"
+     }
+    }
+   ]
+  },
+  {
+   "id": "es-a1-09",
+   "level": "A1",
+   "section": "core",
+   "title": {
+    "en": "Mi familia – Family",
+    "bg": "Mi familia – Семейството",
+    "de": "Mi familia – Die Familie",
+    "fr": "Mi familia – La famille"
+   },
+   "description": {
+    "en": "Talk about your family, ask about brothers, sisters and children",
+    "bg": "Разкажи за семейството си, питай за братя, сестри и деца",
+    "de": "Über deine Familie sprechen und nach Geschwistern und Kindern fragen",
+    "fr": "Parler de ta famille, demander s'il y a des frères, sœurs et enfants"
+   },
+   "items": [
+    "es-mi-familia",
+    "es-la-madre",
+    "es-el-padre",
+    "es-los-padres",
+    "es-el-hermano",
+    "es-tienes-hermanos",
+    "es-tengo-un-hermano",
+    "es-los-hijos",
+    "es-estoy-casado",
+    "es-mi-novio"
+   ],
+   "grammar": [
+    "es-g-posesivos"
+   ],
+   "exercises": [
+    {
+     "type": "fill_blank",
+     "prompt": "¿Cuántos hermanos ___?",
+     "answer": "tienes",
+     "options": [
+      "tienes",
+      "tengo",
+      "tiene"
+     ],
+     "itemId": "es-tienes-hermanos",
+     "explanation": {
+      "en": "Asking a friend (tú) → tienes.",
+      "bg": "Питаш приятел (tú) → tienes.",
+      "de": "Du fragst einen Freund (tú) → tienes.",
+      "fr": "Tu demandes à un ami (tú) → tienes."
+     }
+    },
+    {
+     "type": "fill_blank",
+     "prompt": "___ padres son de Valencia.",
+     "answer": "Mis",
+     "options": [
+      "Mis",
+      "Mi",
+      "Me"
+     ],
+     "itemId": "es-los-padres",
+     "explanation": {
+      "en": "“Padres” is plural → mis.",
+      "bg": "„Padres“ е множествено число → mis.",
+      "de": "„Padres“ ist Plural → mis.",
+      "fr": "« Padres » est au pluriel → mis."
+     }
+    },
+    {
+     "type": "choose",
+     "prompt": {
+      "en": "A friend in Buenos Aires talks about his mum like this:",
+      "bg": "Приятел от Буенос Айрес говори така за майка си:",
+      "de": "Ein Freund aus Buenos Aires spricht so über seine Mutter:",
+      "fr": "Un ami de Buenos Aires parle de sa mère comme ça :"
+     },
+     "options": [
+      "mi vieja",
+      "mi jefa",
+      "mi cucha"
+     ],
+     "answer": "mi vieja",
+     "itemId": "es-la-madre",
+     "explanation": {
+      "en": "“Mi jefa” is Mexican and “mi cucha” Colombian (Medellín). All three are affectionate.",
+      "bg": "„Mi jefa“ е мексиканско, а „mi cucha“ – колумбийско (Меделин). И трите са гальовни.",
+      "de": "„Mi jefa“ ist mexikanisch, „mi cucha“ kolumbianisch (Medellín). Alle drei sind liebevoll gemeint.",
+      "fr": "« Mi jefa » est mexicain et « mi cucha » colombien (Medellín). Les trois sont affectueux."
+     }
+    },
+    {
+     "type": "choose",
+     "prompt": {
+      "en": "“Los padres de Ana” means…",
+      "bg": "„Los padres de Ana“ означава…",
+      "de": "„Los padres de Ana“ bedeutet…",
+      "fr": "« Los padres de Ana » veut dire…"
+     },
+     "options": [
+      {
+       "en": "Ana's parents",
+       "bg": "родителите на Ана",
+       "de": "Anas Eltern",
+       "fr": "les parents d'Ana"
+      },
+      {
+       "en": "Ana's fathers",
+       "bg": "бащите на Ана",
+       "de": "Anas Väter",
+       "fr": "les pères d'Ana"
+      },
+      {
+       "en": "Ana's relatives",
+       "bg": "роднините на Ана",
+       "de": "Anas Verwandte",
+       "fr": "la famille élargie d'Ana"
+      }
+     ],
+     "answer": {
+      "en": "Ana's parents",
+      "bg": "родителите на Ана",
+      "de": "Anas Eltern",
+      "fr": "les parents d'Ana"
+     },
+     "itemId": "es-los-padres"
+    },
+    {
+     "type": "fill_blank",
+     "prompt": "Mi hermana ___ casada.",
+     "answer": "está",
+     "options": [
+      "está",
+      "es",
+      "tiene"
+     ],
+     "itemId": "es-estoy-casado",
+     "explanation": {
+      "en": "Marital status goes with estar.",
+      "bg": "Семейното положение се изразява с estar.",
+      "de": "Der Familienstand steht mit estar.",
+      "fr": "La situation familiale se dit avec estar."
+     }
+    },
+    {
+     "type": "order_words",
+     "sentence": "mi hermana tiene dos hijos",
+     "translation": {
+      "en": "my sister has two children",
+      "bg": "сестра ми има две деца",
+      "de": "meine Schwester hat zwei Kinder",
+      "fr": "ma sœur a deux enfants"
+     }
+    }
+   ]
+  },
+  {
+   "id": "es-a1-10",
+   "level": "A1",
+   "section": "core",
+   "title": {
+    "en": "De compras – Shopping",
+    "bg": "De compras – На пазар",
+    "de": "De compras – Einkaufen",
+    "fr": "De compras – Faire du shopping"
+   },
+   "description": {
+    "en": "Ask for sizes, try clothes on, pay by card or in cash",
+    "bg": "Питай за размер, пробвай дрехи, плати с карта или в брой",
+    "de": "Nach Größen fragen, Kleidung anprobieren, mit Karte oder bar zahlen",
+    "fr": "Demander une taille, essayer des vêtements, payer par carte ou en espèces"
+   },
+   "items": [
+    "es-tiene",
+    "es-solo-estoy-mirando",
+    "es-me-lo-puedo-probar",
+    "es-la-talla",
+    "es-este",
+    "es-la-camiseta",
+    "es-me-lo-llevo",
+    "es-pagar-con-tarjeta",
+    "es-en-efectivo",
+    "es-el-dinero"
+   ],
+   "grammar": [
+    "es-g-este-lo"
+   ],
+   "exercises": [
+    {
+     "type": "fill_blank",
+     "prompt": "¿Cuánto cuesta ___ camiseta?",
+     "answer": "esta",
+     "options": [
+      "esta",
+      "este",
+      "estos"
+     ],
+     "itemId": "es-este",
+     "explanation": {
+      "en": "“Camiseta” is feminine singular → esta.",
+      "bg": "„Camiseta“ е женски род, единствено число → esta.",
+      "de": "„Camiseta“ ist weiblich, Singular → esta.",
+      "fr": "« Camiseta » est féminin singulier → esta."
+     }
+    },
+    {
+     "type": "fill_blank",
+     "prompt": "¿La camiseta? Me ___ llevo.",
+     "answer": "la",
+     "options": [
+      "la",
+      "lo",
+      "le"
+     ],
+     "itemId": "es-me-lo-llevo",
+     "explanation": {
+      "en": "La camiseta → me la llevo.",
+      "bg": "La camiseta → me la llevo (ще я взема).",
+      "de": "La camiseta → me la llevo.",
+      "fr": "La camiseta → me la llevo."
+     }
+    },
+    {
+     "type": "choose",
+     "prompt": {
+      "en": "In a shop in Buenos Aires you ask for a T-shirt:",
+      "bg": "В магазин в Буенос Айрес искаш тениска:",
+      "de": "In einem Laden in Buenos Aires fragst du nach einem T-Shirt:",
+      "fr": "Dans une boutique de Buenos Aires, tu demandes un T-shirt :"
+     },
+     "options": [
+      "¿Tiene remeras?",
+      "¿Tiene playeras?",
+      "¿Tiene camisas?"
+     ],
+     "answer": "¿Tiene remeras?",
+     "itemId": "es-la-camiseta",
+     "explanation": {
+      "en": "“Playera” is Mexican and “camisa” is a shirt with buttons.",
+      "bg": "„Playera“ е мексиканско, а „camisa“ е риза с копчета.",
+      "de": "„Playera“ ist mexikanisch, „camisa“ ist ein Hemd mit Knöpfen.",
+      "fr": "« Playera » est mexicain et « camisa », c'est une chemise à boutons."
+     }
+    },
+    {
+     "type": "choose",
+     "prompt": {
+      "en": "The cashier asks “¿En efectivo o con tarjeta?”. She wants to know…",
+      "bg": "Касиерката пита „¿En efectivo o con tarjeta?“. Иска да знае…",
+      "de": "Die Kassiererin fragt „¿En efectivo o con tarjeta?“. Sie möchte wissen…",
+      "fr": "La caissière demande « ¿En efectivo o con tarjeta? ». Elle veut savoir…"
+     },
+     "options": [
+      {
+       "en": "how you'll pay",
+       "bg": "как ще платиш",
+       "de": "wie du bezahlst",
+       "fr": "comment tu vas payer"
+      },
+      {
+       "en": "your size",
+       "bg": "размера ти",
+       "de": "deine Größe",
+       "fr": "ta taille"
+      },
+      {
+       "en": "if you want a bag",
+       "bg": "дали искаш торбичка",
+       "de": "ob du eine Tüte willst",
+       "fr": "si tu veux un sac"
+      }
+     ],
+     "answer": {
+      "en": "how you'll pay",
+      "bg": "как ще платиш",
+      "de": "wie du bezahlst",
+      "fr": "comment tu vas payer"
+     },
+     "itemId": "es-en-efectivo"
+    },
+    {
+     "type": "fill_blank",
+     "prompt": "No, gracias, solo estoy ___.",
+     "answer": "mirando",
+     "options": [
+      "mirando",
+      "mirar",
+      "miro"
+     ],
+     "itemId": "es-solo-estoy-mirando"
+    },
+    {
+     "type": "order_words",
+     "sentence": "busco una camiseta de mi talla",
+     "translation": {
+      "en": "I'm looking for a T-shirt in my size",
+      "bg": "търся тениска в моя размер",
+      "de": "ich suche ein T-Shirt in meiner Größe",
+      "fr": "je cherche un T-shirt à ma taille"
      }
     }
    ]
@@ -3433,6 +4299,290 @@
      "item": "es-tu-eres"
     }
    }
+  },
+  {
+   "id": "es-r-lima",
+   "section": "core",
+   "level": "A1",
+   "title": {
+    "en": "A Saturday in Lima",
+    "bg": "Събота в Лима",
+    "de": "Ein Samstag in Lima",
+    "fr": "Un samedi à Lima"
+   },
+   "sentences": [
+    {
+     "text": "Me llamo Lucía y soy de Lima, la capital de Perú.",
+     "translations": {
+      "en": "My name is Lucía and I'm from Lima, the capital of Peru.",
+      "bg": "Казвам се Лусия и съм от Лима, столицата на Перу.",
+      "de": "Ich heiße Lucía und komme aus Lima, der Hauptstadt von Peru.",
+      "fr": "Je m'appelle Lucía et je suis de Lima, la capitale du Pérou."
+     }
+    },
+    {
+     "text": "Vivo con mis padres y mi hermano pequeño.",
+     "translations": {
+      "en": "I live with my parents and my little brother.",
+      "bg": "Живея с родителите си и малкия си брат.",
+      "de": "Ich wohne bei meinen Eltern und meinem kleinen Bruder.",
+      "fr": "J'habite avec mes parents et mon petit frère."
+     }
+    },
+    {
+     "text": "Los sábados voy de compras con mi madre.",
+     "translations": {
+      "en": "On Saturdays I go shopping with my mother.",
+      "bg": "В събота ходя на пазар с майка си.",
+      "de": "Samstags gehe ich mit meiner Mutter einkaufen.",
+      "fr": "Le samedi, je fais du shopping avec ma mère."
+     }
+    },
+    {
+     "text": "Hoy busco una camiseta para el cumpleaños de mi novio.",
+     "translations": {
+      "en": "Today I'm looking for a T-shirt for my boyfriend's birthday.",
+      "bg": "Днес търся тениска за рождения ден на приятеля ми.",
+      "de": "Heute suche ich ein T-Shirt zum Geburtstag meines Freundes.",
+      "fr": "Aujourd'hui, je cherche un T-shirt pour l'anniversaire de mon copain."
+     }
+    },
+    {
+     "text": "—¿Tiene esta camiseta en una talla más grande? —Sí, claro.",
+     "translations": {
+      "en": "“Do you have this T-shirt in a bigger size?” “Yes, of course.”",
+      "bg": "– Имате ли тази тениска в по-голям размер? – Да, разбира се.",
+      "de": "„Haben Sie dieses T-Shirt eine Nummer größer?“ – „Ja, natürlich.“",
+      "fr": "« Vous avez ce T-shirt dans une taille plus grande ? » – « Oui, bien sûr. »"
+     }
+    },
+    {
+     "text": "Es perfecta. ¡Me la llevo!",
+     "translations": {
+      "en": "It's perfect. I'll take it!",
+      "bg": "Идеална е. Ще я взема!",
+      "de": "Es ist perfekt. Ich nehme es!",
+      "fr": "Il est parfait. Je le prends !"
+     }
+    },
+    {
+     "text": "Pago con tarjeta porque no tengo mucho dinero en efectivo.",
+     "translations": {
+      "en": "I pay by card because I don't have much cash.",
+      "bg": "Плащам с карта, защото нямам много пари в брой.",
+      "de": "Ich zahle mit Karte, weil ich nicht viel Bargeld habe.",
+      "fr": "Je paie par carte parce que je n'ai pas beaucoup d'argent liquide."
+     }
+    },
+    {
+     "text": "Después comemos un ceviche con toda la familia. ¡Qué bacán!",
+     "translations": {
+      "en": "Afterwards we eat ceviche with the whole family. How cool!",
+      "bg": "После ядем севиче с цялото семейство. Страхотно!",
+      "de": "Danach essen wir mit der ganzen Familie Ceviche. Wie cool!",
+      "fr": "Après, on mange un ceviche avec toute la famille. Trop bien !"
+     }
+    }
+   ],
+   "glossary": {
+    "capital": {
+     "translations": {
+      "en": "capital",
+      "bg": "столица",
+      "de": "Hauptstadt",
+      "fr": "capitale"
+     }
+    },
+    "vivo": {
+     "translations": {
+      "en": "I live",
+      "bg": "живея",
+      "de": "ich wohne",
+      "fr": "j'habite"
+     }
+    },
+    "padres": {
+     "item": "es-los-padres"
+    },
+    "hermano": {
+     "item": "es-el-hermano"
+    },
+    "pequeño": {
+     "translations": {
+      "en": "small / little",
+      "bg": "малък",
+      "de": "klein",
+      "fr": "petit"
+     }
+    },
+    "sábados": {
+     "translations": {
+      "en": "Saturdays",
+      "bg": "съботите (в събота)",
+      "de": "samstags",
+      "fr": "le samedi"
+     }
+    },
+    "voy": {
+     "translations": {
+      "en": "I go",
+      "bg": "отивам / ходя",
+      "de": "ich gehe",
+      "fr": "je vais"
+     }
+    },
+    "compras": {
+     "translations": {
+      "en": "shopping (ir de compras = to go shopping)",
+      "bg": "покупки (ir de compras = ходя на пазар)",
+      "de": "Einkäufe (ir de compras = einkaufen gehen)",
+      "fr": "achats (ir de compras = faire du shopping)"
+     }
+    },
+    "madre": {
+     "item": "es-la-madre"
+    },
+    "hoy": {
+     "item": "es-hoy"
+    },
+    "busco": {
+     "translations": {
+      "en": "I'm looking for",
+      "bg": "търся",
+      "de": "ich suche",
+      "fr": "je cherche"
+     }
+    },
+    "camiseta": {
+     "item": "es-la-camiseta"
+    },
+    "cumpleaños": {
+     "translations": {
+      "en": "birthday",
+      "bg": "рожден ден",
+      "de": "Geburtstag",
+      "fr": "anniversaire"
+     }
+    },
+    "novio": {
+     "item": "es-mi-novio"
+    },
+    "tiene": {
+     "item": "es-tiene"
+    },
+    "esta": {
+     "item": "es-este"
+    },
+    "talla": {
+     "item": "es-la-talla"
+    },
+    "más": {
+     "translations": {
+      "en": "more",
+      "bg": "повече / по-",
+      "de": "mehr",
+      "fr": "plus"
+     }
+    },
+    "grande": {
+     "translations": {
+      "en": "big",
+      "bg": "голям",
+      "de": "groß",
+      "fr": "grand"
+     }
+    },
+    "claro": {
+     "translations": {
+      "en": "of course",
+      "bg": "разбира се",
+      "de": "klar / natürlich",
+      "fr": "bien sûr"
+     }
+    },
+    "perfecta": {
+     "translations": {
+      "en": "perfect",
+      "bg": "идеална / перфектна",
+      "de": "perfekt",
+      "fr": "parfaite"
+     }
+    },
+    "llevo": {
+     "item": "es-me-lo-llevo"
+    },
+    "pago": {
+     "translations": {
+      "en": "I pay",
+      "bg": "плащам",
+      "de": "ich zahle",
+      "fr": "je paie"
+     }
+    },
+    "tarjeta": {
+     "item": "es-pagar-con-tarjeta"
+    },
+    "porque": {
+     "translations": {
+      "en": "because",
+      "bg": "защото",
+      "de": "weil",
+      "fr": "parce que"
+     }
+    },
+    "mucho": {
+     "translations": {
+      "en": "much / a lot",
+      "bg": "много",
+      "de": "viel",
+      "fr": "beaucoup"
+     }
+    },
+    "dinero": {
+     "item": "es-el-dinero"
+    },
+    "efectivo": {
+     "item": "es-en-efectivo"
+    },
+    "después": {
+     "translations": {
+      "en": "afterwards",
+      "bg": "после",
+      "de": "danach",
+      "fr": "après"
+     }
+    },
+    "comemos": {
+     "translations": {
+      "en": "we eat",
+      "bg": "ядем",
+      "de": "wir essen",
+      "fr": "on mange"
+     }
+    },
+    "ceviche": {
+     "translations": {
+      "en": "ceviche (raw fish marinated in lime)",
+      "bg": "севиче (сурова риба в лайм)",
+      "de": "Ceviche (roher Fisch in Limette)",
+      "fr": "ceviche (poisson cru mariné au citron vert)"
+     }
+    },
+    "toda": {
+     "translations": {
+      "en": "all / the whole",
+      "bg": "цялото",
+      "de": "ganze",
+      "fr": "toute"
+     }
+    },
+    "familia": {
+     "item": "es-mi-familia"
+    },
+    "bacán": {
+     "item": "es-que-bacan"
+    }
+   }
   }
  ],
  "places": [
@@ -3558,6 +4708,28 @@
     "es-un-tinto"
    ],
    "cultureNote": "es-c-colombia"
+  },
+  {
+   "id": "es-p-lima",
+   "section": "core",
+   "name": "Lima",
+   "country": "Peru",
+   "lat": -12.046,
+   "lng": -77.043,
+   "unlockAfterLesson": "es-a1-10",
+   "description": {
+    "en": "Peru's capital on the Pacific – world-famous for its food and its clear, friendly Spanish.",
+    "bg": "Столицата на Перу на брега на Тихия океан – световноизвестна с кухнята си и ясния, приветлив испански.",
+    "de": "Perus Hauptstadt am Pazifik – weltberühmt für ihr Essen und ihr klares, freundliches Spanisch.",
+    "fr": "La capitale du Pérou, au bord du Pacifique – célèbre pour sa cuisine et son espagnol clair et chaleureux."
+   },
+   "localItems": [
+    "es-que-bacan",
+    "es-causa",
+    "es-al-toque"
+   ],
+   "cultureNote": "es-c-peru",
+   "reading": "es-r-lima"
   }
  ]
 }

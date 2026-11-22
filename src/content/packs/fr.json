@@ -1,5 +1,5 @@
 {
- "version": "1.1.0",
+ "version": "1.2.0",
  "language": {
   "code": "fr",
   "name": {
@@ -1538,6 +1538,434 @@
     "fr-CH": "le natel",
     "fr-CA": "le cellulaire / le cell"
    }
+  },
+  {
+   "id": "fr-la-famille",
+   "text": "la famille",
+   "kind": "word",
+   "translations": {
+    "en": "the family",
+    "bg": "семейството",
+    "de": "die Familie",
+    "es": "la familia"
+   },
+   "translationStatus": {
+    "en": "auto",
+    "bg": "auto",
+    "de": "auto",
+    "es": "auto"
+   }
+  },
+  {
+   "id": "fr-la-mere",
+   "text": "la mère / le père",
+   "kind": "phrase",
+   "translations": {
+    "en": "the mother / the father",
+    "bg": "майката / бащата",
+    "de": "die Mutter / der Vater",
+    "es": "la madre / el padre"
+   },
+   "translationStatus": {
+    "en": "auto",
+    "bg": "auto",
+    "de": "auto",
+    "es": "auto"
+   },
+   "native": "maman / papa",
+   "notes": {
+    "en": "Adults also say “ma mère / mon père” about their parents, but “maman / papa” when talking to them.",
+    "bg": "Възрастните казват „ma mère / mon père“, когато говорят за родителите си, но „maman / papa“, когато се обръщат към тях.",
+    "de": "Erwachsene sagen „ma mère / mon père“, wenn sie über ihre Eltern sprechen, aber „maman / papa“, wenn sie mit ihnen reden.",
+    "es": "Los adultos dicen «ma mère / mon père» al hablar de sus padres, pero «maman / papa» al hablarles a ellos."
+   }
+  },
+  {
+   "id": "fr-les-parents",
+   "text": "les parents",
+   "kind": "word",
+   "translations": {
+    "en": "the parents (also: relatives)",
+    "bg": "родителите (също: роднините)",
+    "de": "die Eltern (auch: Verwandte)",
+    "es": "los padres (también: parientes)"
+   },
+   "translationStatus": {
+    "en": "auto",
+    "bg": "auto",
+    "de": "auto",
+    "es": "auto"
+   }
+  },
+  {
+   "id": "fr-le-frere",
+   "text": "le frère / la sœur",
+   "kind": "phrase",
+   "translations": {
+    "en": "the brother / the sister",
+    "bg": "братът / сестрата",
+    "de": "der Bruder / die Schwester",
+    "es": "el hermano / la hermana"
+   },
+   "translationStatus": {
+    "en": "auto",
+    "bg": "auto",
+    "de": "auto",
+    "es": "auto"
+   },
+   "slang": {
+    "fr-FR": "le frangin / la frangine",
+    "fr-BE": "le frère / la sœur",
+    "fr-CH": "le frère / la sœur",
+    "fr-CA": "le frère / la sœur"
+   }
+  },
+  {
+   "id": "fr-tu-as-des-freres",
+   "text": "tu as des frères et sœurs ?",
+   "kind": "sentence",
+   "translations": {
+    "en": "do you have brothers and sisters?",
+    "bg": "имаш ли братя и сестри?",
+    "de": "hast du Geschwister?",
+    "es": "¿tienes hermanos?"
+   },
+   "translationStatus": {
+    "en": "auto",
+    "bg": "auto",
+    "de": "auto",
+    "es": "auto"
+   },
+   "native": "t'as des frères et sœurs ?",
+   "notes": {
+    "en": "In speech, “tu as” often becomes “t'as”.",
+    "bg": "В говоримия език „tu as“ често става „t'as“.",
+    "de": "Gesprochen wird aus „tu as“ oft „t'as“.",
+    "es": "Al hablar, «tu as» se convierte a menudo en «t'as»."
+   }
+  },
+  {
+   "id": "fr-jai-une-soeur",
+   "text": "j'ai une sœur et deux frères",
+   "kind": "sentence",
+   "translations": {
+    "en": "I have one sister and two brothers",
+    "bg": "имам една сестра и двама братя",
+    "de": "ich habe eine Schwester und zwei Brüder",
+    "es": "tengo una hermana y dos hermanos"
+   },
+   "translationStatus": {
+    "en": "auto",
+    "bg": "auto",
+    "de": "auto",
+    "es": "auto"
+   }
+  },
+  {
+   "id": "fr-les-enfants",
+   "text": "les enfants",
+   "kind": "word",
+   "translations": {
+    "en": "the children",
+    "bg": "децата",
+    "de": "die Kinder",
+    "es": "los niños / los hijos"
+   },
+   "translationStatus": {
+    "en": "auto",
+    "bg": "auto",
+    "de": "auto",
+    "es": "auto"
+   },
+   "slang": {
+    "fr-FR": "les gamins / les gosses",
+    "fr-BE": "les gamins",
+    "fr-CH": "les gamins / les gosses",
+    "fr-CA": "les jeunes / les flos"
+   },
+   "notes": {
+    "en": "Careful in Québec: “gosses” is vulgar there (it means testicles!). Say “les enfants” or “les jeunes”.",
+    "bg": "Внимавай в Квебек: там „gosses“ е вулгарна дума (означава тестиси!). Казвай „les enfants“ или „les jeunes“.",
+    "de": "Vorsicht in Québec: „gosses“ ist dort vulgär (es bedeutet Hoden!). Sag lieber „les enfants“ oder „les jeunes“.",
+    "es": "Cuidado en Quebec: allí «gosses» es vulgar (¡significa testículos!). Di «les enfants» o «les jeunes»."
+   }
+  },
+  {
+   "id": "fr-je-suis-marie",
+   "text": "je suis marié / mariée",
+   "kind": "phrase",
+   "translations": {
+    "en": "I'm married",
+    "bg": "женен съм / омъжена съм",
+    "de": "ich bin verheiratet",
+    "es": "estoy casado / casada"
+   },
+   "translationStatus": {
+    "en": "auto",
+    "bg": "auto",
+    "de": "auto",
+    "es": "auto"
+   },
+   "notes": {
+    "en": "Also: je suis célibataire (single), je suis pacsé(e) (in a civil partnership – very common in France).",
+    "bg": "Също: je suis célibataire (необвързан/а), je suis pacsé(e) (в граждански съюз – много често във Франция).",
+    "de": "Auch: je suis célibataire (ledig), je suis pacsé(e) (in eingetragener Partnerschaft – in Frankreich sehr verbreitet).",
+    "es": "También: je suis célibataire (soltero/a), je suis pacsé(e) (pareja de hecho, muy común en Francia)."
+   }
+  },
+  {
+   "id": "fr-mon-copain",
+   "text": "mon copain / ma copine",
+   "kind": "phrase",
+   "translations": {
+    "en": "my boyfriend / my girlfriend (or a friend)",
+    "bg": "приятелят ми / приятелката ми (гаджето ми)",
+    "de": "mein Freund / meine Freundin",
+    "es": "mi novio / mi novia (o un amigo)"
+   },
+   "translationStatus": {
+    "en": "auto",
+    "bg": "auto",
+    "de": "auto",
+    "es": "auto"
+   },
+   "slang": {
+    "fr-FR": "mon copain / ma copine",
+    "fr-BE": "mon copain / ma copine",
+    "fr-CH": "mon copain / ma copine",
+    "fr-CA": "mon chum / ma blonde"
+   },
+   "notes": {
+    "en": "“Mon copain” can be just a friend or a boyfriend – context decides. “Mon petit copain” is clearly a boyfriend.",
+    "bg": "„Mon copain“ може да е просто приятел или гадже – контекстът решава. „Mon petit copain“ е определено гадже.",
+    "de": "„Mon copain“ kann ein Kumpel oder der feste Freund sein – der Kontext entscheidet. „Mon petit copain“ ist eindeutig der Partner.",
+    "es": "«Mon copain» puede ser un amigo o el novio: decide el contexto. «Mon petit copain» es claramente el novio."
+   }
+  },
+  {
+   "id": "fr-les-grands-parents",
+   "text": "les grands-parents",
+   "kind": "word",
+   "translations": {
+    "en": "the grandparents",
+    "bg": "бабата и дядото",
+    "de": "die Großeltern",
+    "es": "los abuelos"
+   },
+   "translationStatus": {
+    "en": "auto",
+    "bg": "auto",
+    "de": "auto",
+    "es": "auto"
+   },
+   "native": "papi et mamie"
+  },
+  {
+   "id": "fr-lundi",
+   "text": "lundi",
+   "kind": "word",
+   "translations": {
+    "en": "Monday",
+    "bg": "понеделник",
+    "de": "Montag",
+    "es": "lunes"
+   },
+   "translationStatus": {
+    "en": "auto",
+    "bg": "auto",
+    "de": "auto",
+    "es": "auto"
+   },
+   "pos": "noun",
+   "gender": "m"
+  },
+  {
+   "id": "fr-mardi",
+   "text": "mardi",
+   "kind": "word",
+   "translations": {
+    "en": "Tuesday",
+    "bg": "вторник",
+    "de": "Dienstag",
+    "es": "martes"
+   },
+   "translationStatus": {
+    "en": "auto",
+    "bg": "auto",
+    "de": "auto",
+    "es": "auto"
+   },
+   "pos": "noun",
+   "gender": "m"
+  },
+  {
+   "id": "fr-mercredi",
+   "text": "mercredi",
+   "kind": "word",
+   "translations": {
+    "en": "Wednesday",
+    "bg": "сряда",
+    "de": "Mittwoch",
+    "es": "miércoles"
+   },
+   "translationStatus": {
+    "en": "auto",
+    "bg": "auto",
+    "de": "auto",
+    "es": "auto"
+   },
+   "pos": "noun",
+   "gender": "m",
+   "notes": {
+    "en": "Many French schoolchildren have Wednesday afternoon off, so parents often work part-time that day.",
+    "bg": "Много френски ученици нямат училище в сряда следобед, затова родителите често работят по-малко този ден.",
+    "de": "Viele französische Schulkinder haben am Mittwochnachmittag frei, deshalb arbeiten Eltern an diesem Tag oft weniger.",
+    "es": "Muchos escolares franceses no tienen clase el miércoles por la tarde, así que los padres a menudo trabajan menos ese día."
+   }
+  },
+  {
+   "id": "fr-jeudi",
+   "text": "jeudi",
+   "kind": "word",
+   "translations": {
+    "en": "Thursday",
+    "bg": "четвъртък",
+    "de": "Donnerstag",
+    "es": "jueves"
+   },
+   "translationStatus": {
+    "en": "auto",
+    "bg": "auto",
+    "de": "auto",
+    "es": "auto"
+   },
+   "pos": "noun",
+   "gender": "m"
+  },
+  {
+   "id": "fr-vendredi",
+   "text": "vendredi",
+   "kind": "word",
+   "translations": {
+    "en": "Friday",
+    "bg": "петък",
+    "de": "Freitag",
+    "es": "viernes"
+   },
+   "translationStatus": {
+    "en": "auto",
+    "bg": "auto",
+    "de": "auto",
+    "es": "auto"
+   },
+   "pos": "noun",
+   "gender": "m"
+  },
+  {
+   "id": "fr-samedi",
+   "text": "samedi",
+   "kind": "word",
+   "translations": {
+    "en": "Saturday",
+    "bg": "събота",
+    "de": "Samstag",
+    "es": "sábado"
+   },
+   "translationStatus": {
+    "en": "auto",
+    "bg": "auto",
+    "de": "auto",
+    "es": "auto"
+   },
+   "pos": "noun",
+   "gender": "m"
+  },
+  {
+   "id": "fr-dimanche",
+   "text": "dimanche",
+   "kind": "word",
+   "translations": {
+    "en": "Sunday",
+    "bg": "неделя",
+    "de": "Sonntag",
+    "es": "domingo"
+   },
+   "translationStatus": {
+    "en": "auto",
+    "bg": "auto",
+    "de": "auto",
+    "es": "auto"
+   },
+   "pos": "noun",
+   "gender": "m"
+  },
+  {
+   "id": "fr-la-semaine-prochaine",
+   "text": "la semaine prochaine",
+   "kind": "phrase",
+   "translations": {
+    "en": "next week",
+    "bg": "следващата седмица",
+    "de": "nächste Woche",
+    "es": "la semana que viene"
+   },
+   "translationStatus": {
+    "en": "auto",
+    "bg": "auto",
+    "de": "auto",
+    "es": "auto"
+   },
+   "slang": {
+    "fr-FR": "la semaine prochaine",
+    "fr-CA": "la semaine prochaine (weekend = la fin de semaine)"
+   }
+  },
+  {
+   "id": "fr-ca-vous-convient",
+   "text": "ça vous convient ?",
+   "kind": "phrase",
+   "translations": {
+    "en": "does that suit you? (formal)",
+    "bg": "удобно ли Ви е?",
+    "de": "passt Ihnen das?",
+    "es": "¿le viene bien?"
+   },
+   "translationStatus": {
+    "en": "auto",
+    "bg": "auto",
+    "de": "auto",
+    "es": "auto"
+   },
+   "native": "ça vous va ?",
+   "notes": {
+    "en": "With a colleague you say “tu”: ça te convient ? / ça te va ?",
+    "bg": "С колега, с когото сте на „ти“: ça te convient ? / ça te va ?",
+    "de": "Mit einem Kollegen, den du duzt: ça te convient ? / ça te va ?",
+    "es": "Con un colega al que tuteas: ça te convient ? / ça te va ?"
+   }
+  },
+  {
+   "id": "fr-on-peut-decaler",
+   "text": "on peut décaler ?",
+   "kind": "sentence",
+   "translations": {
+    "en": "can we move it? (reschedule)",
+    "bg": "може ли да го преместим? (за друг час / ден)",
+    "de": "können wir es verschieben?",
+    "es": "¿podemos cambiarlo de día / hora?"
+   },
+   "translationStatus": {
+    "en": "auto",
+    "bg": "auto",
+    "de": "auto",
+    "es": "auto"
+   },
+   "notes": {
+    "en": "“Décaler” = to shift a meeting a little. “Reporter” = to postpone, “annuler” = to cancel.",
+    "bg": "„Décaler“ = да преместиш среща малко по-напред или назад. „Reporter“ = да отложиш, „annuler“ = да отмениш.",
+    "de": "„Décaler“ = einen Termin etwas verschieben. „Reporter“ = vertagen, „annuler“ = absagen.",
+    "es": "«Décaler» = mover un poco una reunión. «Reporter» = aplazar, «annuler» = cancelar."
+   }
   }
  ],
  "grammarNotes": [
@@ -1603,6 +2031,38 @@
     "bg": "Най-лесният начин да говориш за бъдещето: **aller** + инфинитив, като българското „ще“ / „ей сега ще“.\n\n- je **vais** · tu **vas** · il / elle / on **va** · nous **allons** · vous **allez** · ils / elles **vont**\n\n- Je **vais rappeler** plus tard. = Ще се обадя пак по-късно.\n- Il **va envoyer** un mail. = Той ще изпрати имейл.\n- On **va se voir** demain. = Ще се видим утре.",
     "de": "Die einfachste Art, über die Zukunft zu sprechen: **aller** + Infinitiv, wie „ich werde gleich…“.\n\n- je **vais** · tu **vas** · il / elle / on **va** · nous **allons** · vous **allez** · ils / elles **vont**\n\n- Je **vais rappeler** plus tard. = Ich rufe später zurück.\n- Il **va envoyer** un mail. = Er wird eine E-Mail schicken.\n- On **va se voir** demain. = Wir sehen uns morgen.",
     "es": "La forma más fácil de hablar del futuro: **aller** + infinitivo, igual que «ir a» en español.\n\n- je **vais** · tu **vas** · il / elle / on **va** · nous **allons** · vous **allez** · ils / elles **vont**\n\n- Je **vais rappeler** plus tard. = Voy a llamar más tarde.\n- Il **va envoyer** un mail. = Va a enviar un correo.\n- On **va se voir** demain. = Nos vamos a ver mañana."
+   }
+  },
+  {
+   "id": "fr-g-possessifs",
+   "level": "A1",
+   "title": {
+    "en": "Mon, ma, mes + avoir",
+    "bg": "Mon, ma, mes + avoir",
+    "de": "Mon, ma, mes + avoir",
+    "es": "Mon, ma, mes + avoir"
+   },
+   "body": {
+    "en": "Possessives agree with the **thing owned**:\n\n- **mon** frère · **ma** sœur · **mes** parents = my\n- **ton** père · **ta** mère · **tes** enfants = your (tu)\n- **son** copain · **sa** copine · **ses** grands-parents = his / her\n\nBefore a vowel, use **mon / ton / son** even for feminine words: **mon** amie, **ton** école.\n\n**Avoir** (to have):\n\n- j'**ai** · tu **as** · il / elle / on **a**\n- nous **avons** · vous **avez** · ils / elles **ont**",
+    "bg": "Притежателните думи се съгласуват с **притежаваното**:\n\n- **mon** frère · **ma** sœur · **mes** parents = моят брат · моята сестра · моите родители\n- **ton** père · **ta** mère · **tes** enfants = твоят / твоята / твоите\n- **son** copain · **sa** copine · **ses** grands-parents = неговият / нейният / техните\n\nВнимание: „son / sa“ не показва дали притежателят е мъж или жена – „sa sœur“ е и „неговата сестра“, и „нейната сестра“.\n\nПред гласна се използва **mon / ton / son** дори за женски род: **mon** amie, **ton** école.\n\n**Avoir** (имам):\n\n- j'**ai** · tu **as** · il / elle / on **a**\n- nous **avons** · vous **avez** · ils / elles **ont**",
+    "de": "Possessivbegleiter richten sich nach dem **Besitz**, nicht nach dem Besitzer:\n\n- **mon** frère · **ma** sœur · **mes** parents = mein / meine\n- **ton** père · **ta** mère · **tes** enfants = dein / deine\n- **son** copain · **sa** copine · **ses** grands-parents = sein / ihr\n\nVor einem Vokal steht **mon / ton / son** auch bei weiblichen Wörtern: **mon** amie, **ton** école.\n\n**Avoir** (haben):\n\n- j'**ai** · tu **as** · il / elle / on **a**\n- nous **avons** · vous **avez** · ils / elles **ont**",
+    "es": "Los posesivos concuerdan con **lo poseído** y, a diferencia del español, también en género:\n\n- **mon** frère · **ma** sœur · **mes** parents = mi / mis\n- **ton** père · **ta** mère · **tes** enfants = tu / tus\n- **son** copain · **sa** copine · **ses** grands-parents = su / sus\n\nDelante de vocal se usa **mon / ton / son** incluso con palabras femeninas: **mon** amie, **ton** école.\n\n**Avoir** (tener):\n\n- j'**ai** · tu **as** · il / elle / on **a**\n- nous **avons** · vous **avez** · ils / elles **ont**"
+   }
+  },
+  {
+   "id": "fr-g-jours",
+   "level": "A1",
+   "title": {
+    "en": "Lundi or le lundi?",
+    "bg": "Lundi или le lundi?",
+    "de": "Lundi oder le lundi?",
+    "es": "¿Lundi o le lundi?"
+   },
+   "body": {
+    "en": "Days are masculine and written with a small letter.\n\n- **Lundi**, j'ai une réunion. = (This) Monday I have a meeting. → one specific day, no article\n- **Le lundi**, je travaille de chez moi. = On Mondays I work from home. → every week\n\nUseful: **à lundi !** = see you on Monday! · **du lundi au vendredi** = from Monday to Friday.",
+    "bg": "Дните са от мъжки род и се пишат с малка буква.\n\n- **Lundi**, j'ai une réunion. = В понеделник (този) имам среща. → един конкретен ден, без член\n- **Le lundi**, je travaille de chez moi. = В понеделник (всеки) работя от вкъщи. → всяка седмица\n\nПолезно: **à lundi !** = до понеделник! · **du lundi au vendredi** = от понеделник до петък.",
+    "de": "Wochentage sind männlich und werden kleingeschrieben.\n\n- **Lundi**, j'ai une réunion. = (Diesen) Montag habe ich ein Meeting. → ein bestimmter Tag, ohne Artikel\n- **Le lundi**, je travaille de chez moi. = Montags arbeite ich von zu Hause. → jede Woche\n\nPraktisch: **à lundi !** = bis Montag! · **du lundi au vendredi** = von Montag bis Freitag.",
+    "es": "Los días son masculinos y se escriben con minúscula, como en español.\n\n- **Lundi**, j'ai une réunion. = El lunes tengo una reunión. → un día concreto, sin artículo\n- **Le lundi**, je travaille de chez moi. = Los lunes trabajo desde casa. → cada semana\n\nÚtil: **à lundi !** = ¡hasta el lunes! · **du lundi au vendredi** = de lunes a viernes."
    }
   }
  ],
@@ -2485,6 +2945,298 @@
       "bg": "той е на среща до обяд",
       "de": "er ist bis Mittag in einer Besprechung",
       "es": "está en una reunión hasta mediodía"
+     }
+    }
+   ]
+  },
+  {
+   "id": "fr-a1-08",
+   "level": "A1",
+   "section": "core",
+   "title": {
+    "en": "Ma famille – Family",
+    "bg": "Ma famille – Семейството",
+    "de": "Ma famille – Die Familie",
+    "es": "Ma famille – La familia"
+   },
+   "description": {
+    "en": "Talk about your family, partner and children – and how they say it in Québec",
+    "bg": "Разкажи за семейството, партньора и децата си – и как го казват в Квебек",
+    "de": "Über Familie, Partner und Kinder sprechen – und wie man es in Québec sagt",
+    "es": "Hablar de tu familia, tu pareja y tus hijos, y cómo se dice en Quebec"
+   },
+   "items": [
+    "fr-la-famille",
+    "fr-la-mere",
+    "fr-les-parents",
+    "fr-le-frere",
+    "fr-tu-as-des-freres",
+    "fr-jai-une-soeur",
+    "fr-les-enfants",
+    "fr-je-suis-marie",
+    "fr-mon-copain",
+    "fr-les-grands-parents"
+   ],
+   "grammar": [
+    "fr-g-possessifs"
+   ],
+   "exercises": [
+    {
+     "type": "fill_blank",
+     "prompt": "Tu ___ des frères et sœurs ?",
+     "answer": "as",
+     "options": [
+      "as",
+      "es",
+      "a"
+     ],
+     "itemId": "fr-tu-as-des-freres",
+     "explanation": {
+      "en": "tu → as (avoir). “Tu es” is être.",
+      "bg": "tu → as (avoir). „Tu es“ е от être.",
+      "de": "tu → as (avoir). „Tu es“ ist être.",
+      "es": "tu → as (avoir). «Tu es» es être."
+     }
+    },
+    {
+     "type": "fill_blank",
+     "prompt": "___ parents habitent à Sofia.",
+     "answer": "Mes",
+     "options": [
+      "Mes",
+      "Mon",
+      "Ma"
+     ],
+     "itemId": "fr-les-parents",
+     "explanation": {
+      "en": "“Parents” is plural → mes.",
+      "bg": "„Parents“ е множествено число → mes.",
+      "de": "„Parents“ ist Plural → mes.",
+      "es": "«Parents» está en plural → mes."
+     }
+    },
+    {
+     "type": "fill_blank",
+     "prompt": "Je te présente ___ amie Julie.",
+     "answer": "mon",
+     "options": [
+      "mon",
+      "ma",
+      "mes"
+     ],
+     "itemId": "fr-mon-copain",
+     "explanation": {
+      "en": "Before a vowel → mon, even for a woman.",
+      "bg": "Пред гласна → mon, дори за жена.",
+      "de": "Vor einem Vokal → mon, auch bei einer Frau.",
+      "es": "Delante de vocal → mon, aunque sea una mujer."
+     }
+    },
+    {
+     "type": "choose",
+     "prompt": {
+      "en": "In Montréal, a man says “Je te présente ma blonde”. He is introducing…",
+      "bg": "В Монреал мъж казва „Je te présente ma blonde“. Той ти представя…",
+      "de": "In Montréal sagt ein Mann „Je te présente ma blonde“. Er stellt dir … vor.",
+      "es": "En Montreal, un hombre dice «Je te présente ma blonde». Te está presentando a…"
+     },
+     "options": [
+      {
+       "en": "his girlfriend",
+       "bg": "приятелката си",
+       "de": "seine Freundin",
+       "es": "su novia"
+      },
+      {
+       "en": "a blonde colleague",
+       "bg": "руса колежка",
+       "de": "eine blonde Kollegin",
+       "es": "una compañera rubia"
+      },
+      {
+       "en": "a beer",
+       "bg": "бира",
+       "de": "ein Bier",
+       "es": "una cerveza"
+      }
+     ],
+     "answer": {
+      "en": "his girlfriend",
+      "bg": "приятелката си",
+      "de": "seine Freundin",
+      "es": "su novia"
+     },
+     "itemId": "fr-mon-copain",
+     "explanation": {
+      "en": "In Québec: “ma blonde” = my girlfriend, “mon chum” = my boyfriend – whatever their hair colour.",
+      "bg": "В Квебек: „ma blonde“ = приятелката ми, „mon chum“ = приятелят ми – независимо от цвета на косата.",
+      "de": "In Québec: „ma blonde“ = meine Freundin, „mon chum“ = mein Freund – egal welche Haarfarbe.",
+      "es": "En Quebec: «ma blonde» = mi novia, «mon chum» = mi novio, tenga el pelo del color que tenga."
+     }
+    },
+    {
+     "type": "order_words",
+     "sentence": "ma sœur habite à Lyon avec son copain",
+     "translation": {
+      "en": "my sister lives in Lyon with her boyfriend",
+      "bg": "сестра ми живее в Лион с приятеля си",
+      "de": "meine Schwester wohnt mit ihrem Freund in Lyon",
+      "es": "mi hermana vive en Lyon con su novio"
+     }
+    }
+   ]
+  },
+  {
+   "id": "fr-a1-09",
+   "level": "A1",
+   "section": "core",
+   "title": {
+    "en": "Lundi, mardi… – The work week",
+    "bg": "Lundi, mardi… – Работната седмица",
+    "de": "Lundi, mardi… – Die Arbeitswoche",
+    "es": "Lundi, mardi… – La semana laboral"
+   },
+   "description": {
+    "en": "Days of the week, finding a time for a meeting and moving it politely",
+    "bg": "Дните от седмицата, уговаряне на среща и учтиво преместване",
+    "de": "Wochentage, einen Termin finden und ihn höflich verschieben",
+    "es": "Los días de la semana, encontrar hora para una reunión y cambiarla con educación"
+   },
+   "items": [
+    "fr-lundi",
+    "fr-mardi",
+    "fr-mercredi",
+    "fr-jeudi",
+    "fr-vendredi",
+    "fr-samedi",
+    "fr-dimanche",
+    "fr-la-semaine-prochaine",
+    "fr-ca-vous-convient",
+    "fr-on-peut-decaler"
+   ],
+   "grammar": [
+    "fr-g-jours"
+   ],
+   "exercises": [
+    {
+     "type": "fill_blank",
+     "prompt": "On peut ___ la réunion à jeudi ?",
+     "answer": "décaler",
+     "options": [
+      "décaler",
+      "décider",
+      "danser"
+     ],
+     "itemId": "fr-on-peut-decaler"
+    },
+    {
+     "type": "fill_blank",
+     "prompt": "Mardi à dix heures, ça vous ___ ?",
+     "answer": "convient",
+     "options": [
+      "convient",
+      "convenez",
+      "content"
+     ],
+     "itemId": "fr-ca-vous-convient",
+     "explanation": {
+      "en": "The subject is “ça” → convient.",
+      "bg": "Подлогът е „ça“ → convient.",
+      "de": "Das Subjekt ist „ça“ → convient.",
+      "es": "El sujeto es «ça» → convient."
+     }
+    },
+    {
+     "type": "choose",
+     "prompt": {
+      "en": "“Le lundi, je travaille de chez moi.” means…",
+      "bg": "„Le lundi, je travaille de chez moi.“ означава…",
+      "de": "„Le lundi, je travaille de chez moi.“ bedeutet…",
+      "es": "«Le lundi, je travaille de chez moi.» significa…"
+     },
+     "options": [
+      {
+       "en": "On Mondays I work from home.",
+       "bg": "Всеки понеделник работя от вкъщи.",
+       "de": "Montags arbeite ich von zu Hause.",
+       "es": "Los lunes trabajo desde casa."
+      },
+      {
+       "en": "Only this Monday I work from home.",
+       "bg": "Само този понеделник работя от вкъщи.",
+       "de": "Nur diesen Montag arbeite ich von zu Hause.",
+       "es": "Solo este lunes trabajo desde casa."
+      },
+      {
+       "en": "Last Monday I worked from home.",
+       "bg": "Миналия понеделник работих от вкъщи.",
+       "de": "Letzten Montag habe ich von zu Hause gearbeitet.",
+       "es": "El lunes pasado trabajé desde casa."
+      }
+     ],
+     "answer": {
+      "en": "On Mondays I work from home.",
+      "bg": "Всеки понеделник работя от вкъщи.",
+      "de": "Montags arbeite ich von zu Hause.",
+      "es": "Los lunes trabajo desde casa."
+     },
+     "itemId": "fr-lundi",
+     "explanation": {
+      "en": "“Le” + day = every week.",
+      "bg": "„Le“ + ден = всяка седмица.",
+      "de": "„Le“ + Tag = jede Woche.",
+      "es": "«Le» + día = cada semana."
+     }
+    },
+    {
+     "type": "choose",
+     "prompt": {
+      "en": "On Friday a colleague from Québec says “Bonne fin de semaine !”. She means…",
+      "bg": "В петък колежка от Квебек казва „Bonne fin de semaine !“. Тя иска да каже…",
+      "de": "Am Freitag sagt eine Kollegin aus Québec „Bonne fin de semaine !“. Sie meint…",
+      "es": "El viernes, una compañera de Quebec dice «Bonne fin de semaine !». Quiere decir…"
+     },
+     "options": [
+      {
+       "en": "Have a nice weekend!",
+       "bg": "Приятен уикенд!",
+       "de": "Schönes Wochenende!",
+       "es": "¡Buen fin de semana!"
+      },
+      {
+       "en": "Good luck with your deadline!",
+       "bg": "Успех с крайния срок!",
+       "de": "Viel Glück mit der Deadline!",
+       "es": "¡Suerte con la fecha límite!"
+      },
+      {
+       "en": "See you next week!",
+       "bg": "До следващата седмица!",
+       "de": "Bis nächste Woche!",
+       "es": "¡Hasta la semana que viene!"
+      }
+     ],
+     "answer": {
+      "en": "Have a nice weekend!",
+      "bg": "Приятен уикенд!",
+      "de": "Schönes Wochenende!",
+      "es": "¡Buen fin de semana!"
+     },
+     "explanation": {
+      "en": "In France you'd hear “Bon week-end !”. Québec avoids the English word: “la fin de semaine”.",
+      "bg": "Във Франция ще чуеш „Bon week-end !“. В Квебек избягват английската дума: „la fin de semaine“.",
+      "de": "In Frankreich hört man „Bon week-end !“. Québec vermeidet das englische Wort: „la fin de semaine“.",
+      "es": "En Francia oirás «Bon week-end !». En Quebec evitan la palabra inglesa: «la fin de semaine»."
+     }
+    },
+    {
+     "type": "order_words",
+     "sentence": "je suis disponible jeudi matin",
+     "translation": {
+      "en": "I'm available on Thursday morning",
+      "bg": "свободен / свободна съм в четвъртък сутринта",
+      "de": "ich habe am Donnerstagmorgen Zeit",
+      "es": "estoy disponible el jueves por la mañana"
      }
     }
    ]
@@ -3514,6 +4266,274 @@
       "bg": "по-късно",
       "de": "später",
       "es": "tarde"
+     }
+    }
+   }
+  },
+  {
+   "id": "fr-r-semaine",
+   "section": "core",
+   "level": "A1",
+   "title": {
+    "en": "Camille's week",
+    "bg": "Седмицата на Камий",
+    "de": "Camilles Woche",
+    "es": "La semana de Camille"
+   },
+   "sentences": [
+    {
+     "text": "Camille a trente ans et elle habite à Bordeaux.",
+     "translations": {
+      "en": "Camille is thirty and lives in Bordeaux.",
+      "bg": "Камий е на трийсет години и живее в Бордо.",
+      "de": "Camille ist dreißig und wohnt in Bordeaux.",
+      "es": "Camille tiene treinta años y vive en Burdeos."
+     }
+    },
+    {
+     "text": "Elle travaille dans un bureau, du lundi au vendredi.",
+     "translations": {
+      "en": "She works in an office, from Monday to Friday.",
+      "bg": "Работи в офис, от понеделник до петък.",
+      "de": "Sie arbeitet in einem Büro, von Montag bis Freitag.",
+      "es": "Trabaja en una oficina, de lunes a viernes."
+     }
+    },
+    {
+     "text": "Le mardi, elle a une réunion avec ses collègues.",
+     "translations": {
+      "en": "On Tuesdays she has a meeting with her colleagues.",
+      "bg": "Във вторник има среща с колегите си.",
+      "de": "Dienstags hat sie ein Meeting mit ihren Kollegen.",
+      "es": "Los martes tiene una reunión con sus compañeros."
+     }
+    },
+    {
+     "text": "Le mercredi soir, elle appelle sa mère et son père.",
+     "translations": {
+      "en": "On Wednesday evenings she calls her mother and her father.",
+      "bg": "В сряда вечер се обажда на майка си и на баща си.",
+      "de": "Mittwochabends ruft sie ihre Mutter und ihren Vater an.",
+      "es": "Los miércoles por la noche llama a su madre y a su padre."
+     }
+    },
+    {
+     "text": "Vendredi, son copain Hugo arrive de Montréal.",
+     "translations": {
+      "en": "On Friday her boyfriend Hugo arrives from Montréal.",
+      "bg": "В петък приятелят ѝ Юго пристига от Монреал.",
+      "de": "Am Freitag kommt ihr Freund Hugo aus Montréal an.",
+      "es": "El viernes llega su novio Hugo de Montreal."
+     }
+    },
+    {
+     "text": "Il dit : « Bonne fin de semaine ! » et Camille rit.",
+     "translations": {
+      "en": "He says “Have a nice weekend!” the Québec way, and Camille laughs.",
+      "bg": "Той казва „Bonne fin de semaine !“ (приятен уикенд по квебекски) и Камий се смее.",
+      "de": "Er sagt „Bonne fin de semaine !“ (schönes Wochenende auf Québécois) und Camille lacht.",
+      "es": "Él dice «Bonne fin de semaine !» (buen fin de semana, al estilo de Quebec) y Camille se ríe."
+     }
+    },
+    {
+     "text": "Samedi, ils vont chez les grands-parents de Camille.",
+     "translations": {
+      "en": "On Saturday they go to Camille's grandparents' place.",
+      "bg": "В събота отиват при баба ѝ и дядо ѝ.",
+      "de": "Am Samstag fahren sie zu Camilles Großeltern.",
+      "es": "El sábado van a casa de los abuelos de Camille."
+     }
+    },
+    {
+     "text": "Dimanche midi, toute la famille mange ensemble.",
+     "translations": {
+      "en": "On Sunday at lunchtime the whole family eats together.",
+      "bg": "В неделя на обед цялото семейство се храни заедно.",
+      "de": "Am Sonntagmittag isst die ganze Familie zusammen.",
+      "es": "El domingo a mediodía, toda la familia come junta."
+     }
+    }
+   ],
+   "glossary": {
+    "trente": {
+     "translations": {
+      "en": "thirty",
+      "bg": "трийсет",
+      "de": "dreißig",
+      "es": "treinta"
+     }
+    },
+    "ans": {
+     "translations": {
+      "en": "years (of age)",
+      "bg": "години (възраст)",
+      "de": "Jahre (alt)",
+      "es": "años"
+     }
+    },
+    "habite": {
+     "translations": {
+      "en": "lives",
+      "bg": "живее",
+      "de": "wohnt",
+      "es": "vive"
+     }
+    },
+    "travaille": {
+     "translations": {
+      "en": "works",
+      "bg": "работи",
+      "de": "arbeitet",
+      "es": "trabaja"
+     }
+    },
+    "bureau": {
+     "item": "fr-le-bureau"
+    },
+    "lundi": {
+     "item": "fr-lundi"
+    },
+    "vendredi": {
+     "item": "fr-vendredi"
+    },
+    "mardi": {
+     "item": "fr-mardi"
+    },
+    "réunion": {
+     "item": "fr-une-reunion"
+    },
+    "ses": {
+     "translations": {
+      "en": "her / his (plural)",
+      "bg": "своите / нейните",
+      "de": "ihre / seine (Plural)",
+      "es": "sus"
+     }
+    },
+    "collègues": {
+     "item": "fr-un-collegue"
+    },
+    "mercredi": {
+     "item": "fr-mercredi"
+    },
+    "soir": {
+     "translations": {
+      "en": "evening",
+      "bg": "вечер",
+      "de": "Abend",
+      "es": "tarde / noche"
+     }
+    },
+    "appelle": {
+     "translations": {
+      "en": "calls (on the phone)",
+      "bg": "се обажда",
+      "de": "ruft an",
+      "es": "llama"
+     }
+    },
+    "mère": {
+     "item": "fr-la-mere"
+    },
+    "père": {
+     "item": "fr-la-mere"
+    },
+    "copain": {
+     "item": "fr-mon-copain"
+    },
+    "arrive": {
+     "translations": {
+      "en": "arrives",
+      "bg": "пристига",
+      "de": "kommt an",
+      "es": "llega"
+     }
+    },
+    "dit": {
+     "translations": {
+      "en": "says",
+      "bg": "казва",
+      "de": "sagt",
+      "es": "dice"
+     }
+    },
+    "fin": {
+     "translations": {
+      "en": "end",
+      "bg": "край",
+      "de": "Ende",
+      "es": "fin"
+     }
+    },
+    "semaine": {
+     "item": "fr-la-semaine-prochaine"
+    },
+    "rit": {
+     "translations": {
+      "en": "laughs",
+      "bg": "се смее",
+      "de": "lacht",
+      "es": "se ríe"
+     }
+    },
+    "samedi": {
+     "item": "fr-samedi"
+    },
+    "vont": {
+     "translations": {
+      "en": "go (they)",
+      "bg": "отиват",
+      "de": "gehen / fahren",
+      "es": "van"
+     }
+    },
+    "chez": {
+     "translations": {
+      "en": "at / to someone's place",
+      "bg": "у / при (някого)",
+      "de": "bei / zu (jemandem)",
+      "es": "a casa de"
+     }
+    },
+    "grands-parents": {
+     "item": "fr-les-grands-parents"
+    },
+    "dimanche": {
+     "item": "fr-dimanche"
+    },
+    "midi": {
+     "translations": {
+      "en": "noon / lunchtime",
+      "bg": "обед",
+      "de": "Mittag",
+      "es": "mediodía"
+     }
+    },
+    "toute": {
+     "translations": {
+      "en": "all / the whole",
+      "bg": "цялото",
+      "de": "ganze",
+      "es": "toda"
+     }
+    },
+    "famille": {
+     "item": "fr-la-famille"
+    },
+    "mange": {
+     "translations": {
+      "en": "eats",
+      "bg": "яде / се храни",
+      "de": "isst",
+      "es": "come"
+     }
+    },
+    "ensemble": {
+     "translations": {
+      "en": "together",
+      "bg": "заедно",
+      "de": "zusammen",
+      "es": "juntos"
      }
     }
    }
