@@ -1,5 +1,5 @@
 {
- "version": "1.2.0",
+ "version": "1.3.0",
  "language": {
   "code": "es",
   "name": {
@@ -2153,6 +2153,515 @@
     "es-AR": "al toque",
     "es-CO": "de una"
    }
+  },
+  {
+   "id": "es-estoy-cansado",
+   "text": "estoy cansado / cansada",
+   "kind": "phrase",
+   "translations": {
+    "en": "I'm tired",
+    "bg": "уморен съм / уморена съм",
+    "de": "ich bin müde",
+    "fr": "je suis fatigué / fatiguée"
+   },
+   "translationStatus": {
+    "en": "auto",
+    "bg": "auto",
+    "de": "auto",
+    "fr": "auto"
+   },
+   "native": "estoy muerto / muerta",
+   "slang": {
+    "es-ES": "estoy reventado / reventada",
+    "es-MX": "estoy molido / molida",
+    "es-AR": "estoy fundido / fundida",
+    "es-CO": "estoy mamado / mamada"
+   },
+   "notes": {
+    "en": "A state, so it's estar, not ser. The adjective agrees: cansado (man), cansada (woman).",
+    "bg": "Това е състояние, затова е estar, а не ser. Прилагателното се съгласува: cansado (мъж), cansada (жена).",
+    "de": "Ein Zustand, also estar, nicht ser. Das Adjektiv wird angeglichen: cansado (Mann), cansada (Frau).",
+    "fr": "C'est un état, donc estar et non ser. L'adjectif s'accorde : cansado (homme), cansada (femme)."
+   }
+  },
+  {
+   "id": "es-tengo-hambre",
+   "text": "tengo hambre",
+   "kind": "phrase",
+   "translations": {
+    "en": "I'm hungry",
+    "bg": "гладен съм / гладна съм",
+    "de": "ich habe Hunger",
+    "fr": "j'ai faim"
+   },
+   "translationStatus": {
+    "en": "auto",
+    "bg": "auto",
+    "de": "auto",
+    "fr": "auto"
+   },
+   "native": "tengo un hambre que no veas",
+   "notes": {
+    "en": "Literally “I have hunger”. Very hungry: tengo mucha hambre.",
+    "bg": "Буквално „имам глад“. Много гладен: tengo mucha hambre.",
+    "de": "Wörtlich „ich habe Hunger“. Sehr hungrig: tengo mucha hambre.",
+    "fr": "Comme en français : « j'ai faim ». Très faim : tengo mucha hambre."
+   }
+  },
+  {
+   "id": "es-tengo-sed",
+   "text": "tengo sed",
+   "kind": "phrase",
+   "translations": {
+    "en": "I'm thirsty",
+    "bg": "жаден съм / жадна съм",
+    "de": "ich habe Durst",
+    "fr": "j'ai soif"
+   },
+   "translationStatus": {
+    "en": "auto",
+    "bg": "auto",
+    "de": "auto",
+    "fr": "auto"
+   }
+  },
+  {
+   "id": "es-tengo-sueno",
+   "text": "tengo sueño",
+   "kind": "phrase",
+   "translations": {
+    "en": "I'm sleepy",
+    "bg": "спи ми се",
+    "de": "ich bin müde (schläfrig)",
+    "fr": "j'ai sommeil"
+   },
+   "translationStatus": {
+    "en": "auto",
+    "bg": "auto",
+    "de": "auto",
+    "fr": "auto"
+   },
+   "notes": {
+    "en": "“El sueño” is both sleep and a dream.",
+    "bg": "„El sueño“ означава и сън (спане), и мечта.",
+    "de": "„El sueño“ heißt Schlaf und auch Traum.",
+    "fr": "« El sueño », c'est à la fois le sommeil et le rêve."
+   }
+  },
+  {
+   "id": "es-tengo-frio",
+   "text": "tengo frío / tengo calor",
+   "kind": "phrase",
+   "translations": {
+    "en": "I'm cold / I'm hot",
+    "bg": "студено ми е / горещо ми е",
+    "de": "mir ist kalt / mir ist warm",
+    "fr": "j'ai froid / j'ai chaud"
+   },
+   "translationStatus": {
+    "en": "auto",
+    "bg": "auto",
+    "de": "auto",
+    "fr": "auto"
+   },
+   "notes": {
+    "en": "About the weather it's hace: hace frío = it's cold (outside).",
+    "bg": "За времето се казва hace: hace frío = студено е (навън).",
+    "de": "Beim Wetter sagt man hace: hace frío = es ist kalt (draußen).",
+    "fr": "Pour la météo, on dit hace : hace frío = il fait froid."
+   }
+  },
+  {
+   "id": "es-que-te-pasa",
+   "text": "¿qué te pasa?",
+   "kind": "phrase",
+   "translations": {
+    "en": "what's wrong?",
+    "bg": "какво ти е?",
+    "de": "was ist los mit dir?",
+    "fr": "qu'est-ce qui t'arrive ?"
+   },
+   "translationStatus": {
+    "en": "auto",
+    "bg": "auto",
+    "de": "auto",
+    "fr": "auto"
+   },
+   "native": "¿qué te pasa?",
+   "slang": {
+    "es-ES": "¿qué te pasa?",
+    "es-MX": "¿qué tienes?",
+    "es-AR": "¿qué te pasa?",
+    "es-CO": "¿qué le pasa?"
+   },
+   "notes": {
+    "en": "Polite: ¿qué le pasa? In Colombia “usted” is common even among friends.",
+    "bg": "Учтиво: ¿qué le pasa? В Колумбия „usted“ често се използва дори между приятели.",
+    "de": "Höflich: ¿qué le pasa? In Kolumbien sagt man oft „usted“, sogar unter Freunden.",
+    "fr": "Poli : ¿qué le pasa? En Colombie, on vouvoie (usted) souvent même entre amis."
+   }
+  },
+  {
+   "id": "es-me-duele-la-cabeza",
+   "text": "me duele la cabeza",
+   "kind": "sentence",
+   "translations": {
+    "en": "I have a headache",
+    "bg": "боли ме главата",
+    "de": "ich habe Kopfschmerzen",
+    "fr": "j'ai mal à la tête"
+   },
+   "translationStatus": {
+    "en": "auto",
+    "bg": "auto",
+    "de": "auto",
+    "fr": "auto"
+   },
+   "notes": {
+    "en": "Works like gustar: me duele + one thing, me duelen + several (me duelen los pies).",
+    "bg": "Работи като gustar: me duele + едно нещо, me duelen + няколко (me duelen los pies = болят ме краката).",
+    "de": "Funktioniert wie gustar: me duele + eine Sache, me duelen + mehrere (me duelen los pies).",
+    "fr": "Ça marche comme gustar : me duele + une chose, me duelen + plusieurs (me duelen los pies)."
+   }
+  },
+  {
+   "id": "es-estoy-fatal",
+   "text": "estoy fatal",
+   "kind": "phrase",
+   "translations": {
+    "en": "I feel awful",
+    "bg": "много ми е зле",
+    "de": "mir geht's total schlecht",
+    "fr": "je suis au plus mal"
+   },
+   "translationStatus": {
+    "en": "auto",
+    "bg": "auto",
+    "de": "auto",
+    "fr": "auto"
+   },
+   "native": "estoy hecho polvo",
+   "slang": {
+    "es-ES": "estoy fatal / estoy hecho polvo",
+    "es-MX": "me siento del asco",
+    "es-AR": "estoy hecho bolsa",
+    "es-CO": "estoy vuelto nada"
+   },
+   "notes": {
+    "en": "“Fatal” in Spain simply means very bad: la comida está fatal.",
+    "bg": "В Испания „fatal“ просто значи много зле: la comida está fatal (храната е ужасна).",
+    "de": "„Fatal“ heißt in Spanien einfach sehr schlecht: la comida está fatal.",
+    "fr": "En Espagne, « fatal » veut simplement dire très mauvais : la comida está fatal."
+   }
+  },
+  {
+   "id": "es-estoy-contento",
+   "text": "estoy contento / contenta",
+   "kind": "phrase",
+   "translations": {
+    "en": "I'm happy, I'm glad",
+    "bg": "доволен съм / доволна съм, радвам се",
+    "de": "ich bin froh",
+    "fr": "je suis content / contente"
+   },
+   "translationStatus": {
+    "en": "auto",
+    "bg": "auto",
+    "de": "auto",
+    "fr": "auto"
+   }
+  },
+  {
+   "id": "es-que-lastima",
+   "text": "¡qué lástima!",
+   "kind": "phrase",
+   "translations": {
+    "en": "what a shame!",
+    "bg": "колко жалко!",
+    "de": "wie schade!",
+    "fr": "quel dommage !"
+   },
+   "translationStatus": {
+    "en": "auto",
+    "bg": "auto",
+    "de": "auto",
+    "fr": "auto"
+   },
+   "notes": {
+    "en": "In Spain people also say ¡qué pena! – but in Mexico and Colombia “qué pena” usually means “how embarrassing / sorry to bother you”.",
+    "bg": "В Испания казват и ¡qué pena! – но в Мексико и Колумбия „qué pena“ обикновено значи „колко неудобно / извинявай за безпокойството“.",
+    "de": "In Spanien sagt man auch ¡qué pena! – in Mexiko und Kolumbien bedeutet „qué pena“ aber meist „wie peinlich / entschuldigen Sie die Störung“.",
+    "fr": "En Espagne, on dit aussi ¡qué pena! – mais au Mexique et en Colombie, « qué pena » veut souvent dire « quelle gêne / désolé de vous déranger »."
+   }
+  },
+  {
+   "id": "es-me-levanto",
+   "text": "me levanto",
+   "kind": "phrase",
+   "translations": {
+    "en": "I get up",
+    "bg": "ставам (от леглото)",
+    "de": "ich stehe auf",
+    "fr": "je me lève"
+   },
+   "translationStatus": {
+    "en": "auto",
+    "bg": "auto",
+    "de": "auto",
+    "fr": "auto"
+   }
+  },
+  {
+   "id": "es-me-ducho",
+   "text": "me ducho",
+   "kind": "phrase",
+   "translations": {
+    "en": "I take a shower",
+    "bg": "къпя се (под душа)",
+    "de": "ich dusche",
+    "fr": "je me douche"
+   },
+   "translationStatus": {
+    "en": "auto",
+    "bg": "auto",
+    "de": "auto",
+    "fr": "auto"
+   }
+  },
+  {
+   "id": "es-desayuno",
+   "text": "desayuno",
+   "kind": "word",
+   "translations": {
+    "en": "I have breakfast",
+    "bg": "закусвам",
+    "de": "ich frühstücke",
+    "fr": "je prends le petit-déjeuner"
+   },
+   "translationStatus": {
+    "en": "auto",
+    "bg": "auto",
+    "de": "auto",
+    "fr": "auto"
+   },
+   "notes": {
+    "en": "Also the noun: el desayuno = breakfast.",
+    "bg": "Също и съществително: el desayuno = закуската.",
+    "de": "Auch das Nomen: el desayuno = das Frühstück.",
+    "fr": "C'est aussi le nom : el desayuno = le petit-déjeuner."
+   }
+  },
+  {
+   "id": "es-trabajo-de-nueve-a-cinco",
+   "text": "trabajo de nueve a cinco",
+   "kind": "sentence",
+   "translations": {
+    "en": "I work from nine to five",
+    "bg": "работя от девет до пет",
+    "de": "ich arbeite von neun bis fünf",
+    "fr": "je travaille de neuf heures à cinq heures"
+   },
+   "translationStatus": {
+    "en": "auto",
+    "bg": "auto",
+    "de": "auto",
+    "fr": "auto"
+   }
+  },
+  {
+   "id": "es-como-a-las-dos",
+   "text": "como a las dos",
+   "kind": "sentence",
+   "translations": {
+    "en": "I have lunch at two",
+    "bg": "обядвам в два",
+    "de": "ich esse um zwei zu Mittag",
+    "fr": "je déjeune à deux heures"
+   },
+   "translationStatus": {
+    "en": "auto",
+    "bg": "auto",
+    "de": "auto",
+    "fr": "auto"
+   },
+   "notes": {
+    "en": "In Spain “comer” and “la comida” mean lunch, eaten around 14:00–15:00. In Latin America lunch is usually “el almuerzo” (almorzar).",
+    "bg": "В Испания „comer“ и „la comida“ означават обяд – около 14:00–15:00 ч. В Латинска Америка обядът обикновено е „el almuerzo“ (almorzar).",
+    "de": "In Spanien bedeuten „comer“ und „la comida“ Mittagessen, etwa um 14–15 Uhr. In Lateinamerika sagt man meist „el almuerzo“ (almorzar).",
+    "fr": "En Espagne, « comer » et « la comida », c'est le déjeuner, vers 14 h–15 h. En Amérique latine, on dit plutôt « el almuerzo » (almorzar)."
+   }
+  },
+  {
+   "id": "es-vuelvo-a-casa",
+   "text": "vuelvo a casa",
+   "kind": "phrase",
+   "translations": {
+    "en": "I go back home",
+    "bg": "прибирам се вкъщи",
+    "de": "ich komme nach Hause",
+    "fr": "je rentre à la maison"
+   },
+   "translationStatus": {
+    "en": "auto",
+    "bg": "auto",
+    "de": "auto",
+    "fr": "auto"
+   },
+   "notes": {
+    "en": "Volver changes o → ue: vuelvo, vuelves, vuelve… but volvemos.",
+    "bg": "Volver сменя o → ue: vuelvo, vuelves, vuelve… но volvemos.",
+    "de": "Bei volver wird o → ue: vuelvo, vuelves, vuelve… aber volvemos.",
+    "fr": "Volver change o → ue : vuelvo, vuelves, vuelve… mais volvemos."
+   }
+  },
+  {
+   "id": "es-ceno",
+   "text": "ceno",
+   "kind": "word",
+   "translations": {
+    "en": "I have dinner",
+    "bg": "вечерям",
+    "de": "ich esse zu Abend",
+    "fr": "je dîne"
+   },
+   "translationStatus": {
+    "en": "auto",
+    "bg": "auto",
+    "de": "auto",
+    "fr": "auto"
+   },
+   "notes": {
+    "en": "Spaniards often have dinner at 21:00–22:00. La cena = dinner.",
+    "bg": "Испанците често вечерят в 21:00–22:00 ч. La cena = вечерята.",
+    "de": "Spanier essen oft um 21–22 Uhr zu Abend. La cena = das Abendessen.",
+    "fr": "Les Espagnols dînent souvent vers 21 h–22 h. La cena = le dîner."
+   }
+  },
+  {
+   "id": "es-me-acuesto",
+   "text": "me acuesto",
+   "kind": "phrase",
+   "translations": {
+    "en": "I go to bed",
+    "bg": "лягам си",
+    "de": "ich gehe ins Bett",
+    "fr": "je me couche"
+   },
+   "translationStatus": {
+    "en": "auto",
+    "bg": "auto",
+    "de": "auto",
+    "fr": "auto"
+   }
+  },
+  {
+   "id": "es-normalmente",
+   "text": "normalmente",
+   "kind": "word",
+   "translations": {
+    "en": "usually",
+    "bg": "обикновено",
+    "de": "normalerweise",
+    "fr": "d'habitude"
+   },
+   "translationStatus": {
+    "en": "auto",
+    "bg": "auto",
+    "de": "auto",
+    "fr": "auto"
+   }
+  },
+  {
+   "id": "es-el-fin-de-semana",
+   "text": "el fin de semana",
+   "kind": "phrase",
+   "translations": {
+    "en": "the weekend",
+    "bg": "уикендът, събота и неделя",
+    "de": "das Wochenende",
+    "fr": "le week-end"
+   },
+   "translationStatus": {
+    "en": "auto",
+    "bg": "auto",
+    "de": "auto",
+    "fr": "auto"
+   },
+   "slang": {
+    "es-ES": "el finde",
+    "es-MX": "el fin",
+    "es-AR": "el finde",
+    "es-CO": "el fin de semana"
+   }
+  },
+  {
+   "id": "es-xe",
+   "text": "¡xe!",
+   "kind": "word",
+   "translations": {
+    "en": "hey! / wow! (Valencia)",
+    "bg": "ей! / брей! (Валенсия)",
+    "de": "hey! / Mensch! (Valencia)",
+    "fr": "eh ! / ben dis donc ! (Valence)"
+   },
+   "translationStatus": {
+    "en": "auto",
+    "bg": "auto",
+    "de": "auto",
+    "fr": "auto"
+   },
+   "notes": {
+    "en": "Valencian exclamation, pronounced like “che”: ¡Xe, qué calor! Spelled “xe” in Valencian.",
+    "bg": "Валенсийско възклицание, произнася се „че“: ¡Xe, qué calor! (Брей, че жега!). На валенсийски се пише „xe“.",
+    "de": "Valencianischer Ausruf, gesprochen wie „tsche“: ¡Xe, qué calor! Auf Valencianisch schreibt man „xe“.",
+    "fr": "Exclamation valencienne, prononcée « tché » : ¡Xe, qué calor! En valencien, on l'écrit « xe »."
+   }
+  },
+  {
+   "id": "es-la-horchata",
+   "text": "la horchata",
+   "kind": "word",
+   "translations": {
+    "en": "horchata – a cold tiger-nut drink (Valencia)",
+    "bg": "оршата – студена напитка от земни бадеми (Валенсия)",
+    "de": "Horchata – kaltes Erdmandelgetränk (Valencia)",
+    "fr": "l'horchata – boisson froide au souchet (Valence)"
+   },
+   "translationStatus": {
+    "en": "auto",
+    "bg": "auto",
+    "de": "auto",
+    "fr": "auto"
+   },
+   "notes": {
+    "en": "In Valencia it's drunk with “fartons”, long soft pastries. Mexican horchata is a different drink, made with rice and cinnamon.",
+    "bg": "Във Валенсия се пие с „fartons“ – дълги меки сладки. Мексиканската оршата е друга напитка – от ориз и канела.",
+    "de": "In Valencia trinkt man sie mit „fartons“, langem weichem Gebäck. Die mexikanische Horchata ist ein anderes Getränk aus Reis und Zimt.",
+    "fr": "À Valence, on la boit avec des « fartons », de longues brioches moelleuses. L'horchata mexicaine est une autre boisson, à base de riz et de cannelle."
+   }
+  },
+  {
+   "id": "es-la-mascleta",
+   "text": "la mascletà",
+   "kind": "word",
+   "translations": {
+    "en": "mascletà – a daytime firecracker show (Fallas)",
+    "bg": "масклѐта – дневно шоу с гърмящи фойерверки (Фалас)",
+    "de": "Mascletà – Tagesfeuerwerk aus Knallkörpern (Fallas)",
+    "fr": "la mascletà – spectacle de pétards en plein jour (Fallas)"
+   },
+   "translationStatus": {
+    "en": "auto",
+    "bg": "auto",
+    "de": "auto",
+    "fr": "auto"
+   },
+   "notes": {
+    "en": "During Fallas (1–19 March) there is one every day at 14:00 on the town hall square. It's about noise and rhythm, not colours!",
+    "bg": "По време на Фалас (1–19 март) всеки ден в 14:00 ч. има масклѐта на площада пред кметството. Целта е шумът и ритъмът, а не цветовете!",
+    "de": "Während der Fallas (1.–19. März) gibt es jeden Tag um 14 Uhr eine auf dem Rathausplatz. Es geht um Lärm und Rhythmus, nicht um Farben!",
+    "fr": "Pendant les Fallas (du 1er au 19 mars), il y en a une chaque jour à 14 h sur la place de la mairie. Ce qui compte, c'est le bruit et le rythme, pas les couleurs !"
+   }
   }
  ],
  "grammarNotes": [
@@ -2263,6 +2772,38 @@
     "de": "**Dieser / diese** richtet sich nach Genus und Zahl:\n\n- **este** pantalón · **estos** pantalones\n- **esta** camiseta · **estas** camisetas\n\nUm das Wort nicht zu wiederholen, setzt man **lo** (männlich) oder **la** (weiblich) vor das Verb:\n\n- ¿Y el pantalón? – Me **lo** llevo. = Ich nehme sie (die Hose).\n- ¿Y la camiseta? – Me **la** pruebo. = Ich probiere es an.\n- ¿Me **la** puedo probar? = Darf ich es anprobieren?",
     "fr": "**Ce / cette** varie en genre et en nombre :\n\n- **este** pantalón · **estos** pantalones\n- **esta** camiseta · **estas** camisetas\n\nPour ne pas répéter le mot, on met **lo** (masculin) ou **la** (féminin) avant le verbe, comme « le / la » en français :\n\n- ¿Y el pantalón? – Me **lo** llevo. = Je le prends.\n- ¿Y la camiseta? – Me **la** pruebo. = Je l'essaie.\n- ¿Me **la** puedo probar? = Je peux l'essayer ?"
    }
+  },
+  {
+   "id": "es-g-tener-estar",
+   "level": "A1",
+   "title": {
+    "en": "Tengo hambre, estoy cansado",
+    "bg": "Tengo hambre, estoy cansado",
+    "de": "Tengo hambre, estoy cansado",
+    "fr": "Tengo hambre, estoy cansado"
+   },
+   "body": {
+    "en": "Many body feelings use **tener** (to have), where English uses “to be”:\n\n- **tengo hambre** = I'm hungry · **tengo sed** = I'm thirsty\n- **tengo sueño** = I'm sleepy · **tengo frío / calor** = I'm cold / hot\n- **tengo miedo** = I'm scared\n\n“Very” here is **mucho / mucha**: tengo **mucha** hambre, tengo **mucho** frío.\n\nMoods and states use **estar** + an adjective that agrees: estoy cansad**o** / cansad**a**, estoy content**o** / content**a**.\n\nPain works like gustar: **me duele** la cabeza (one thing), **me duelen** los pies (several).",
+    "bg": "Много усещания на тялото се казват с **tener** (имам), докато на български казваме „гладен съм“:\n\n- **tengo hambre** = гладен съм · **tengo sed** = жаден съм\n- **tengo sueño** = спи ми се · **tengo frío / calor** = студено / горещо ми е\n- **tengo miedo** = страх ме е\n\n„Много“ тук е **mucho / mucha**: tengo **mucha** hambre, tengo **mucho** frío.\n\nНастроенията и състоянията се казват с **estar** + прилагателно, което се съгласува: estoy cansad**o** / cansad**a** (уморен / уморена), estoy content**o** / content**a**.\n\nБолката е като gustar – точно като българското „боли ме“: **me duele** la cabeza (боли ме главата), **me duelen** los pies (болят ме краката).",
+    "de": "Viele Körpergefühle drückt man mit **tener** (haben) aus:\n\n- **tengo hambre** = ich habe Hunger · **tengo sed** = ich habe Durst\n- **tengo sueño** = ich bin müde · **tengo frío / calor** = mir ist kalt / warm\n- **tengo miedo** = ich habe Angst\n\n„Sehr“ heißt hier **mucho / mucha**: tengo **mucha** hambre, tengo **mucho** frío.\n\nStimmungen und Zustände: **estar** + Adjektiv, das angeglichen wird: estoy cansad**o** / cansad**a**, estoy content**o** / content**a**.\n\nSchmerzen funktionieren wie gustar: **me duele** la cabeza (eine Sache), **me duelen** los pies (mehrere).",
+    "fr": "Comme en français, beaucoup de sensations s'expriment avec **tener** (avoir) :\n\n- **tengo hambre** = j'ai faim · **tengo sed** = j'ai soif\n- **tengo sueño** = j'ai sommeil · **tengo frío / calor** = j'ai froid / chaud\n- **tengo miedo** = j'ai peur\n\n« Très » se dit ici **mucho / mucha** : tengo **mucha** hambre, tengo **mucho** frío.\n\nLes humeurs et les états : **estar** + adjectif accordé : estoy cansad**o** / cansad**a**, estoy content**o** / content**a**.\n\nLa douleur fonctionne comme gustar : **me duele** la cabeza (une chose), **me duelen** los pies (plusieurs)."
+   }
+  },
+  {
+   "id": "es-g-reflexivos",
+   "level": "A1",
+   "title": {
+    "en": "Me levanto – reflexive verbs",
+    "bg": "Me levanto – възвратни глаголи",
+    "de": "Me levanto – reflexive Verben",
+    "fr": "Me levanto – les verbes pronominaux"
+   },
+   "body": {
+    "en": "Some verbs come with a pronoun that points back to the person. You already know one: **me llamo**!\n\n**levantarse** (to get up):\n\n- **me** levanto · **te** levantas · **se** levanta\n- **nos** levantamos · **os** levantáis · **se** levantan\n\nThe pronoun goes before the verb: Normalmente **me** ducho por la mañana.\n\nOther daily ones: **ducharse** (me ducho), **acostarse** (me **acue**sto – o → ue), **despertarse** (me desp**ie**rto – e → ie).",
+    "bg": "Някои глаголи вървят с местоимение, което сочи обратно към човека – като българското „се“. Един вече знаеш: **me llamo** (казвам се)!\n\n**levantarse** (ставам):\n\n- **me** levanto · **te** levantas · **se** levanta\n- **nos** levantamos · **os** levantáis · **se** levantan\n\nМестоимението стои пред глагола: Normalmente **me** ducho por la mañana. = Обикновено се къпя сутрин.\n\nДруги ежедневни глаголи: **ducharse** (me ducho – къпя се), **acostarse** (me **acue**sto – лягам си, o → ue), **despertarse** (me desp**ie**rto – събуждам се, e → ie).",
+    "de": "Manche Verben haben ein Pronomen, das auf die Person zurückverweist – wie „sich“. Eines kennst du schon: **me llamo**!\n\n**levantarse** (aufstehen):\n\n- **me** levanto · **te** levantas · **se** levanta\n- **nos** levantamos · **os** levantáis · **se** levantan\n\nDas Pronomen steht vor dem Verb: Normalmente **me** ducho por la mañana.\n\nWeitere Alltagsverben: **ducharse** (me ducho), **acostarse** (me **acue**sto – o → ue), **despertarse** (me desp**ie**rto – e → ie).",
+    "fr": "Comme en français, certains verbes ont un pronom qui renvoie à la personne. Tu en connais déjà un : **me llamo** !\n\n**levantarse** (se lever) :\n\n- **me** levanto · **te** levantas · **se** levanta\n- **nos** levantamos · **os** levantáis · **se** levantan\n\nLe pronom se place avant le verbe : Normalmente **me** ducho por la mañana.\n\nAutres verbes du quotidien : **ducharse** (me ducho), **acostarse** (me **acue**sto – o → ue), **despertarse** (me desp**ie**rto – e → ie)."
+   }
   }
  ],
  "cultureNotes": [
@@ -2350,6 +2891,21 @@
     "bg": "В Лима севичето – сурова риба, „сготвена“ в сок от лайм с люта чушка и лук – се яде на обед, когато рибата е най-прясна. Много „cevicherías“ затварят следобед, така че не планирай вечеря със севиче! Перуанците обичат и израза „al toque“ (веднага), а приятелите си наричат „causa“ или „pata“.",
     "de": "In Lima isst man Ceviche – rohen Fisch, in Limettensaft mit Chili und Zwiebeln „gegart“ – zum Mittagessen, wenn der Fisch am frischesten ist. Viele Cevicherías schließen am späten Nachmittag, also plane kein Ceviche-Abendessen! Peruaner sagen auch gern „al toque“ (sofort) und nennen ihre Freunde „causa“ oder „pata“.",
     "fr": "À Lima, le ceviche – du poisson cru « cuit » dans du jus de citron vert avec du piment et de l'oignon – se mange au déjeuner, quand le poisson est le plus frais. Beaucoup de cevicherías ferment en fin d'après-midi : ne prévois pas un dîner ceviche ! Les Péruviens adorent aussi dire « al toque » (tout de suite) et appellent leurs amis « causa » ou « pata »."
+   }
+  },
+  {
+   "id": "es-c-valencia",
+   "title": {
+    "en": "Paella is from here – and it's for lunch",
+    "bg": "Паелята е оттук – и се яде на обед",
+    "de": "Die Paella kommt von hier – und man isst sie mittags",
+    "fr": "La paella vient d'ici – et se mange à midi"
+   },
+   "body": {
+    "en": "Paella was born in the rice fields around Valencia. The traditional “paella valenciana” has chicken, rabbit and green beans – no seafood, and never chorizo! Locals eat it at lunchtime, often on Sundays with the family, almost never for dinner. The city is bilingual: you'll hear Spanish and Valencian (a variety of Catalan), and street signs are often in both. In March, during Fallas, huge figures fill the streets and are burned on the night of 19 March.",
+    "bg": "Паелята се е родила в оризовите полета около Валенсия. Традиционната „paella valenciana“ е с пиле, заек и зелен фасул – без морски дарове и в никакъв случай с чоризо! Местните я ядат на обед, често в неделя със семейството, почти никога за вечеря. Градът е двуезичен: ще чуеш испански и валенсийски (вариант на каталонския), а табелите по улиците често са и на двата езика. През март, по време на Фалас, огромни фигури изпълват улиците и се изгарят в нощта на 19 март.",
+    "de": "Die Paella stammt aus den Reisfeldern rund um Valencia. Die traditionelle „paella valenciana“ hat Huhn, Kaninchen und grüne Bohnen – keine Meeresfrüchte und niemals Chorizo! Einheimische essen sie mittags, oft sonntags mit der Familie, fast nie zum Abendessen. Die Stadt ist zweisprachig: Man hört Spanisch und Valencianisch (eine Form des Katalanischen), und Straßenschilder sind oft in beiden Sprachen. Im März, während der Fallas, füllen riesige Figuren die Straßen und werden in der Nacht zum 19. März verbrannt.",
+    "fr": "La paella est née dans les rizières autour de Valence. La « paella valenciana » traditionnelle contient du poulet, du lapin et des haricots verts – pas de fruits de mer, et surtout pas de chorizo ! Les Valenciens la mangent au déjeuner, souvent le dimanche en famille, presque jamais le soir. La ville est bilingue : on y entend l'espagnol et le valencien (une variété du catalan), et les panneaux sont souvent dans les deux langues. En mars, pendant les Fallas, d'immenses figures envahissent les rues et sont brûlées dans la nuit du 19 mars."
    }
   }
  ],
@@ -3377,6 +3933,323 @@
      }
     }
    ]
+  },
+  {
+   "id": "es-a1-11",
+   "level": "A1",
+   "section": "core",
+   "title": {
+    "en": "¿Qué te pasa? – How are you feeling?",
+    "bg": "¿Qué te pasa? – Как се чувстваш?",
+    "de": "¿Qué te pasa? – Wie fühlst du dich?",
+    "fr": "¿Qué te pasa? – Comment tu te sens ?"
+   },
+   "description": {
+    "en": "Say you're tired, hungry, cold or not feeling well – and react kindly when a friend isn't",
+    "bg": "Кажи, че си уморен, гладен, че ти е студено или не си добре – и реагирай мило, когато приятел не е добре",
+    "de": "Sag, dass du müde, hungrig oder erkältet bist – und reagiere nett, wenn es einem Freund schlecht geht",
+    "fr": "Dire qu'on est fatigué, qu'on a faim, froid ou qu'on ne va pas bien – et réagir gentiment quand un ami ne va pas bien"
+   },
+   "items": [
+    "es-estoy-cansado",
+    "es-tengo-hambre",
+    "es-tengo-sed",
+    "es-tengo-sueno",
+    "es-tengo-frio",
+    "es-que-te-pasa",
+    "es-me-duele-la-cabeza",
+    "es-estoy-fatal",
+    "es-estoy-contento",
+    "es-que-lastima"
+   ],
+   "grammar": [
+    "es-g-tener-estar"
+   ],
+   "exercises": [
+    {
+     "type": "fill_blank",
+     "prompt": "Tengo mucha ___. ¿Hay agua?",
+     "answer": "sed",
+     "options": [
+      "sed",
+      "hambre",
+      "sueño"
+     ],
+     "itemId": "es-tengo-sed",
+     "explanation": {
+      "en": "You ask for water, so you're thirsty: tengo sed.",
+      "bg": "Искаш вода, значи си жаден: tengo sed.",
+      "de": "Du fragst nach Wasser, also hast du Durst: tengo sed.",
+      "fr": "Tu demandes de l'eau, donc tu as soif : tengo sed."
+     }
+    },
+    {
+     "type": "fill_blank",
+     "prompt": "Hoy ___ muy cansada.",
+     "answer": "estoy",
+     "options": [
+      "estoy",
+      "soy",
+      "tengo"
+     ],
+     "itemId": "es-estoy-cansado",
+     "explanation": {
+      "en": "Being tired is a temporary state → estar.",
+      "bg": "Умората е временно състояние → estar.",
+      "de": "Müde sein ist ein vorübergehender Zustand → estar.",
+      "fr": "Être fatigué est un état passager → estar."
+     }
+    },
+    {
+     "type": "fill_blank",
+     "prompt": "Me ___ la cabeza.",
+     "answer": "duele",
+     "options": [
+      "duele",
+      "duelen",
+      "gusta"
+     ],
+     "itemId": "es-me-duele-la-cabeza",
+     "explanation": {
+      "en": "One thing (la cabeza) → duele. Several (los pies) → duelen.",
+      "bg": "Едно нещо (la cabeza) → duele. Няколко (los pies) → duelen.",
+      "de": "Eine Sache (la cabeza) → duele. Mehrere (los pies) → duelen.",
+      "fr": "Une seule chose (la cabeza) → duele. Plusieurs (los pies) → duelen."
+     }
+    },
+    {
+     "type": "choose",
+     "prompt": {
+      "en": "In Bogotá, someone bumps into you and says “¡Qué pena con usted!”. They mean…",
+      "bg": "В Богота някой се блъска в теб и казва „¡Qué pena con usted!“. Иска да каже…",
+      "de": "In Bogotá rempelt dich jemand an und sagt „¡Qué pena con usted!“. Gemeint ist…",
+      "fr": "À Bogotá, quelqu'un te bouscule et dit « ¡Qué pena con usted! ». Il veut dire…"
+     },
+     "options": [
+      {
+       "en": "Sorry, how embarrassing!",
+       "bg": "Извинявайте, колко неудобно!",
+       "de": "Entschuldigung, wie peinlich!",
+       "fr": "Pardon, je suis confus !"
+      },
+      {
+       "en": "What a pity!",
+       "bg": "Колко жалко!",
+       "de": "Wie schade!",
+       "fr": "Quel dommage !"
+      },
+      {
+       "en": "I feel sad.",
+       "bg": "Тъжно ми е.",
+       "de": "Ich bin traurig.",
+       "fr": "Je suis triste."
+      }
+     ],
+     "answer": {
+      "en": "Sorry, how embarrassing!",
+      "bg": "Извинявайте, колко неудобно!",
+      "de": "Entschuldigung, wie peinlich!",
+      "fr": "Pardon, je suis confus !"
+     },
+     "itemId": "es-que-lastima",
+     "explanation": {
+      "en": "In Colombia and Mexico “qué pena” is an apology. For “what a pity” say ¡qué lástima!",
+      "bg": "В Колумбия и Мексико „qué pena“ е извинение. За „колко жалко“ кажи ¡qué lástima!",
+      "de": "In Kolumbien und Mexiko ist „qué pena“ eine Entschuldigung. Für „wie schade“ sag ¡qué lástima!",
+      "fr": "En Colombie et au Mexique, « qué pena » est une excuse. Pour « quel dommage », dis ¡qué lástima!"
+     }
+    },
+    {
+     "type": "choose",
+     "prompt": {
+      "en": "In Madrid your friend sighs: “Estoy reventado”. He is…",
+      "bg": "В Мадрид приятелят ти въздиша: „Estoy reventado“. Той е…",
+      "de": "In Madrid seufzt dein Freund: „Estoy reventado“. Er ist…",
+      "fr": "À Madrid, ton ami soupire : « Estoy reventado ». Il est…"
+     },
+     "options": [
+      {
+       "en": "exhausted",
+       "bg": "капнал от умора",
+       "de": "total erschöpft",
+       "fr": "crevé"
+      },
+      {
+       "en": "angry",
+       "bg": "ядосан",
+       "de": "wütend",
+       "fr": "en colère"
+      },
+      {
+       "en": "very hungry",
+       "bg": "много гладен",
+       "de": "sehr hungrig",
+       "fr": "affamé"
+      }
+     ],
+     "answer": {
+      "en": "exhausted",
+      "bg": "капнал от умора",
+      "de": "total erschöpft",
+      "fr": "crevé"
+     },
+     "itemId": "es-estoy-cansado"
+    },
+    {
+     "type": "order_words",
+     "sentence": "tengo hambre y estoy muy cansado",
+     "itemId": "es-tengo-hambre",
+     "translation": {
+      "en": "I'm hungry and very tired",
+      "bg": "гладен съм и съм много уморен",
+      "de": "ich habe Hunger und bin sehr müde",
+      "fr": "j'ai faim et je suis très fatigué"
+     }
+    }
+   ]
+  },
+  {
+   "id": "es-a1-12",
+   "level": "A1",
+   "section": "core",
+   "title": {
+    "en": "Mi día – Daily routine",
+    "bg": "Mi día – Моят ден",
+    "de": "Mi día – Mein Tag",
+    "fr": "Mi día – Ma journée"
+   },
+   "description": {
+    "en": "Talk about your day: getting up, work, meals at Spanish times, going to bed – and the weekend",
+    "bg": "Разкажи за деня си: ставане, работа, хранене по испанско време, лягане – и уикенда",
+    "de": "Erzähl von deinem Tag: Aufstehen, Arbeit, Essen zu spanischen Uhrzeiten, Schlafengehen – und vom Wochenende",
+    "fr": "Raconter sa journée : le lever, le travail, les repas à l'heure espagnole, le coucher – et le week-end"
+   },
+   "items": [
+    "es-me-levanto",
+    "es-me-ducho",
+    "es-desayuno",
+    "es-trabajo-de-nueve-a-cinco",
+    "es-como-a-las-dos",
+    "es-vuelvo-a-casa",
+    "es-ceno",
+    "es-me-acuesto",
+    "es-normalmente",
+    "es-el-fin-de-semana"
+   ],
+   "grammar": [
+    "es-g-reflexivos"
+   ],
+   "exercises": [
+    {
+     "type": "fill_blank",
+     "prompt": "Normalmente ___ levanto a las siete.",
+     "answer": "me",
+     "options": [
+      "me",
+      "te",
+      "se"
+     ],
+     "itemId": "es-me-levanto",
+     "explanation": {
+      "en": "Yo → me levanto. Tú → te levantas. Él / ella → se levanta.",
+      "bg": "Yo → me levanto. Tú → te levantas. Él / ella → se levanta.",
+      "de": "Yo → me levanto. Tú → te levantas. Él / ella → se levanta.",
+      "fr": "Yo → me levanto. Tú → te levantas. Él / ella → se levanta."
+     }
+    },
+    {
+     "type": "fill_blank",
+     "prompt": "¿A qué hora te ___?",
+     "answer": "acuestas",
+     "options": [
+      "acuestas",
+      "acostas",
+      "acuesto"
+     ],
+     "itemId": "es-me-acuesto",
+     "explanation": {
+      "en": "Acostarse changes o → ue: me acuesto, te acuestas.",
+      "bg": "Acostarse сменя o → ue: me acuesto, te acuestas.",
+      "de": "Bei acostarse wird o → ue: me acuesto, te acuestas.",
+      "fr": "Acostarse change o → ue : me acuesto, te acuestas."
+     }
+    },
+    {
+     "type": "fill_blank",
+     "prompt": "Por la noche ___ a las diez y me acuesto a las doce.",
+     "answer": "ceno",
+     "options": [
+      "ceno",
+      "desayuno",
+      "me levanto"
+     ],
+     "itemId": "es-ceno"
+    },
+    {
+     "type": "choose",
+     "prompt": {
+      "en": "A colleague in Madrid says: “Hoy como a las tres”. What will she do at 15:00?",
+      "bg": "Колежка в Мадрид казва: „Hoy como a las tres“. Какво ще прави в 15:00 ч.?",
+      "de": "Eine Kollegin in Madrid sagt: „Hoy como a las tres“. Was macht sie um 15 Uhr?",
+      "fr": "Une collègue à Madrid dit : « Hoy como a las tres ». Que fait-elle à 15 h ?"
+     },
+     "options": [
+      {
+       "en": "have lunch",
+       "bg": "ще обядва",
+       "de": "zu Mittag essen",
+       "fr": "déjeuner"
+      },
+      {
+       "en": "have dinner",
+       "bg": "ще вечеря",
+       "de": "zu Abend essen",
+       "fr": "dîner"
+      },
+      {
+       "en": "go home",
+       "bg": "ще се прибере",
+       "de": "nach Hause gehen",
+       "fr": "rentrer chez elle"
+      }
+     ],
+     "answer": {
+      "en": "have lunch",
+      "bg": "ще обядва",
+      "de": "zu Mittag essen",
+      "fr": "déjeuner"
+     },
+     "itemId": "es-como-a-las-dos",
+     "explanation": {
+      "en": "In Spain lunch is late (14:00–15:30) and it's the main meal of the day.",
+      "bg": "В Испания обядът е късно (14:00–15:30 ч.) и е основното хранене за деня.",
+      "de": "In Spanien isst man spät zu Mittag (14–15.30 Uhr), und es ist die Hauptmahlzeit.",
+      "fr": "En Espagne, on déjeune tard (14 h–15 h 30) et c'est le repas principal de la journée."
+     }
+    },
+    {
+     "type": "fill_blank",
+     "prompt": "¿Qué haces el fin de ___?",
+     "answer": "semana",
+     "options": [
+      "semana",
+      "día",
+      "mes"
+     ],
+     "itemId": "es-el-fin-de-semana"
+    },
+    {
+     "type": "order_words",
+     "sentence": "los sábados me levanto muy tarde",
+     "itemId": "es-me-levanto",
+     "translation": {
+      "en": "on Saturdays I get up very late",
+      "bg": "в събота ставам много късно",
+      "de": "samstags stehe ich sehr spät auf",
+      "fr": "le samedi, je me lève très tard"
+     }
+    }
+   ]
   }
  ],
  "phrasePacks": [
@@ -3922,6 +4795,265 @@
       "bg": "Супер! Чао, приятел.",
       "de": "Super! Tschüss, Kumpel.",
       "fr": "Génial ! Salut, mon pote."
+     }
+    }
+   ]
+  },
+  {
+   "id": "es-d-valencia",
+   "level": "A1",
+   "icon": "🥐",
+   "title": {
+    "en": "A sleepy morning in Valencia",
+    "bg": "Сънлива сутрин във Валенсия",
+    "de": "Ein verschlafener Morgen in Valencia",
+    "fr": "Un matin endormi à Valence"
+   },
+   "situation": {
+    "en": "You're staying with your friend Lucía in Valencia. It's ten in the morning and you've just woken up.",
+    "bg": "Гостуваш на приятелката си Лусия във Валенсия. Десет сутринта е и току-що си се събудил.",
+    "de": "Du wohnst bei deiner Freundin Lucía in Valencia. Es ist zehn Uhr morgens und du bist gerade aufgewacht.",
+    "fr": "Tu loges chez ton amie Lucía à Valence. Il est dix heures du matin et tu viens de te réveiller."
+   },
+   "speakers": {
+    "lucia": {
+     "name": "Lucía",
+     "accessory": "sombrero"
+    },
+    "you": {
+     "name": "Tú",
+     "accessory": "sombrero"
+    }
+   },
+   "lines": [
+    {
+     "speaker": "lucia",
+     "text": "¡Buenos días! Ya son las diez… Tienes cara de sueño.",
+     "translations": {
+      "en": "Good morning! It's already ten… You look sleepy.",
+      "bg": "Добро утро! Вече е десет… Изглеждаш сънен.",
+      "de": "Guten Morgen! Es ist schon zehn… Du siehst verschlafen aus.",
+      "fr": "Bonjour ! Il est déjà dix heures… Tu as l'air endormi."
+     }
+    },
+    {
+     "speaker": "you",
+     "text": "",
+     "translations": {},
+     "choices": [
+      {
+       "text": "Sí, tengo mucho sueño.",
+       "correct": true,
+       "translations": {
+        "en": "Yes, I'm really sleepy.",
+        "bg": "Да, много ми се спи.",
+        "de": "Ja, ich bin total müde.",
+        "fr": "Oui, j'ai très sommeil."
+       }
+      },
+      {
+       "text": "Tengo treinta años.",
+       "correct": false,
+       "translations": {
+        "en": "I'm thirty years old.",
+        "bg": "На трийсет години съм.",
+        "de": "Ich bin dreißig Jahre alt.",
+        "fr": "J'ai trente ans."
+       },
+       "feedback": {
+        "en": "Tener, yes – but she didn't ask your age! She said you look sleepy.",
+        "bg": "Tener, да – но тя не те пита на колко си години! Каза, че изглеждаш сънен.",
+        "de": "Tener, ja – aber sie hat nicht nach deinem Alter gefragt! Sie sagt, du siehst müde aus.",
+        "fr": "Tener, oui – mais elle ne t'a pas demandé ton âge ! Elle dit que tu as l'air endormi."
+       }
+      },
+      {
+       "text": "Me gusta el fútbol.",
+       "correct": false,
+       "translations": {
+        "en": "I like football.",
+        "bg": "Обичам футбол.",
+        "de": "Ich mag Fußball.",
+        "fr": "J'aime le foot."
+       },
+       "feedback": {
+        "en": "Nice to know, but she's asking how you feel this morning.",
+        "bg": "Хубаво е да се знае, но тя пита как се чувстваш тази сутрин.",
+        "de": "Gut zu wissen, aber sie fragt, wie du dich heute Morgen fühlst.",
+        "fr": "Bon à savoir, mais elle te demande comment tu te sens ce matin."
+       }
+      }
+     ]
+    },
+    {
+     "speaker": "lucia",
+     "text": "¿Tienes hambre? Hay café y tostadas. Aquí desayunamos tarde, ¿eh?",
+     "translations": {
+      "en": "Are you hungry? There's coffee and toast. We have breakfast late here, you know?",
+      "bg": "Гладен ли си? Има кафе и препечени филийки. Тук закусваме късно, нали знаеш?",
+      "de": "Hast du Hunger? Es gibt Kaffee und Toast. Hier frühstücken wir spät, weißt du?",
+      "fr": "Tu as faim ? Il y a du café et des tartines. Ici, on prend le petit-déj tard, hein ?"
+     }
+    },
+    {
+     "speaker": "you",
+     "text": "",
+     "translations": {},
+     "choices": [
+      {
+       "text": "¡Sí, tengo mucha hambre! Gracias.",
+       "correct": true,
+       "translations": {
+        "en": "Yes, I'm very hungry! Thanks.",
+        "bg": "Да, много съм гладен! Благодаря.",
+        "de": "Ja, ich habe großen Hunger! Danke.",
+        "fr": "Oui, j'ai très faim ! Merci."
+       }
+      },
+      {
+       "text": "No, gracias, solo estoy mirando.",
+       "correct": false,
+       "translations": {
+        "en": "No thanks, I'm just looking.",
+        "bg": "Не, благодаря, само разглеждам.",
+        "de": "Nein danke, ich schaue nur.",
+        "fr": "Non merci, je regarde seulement."
+       },
+       "feedback": {
+        "en": "That's what you say in a shop – at a friend's breakfast table, just say yes or no!",
+        "bg": "Това се казва в магазин – на закуска у приятел просто кажи да или не!",
+        "de": "Das sagt man im Laden – am Frühstückstisch einer Freundin sag einfach ja oder nein!",
+        "fr": "Ça, c'est pour les magasins – au petit-déj chez une amie, dis simplement oui ou non !"
+       }
+      },
+      {
+       "text": "Tengo frío.",
+       "correct": false,
+       "translations": {
+        "en": "I'm cold.",
+        "bg": "Студено ми е.",
+        "de": "Mir ist kalt.",
+        "fr": "J'ai froid."
+       },
+       "feedback": {
+        "en": "Maybe true, but she asked whether you're hungry.",
+        "bg": "Може и да е вярно, но тя пита дали си гладен.",
+        "de": "Vielleicht stimmt das, aber sie hat gefragt, ob du Hunger hast.",
+        "fr": "C'est peut-être vrai, mais elle t'a demandé si tu avais faim."
+       }
+      }
+     ]
+    },
+    {
+     "speaker": "lucia",
+     "text": "Esta tarde vamos a la playa de la Malvarrosa. ¿Te viene bien a las cinco?",
+     "translations": {
+      "en": "This afternoon we're going to Malvarrosa beach. Does five o'clock work for you?",
+      "bg": "Следобед ще ходим на плажа Малварроса. Удобно ли ти е в пет?",
+      "de": "Heute Nachmittag gehen wir zum Strand Malvarrosa. Passt dir fünf Uhr?",
+      "fr": "Cet après-midi, on va à la plage de la Malvarrosa. Ça te va à cinq heures ?"
+     }
+    },
+    {
+     "speaker": "you",
+     "text": "",
+     "translations": {},
+     "choices": [
+      {
+       "text": "¡Vale! A las cinco me viene genial.",
+       "correct": true,
+       "translations": {
+        "en": "OK! Five is perfect for me.",
+        "bg": "Добре! В пет ми е чудесно.",
+        "de": "Okay! Fünf passt mir super.",
+        "fr": "D'accord ! Cinq heures, c'est parfait."
+       }
+      },
+      {
+       "text": "Me acuesto a las cinco.",
+       "correct": false,
+       "translations": {
+        "en": "I go to bed at five.",
+        "bg": "Лягам си в пет.",
+        "de": "Ich gehe um fünf ins Bett.",
+        "fr": "Je me couche à cinq heures."
+       },
+       "feedback": {
+        "en": "Going to bed at five in the afternoon? She's inviting you to the beach!",
+        "bg": "Да си легнеш в пет следобед? Тя те кани на плаж!",
+        "de": "Um fünf Uhr nachmittags ins Bett? Sie lädt dich an den Strand ein!",
+        "fr": "Te coucher à cinq heures de l'après-midi ? Elle t'invite à la plage !"
+       }
+      },
+      {
+       "text": "Es la una.",
+       "correct": false,
+       "translations": {
+        "en": "It's one o'clock.",
+        "bg": "Часът е един.",
+        "de": "Es ist ein Uhr.",
+        "fr": "Il est une heure."
+       },
+       "feedback": {
+        "en": "That's the time right now – she wants to know if five o'clock works.",
+        "bg": "Това е колко е часът сега – тя иска да знае дали в пет ти е удобно.",
+        "de": "Das ist die aktuelle Uhrzeit – sie will wissen, ob fünf Uhr passt.",
+        "fr": "Ça, c'est l'heure qu'il est – elle veut savoir si cinq heures te convient."
+       }
+      }
+     ]
+    },
+    {
+     "speaker": "lucia",
+     "text": "¡Xe, qué bien! Y después, una horchata con fartons.",
+     "translations": {
+      "en": "Great! And afterwards, a horchata with fartons.",
+      "bg": "Брей, чудесно! А после – оршата с фартони.",
+      "de": "Super! Und danach eine Horchata mit Fartons.",
+      "fr": "Génial ! Et après, une horchata avec des fartons."
+     }
+    },
+    {
+     "speaker": "you",
+     "text": "",
+     "translations": {},
+     "choices": [
+      {
+       "text": "¡Me encanta la horchata!",
+       "correct": true,
+       "translations": {
+        "en": "I love horchata!",
+        "bg": "Обожавам оршата!",
+        "de": "Ich liebe Horchata!",
+        "fr": "J'adore l'horchata !"
+       }
+      },
+      {
+       "text": "A mí tampoco.",
+       "correct": false,
+       "translations": {
+        "en": "Me neither.",
+        "bg": "И на мен не.",
+        "de": "Ich auch nicht.",
+        "fr": "Moi non plus."
+       },
+       "feedback": {
+        "en": "“Tampoco” answers something negative – Lucía just suggested something lovely!",
+        "bg": "„Tampoco“ е отговор на нещо отрицателно – а Лусия току-що предложи нещо прекрасно!",
+        "de": "„Tampoco“ antwortet auf etwas Verneintes – Lucía hat gerade etwas Schönes vorgeschlagen!",
+        "fr": "« Tampoco » répond à une phrase négative – Lucía vient de proposer quelque chose de super !"
+       }
+      }
+     ]
+    },
+    {
+     "speaker": "lucia",
+     "text": "¡Pues hecho! Venga, a la ducha, ¡que ya es tarde!",
+     "translations": {
+      "en": "Deal, then! Come on, off to the shower – it's getting late!",
+      "bg": "Дадено тогава! Хайде под душа, че вече е късно!",
+      "de": "Abgemacht! Los, ab unter die Dusche, es ist schon spät!",
+      "fr": "Marché conclu ! Allez, file sous la douche, il est déjà tard !"
      }
     }
    ]
@@ -4730,6 +5862,27 @@
    ],
    "cultureNote": "es-c-peru",
    "reading": "es-r-lima"
+  },
+  {
+   "id": "es-p-valencia",
+   "section": "core",
+   "name": "Valencia",
+   "country": "Spain",
+   "lat": 39.4699,
+   "lng": -0.3763,
+   "unlockAfterLesson": "es-a1-12",
+   "description": {
+    "en": "A sunny city on the Mediterranean – the home of paella, horchata and the noisy Fallas festival.",
+    "bg": "Слънчев град на Средиземно море – родината на паелята, оршатата и шумния празник Фалас.",
+    "de": "Eine sonnige Stadt am Mittelmeer – die Heimat von Paella, Horchata und dem lauten Fallas-Fest.",
+    "fr": "Une ville ensoleillée au bord de la Méditerranée – le berceau de la paella, de l'horchata et de la bruyante fête des Fallas."
+   },
+   "localItems": [
+    "es-xe",
+    "es-la-horchata",
+    "es-la-mascleta"
+   ],
+   "cultureNote": "es-c-valencia"
   }
  ]
 }

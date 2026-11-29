@@ -1,5 +1,5 @@
 {
- "version": "1.2.0",
+ "version": "1.3.0",
  "language": {
   "code": "fr",
   "name": {
@@ -1966,6 +1966,448 @@
     "de": "„Décaler“ = einen Termin etwas verschieben. „Reporter“ = vertagen, „annuler“ = absagen.",
     "es": "«Décaler» = mover un poco una reunión. «Reporter» = aplazar, «annuler» = cancelar."
    }
+  },
+  {
+   "id": "fr-je-suis-fatigue",
+   "text": "je suis fatigué / fatiguée",
+   "kind": "phrase",
+   "translations": {
+    "en": "I'm tired",
+    "bg": "уморен съм / уморена съм",
+    "de": "ich bin müde",
+    "es": "estoy cansado / cansada"
+   },
+   "translationStatus": {
+    "en": "auto",
+    "bg": "auto",
+    "de": "auto",
+    "es": "auto"
+   },
+   "native": "je suis crevé / crevée",
+   "slang": {
+    "fr-FR": "je suis crevé(e) / naze",
+    "fr-BE": "je suis crevé(e)",
+    "fr-CH": "je suis crevé(e)",
+    "fr-CA": "chu brûlé(e)"
+   },
+   "notes": {
+    "en": "Written with -e for a woman, but it sounds the same.",
+    "bg": "За жена се пише с -e накрая, но звучи еднакво.",
+    "de": "Für eine Frau mit -e geschrieben, klingt aber gleich.",
+    "es": "Para una mujer se escribe con -e, pero suena igual."
+   }
+  },
+  {
+   "id": "fr-jai-faim",
+   "text": "j'ai faim",
+   "kind": "phrase",
+   "translations": {
+    "en": "I'm hungry",
+    "bg": "гладен съм / гладна съм",
+    "de": "ich habe Hunger",
+    "es": "tengo hambre"
+   },
+   "translationStatus": {
+    "en": "auto",
+    "bg": "auto",
+    "de": "auto",
+    "es": "auto"
+   },
+   "native": "j'ai la dalle",
+   "notes": {
+    "en": "Literally “I have hunger”. Very hungry: j'ai très faim. Casual: j'ai la dalle.",
+    "bg": "Буквално „имам глад“. Много гладен: j'ai très faim. Разговорно: j'ai la dalle.",
+    "de": "Wörtlich „ich habe Hunger“. Sehr hungrig: j'ai très faim. Umgangssprachlich: j'ai la dalle.",
+    "es": "Igual que en español: «tengo hambre». Mucha hambre: j'ai très faim. Coloquial: j'ai la dalle."
+   }
+  },
+  {
+   "id": "fr-jai-soif",
+   "text": "j'ai soif",
+   "kind": "phrase",
+   "translations": {
+    "en": "I'm thirsty",
+    "bg": "жаден съм / жадна съм",
+    "de": "ich habe Durst",
+    "es": "tengo sed"
+   },
+   "translationStatus": {
+    "en": "auto",
+    "bg": "auto",
+    "de": "auto",
+    "es": "auto"
+   }
+  },
+  {
+   "id": "fr-jai-froid",
+   "text": "j'ai froid / j'ai chaud",
+   "kind": "phrase",
+   "translations": {
+    "en": "I'm cold / I'm hot",
+    "bg": "студено ми е / горещо ми е",
+    "de": "mir ist kalt / mir ist warm",
+    "es": "tengo frío / tengo calor"
+   },
+   "translationStatus": {
+    "en": "auto",
+    "bg": "auto",
+    "de": "auto",
+    "es": "auto"
+   },
+   "notes": {
+    "en": "For the weather use il fait: il fait froid = it's cold (outside).",
+    "bg": "За времето се казва il fait: il fait froid = студено е (навън).",
+    "de": "Beim Wetter sagt man il fait: il fait froid = es ist kalt (draußen).",
+    "es": "Para el tiempo se dice il fait: il fait froid = hace frío."
+   }
+  },
+  {
+   "id": "fr-jai-mal-a-la-tete",
+   "text": "j'ai mal à la tête",
+   "kind": "sentence",
+   "translations": {
+    "en": "I have a headache",
+    "bg": "боли ме главата",
+    "de": "ich habe Kopfschmerzen",
+    "es": "me duele la cabeza"
+   },
+   "translationStatus": {
+    "en": "auto",
+    "bg": "auto",
+    "de": "auto",
+    "es": "auto"
+   },
+   "notes": {
+    "en": "Avoir mal à + body part: j'ai mal au dos (back), j'ai mal aux dents (teeth).",
+    "bg": "Avoir mal à + част от тялото: j'ai mal au dos (боли ме гърбът), j'ai mal aux dents (болят ме зъбите).",
+    "de": "Avoir mal à + Körperteil: j'ai mal au dos (Rücken), j'ai mal aux dents (Zähne).",
+    "es": "Avoir mal à + parte del cuerpo: j'ai mal au dos (la espalda), j'ai mal aux dents (las muelas)."
+   }
+  },
+  {
+   "id": "fr-quest-ce-qui-ne-va-pas",
+   "text": "qu'est-ce qui ne va pas ?",
+   "kind": "sentence",
+   "translations": {
+    "en": "what's wrong?",
+    "bg": "какво ти е? / какво не е наред?",
+    "de": "was ist los?",
+    "es": "¿qué te pasa?"
+   },
+   "translationStatus": {
+    "en": "auto",
+    "bg": "auto",
+    "de": "auto",
+    "es": "auto"
+   },
+   "native": "qu'est-ce qui va pas ?",
+   "notes": {
+    "en": "In speech the “ne” often disappears: qu'est-ce qui va pas ? Also: qu'est-ce qui se passe ? = what's going on?",
+    "bg": "В разговорната реч „ne“ често изпада: qu'est-ce qui va pas ? Също: qu'est-ce qui se passe ? = какво става?",
+    "de": "Beim Sprechen fällt das „ne“ oft weg: qu'est-ce qui va pas ? Auch: qu'est-ce qui se passe ? = was ist hier los?",
+    "es": "Al hablar, el «ne» suele desaparecer: qu'est-ce qui va pas ? También: qu'est-ce qui se passe ? = ¿qué pasa?"
+   }
+  },
+  {
+   "id": "fr-bof",
+   "text": "bof",
+   "kind": "word",
+   "translations": {
+    "en": "meh, so-so",
+    "bg": "горе-долу, ами...",
+    "de": "naja, geht so",
+    "es": "bah, regular"
+   },
+   "translationStatus": {
+    "en": "auto",
+    "bg": "auto",
+    "de": "auto",
+    "es": "auto"
+   },
+   "notes": {
+    "en": "The most French word ever – best said with a shrug. — Ça va ? — Bof…",
+    "bg": "Най-френската дума – казва се със свиване на рамене. — Ça va ? — Bof… (— Как си? — Горе-долу…)",
+    "de": "Das französischste Wort überhaupt – am besten mit Schulterzucken. — Ça va ? — Bof…",
+    "es": "La palabra más francesa – mejor con un encogimiento de hombros. — Ça va ? — Bof…"
+   }
+  },
+  {
+   "id": "fr-je-suis-malade",
+   "text": "je suis malade",
+   "kind": "phrase",
+   "translations": {
+    "en": "I'm sick, I'm ill",
+    "bg": "болен съм / болна съм",
+    "de": "ich bin krank",
+    "es": "estoy enfermo / enferma"
+   },
+   "translationStatus": {
+    "en": "auto",
+    "bg": "auto",
+    "de": "auto",
+    "es": "auto"
+   }
+  },
+  {
+   "id": "fr-arret-maladie",
+   "text": "je suis en arrêt maladie",
+   "kind": "sentence",
+   "translations": {
+    "en": "I'm on sick leave",
+    "bg": "в болничен съм",
+    "de": "ich bin krankgeschrieben",
+    "es": "estoy de baja (por enfermedad)"
+   },
+   "translationStatus": {
+    "en": "auto",
+    "bg": "auto",
+    "de": "auto",
+    "es": "auto"
+   },
+   "notes": {
+    "en": "Office French. Also: je pose un jour de congé = I'm taking a day off.",
+    "bg": "Служебен френски. Също: je pose un jour de congé = вземам си ден отпуск.",
+    "de": "Bürofranzösisch. Auch: je pose un jour de congé = ich nehme einen Tag frei.",
+    "es": "Francés de oficina. También: je pose un jour de congé = me cojo un día libre."
+   }
+  },
+  {
+   "id": "fr-tu-as-lair-fatigue",
+   "text": "tu as l'air fatigué",
+   "kind": "sentence",
+   "translations": {
+    "en": "you look tired",
+    "bg": "изглеждаш уморен",
+    "de": "du siehst müde aus",
+    "es": "pareces cansado"
+   },
+   "translationStatus": {
+    "en": "auto",
+    "bg": "auto",
+    "de": "auto",
+    "es": "auto"
+   },
+   "notes": {
+    "en": "Avoir l'air + adjective = to look / seem: tu as l'air content ! = you look happy!",
+    "bg": "Avoir l'air + прилагателно = изглеждаш: tu as l'air content ! = изглеждаш доволен!",
+    "de": "Avoir l'air + Adjektiv = aussehen, wirken: tu as l'air content ! = du siehst froh aus!",
+    "es": "Avoir l'air + adjetivo = parecer: tu as l'air content ! = ¡pareces contento!"
+   }
+  },
+  {
+   "id": "fr-je-me-leve",
+   "text": "je me lève",
+   "kind": "phrase",
+   "translations": {
+    "en": "I get up",
+    "bg": "ставам (от леглото)",
+    "de": "ich stehe auf",
+    "es": "me levanto"
+   },
+   "translationStatus": {
+    "en": "auto",
+    "bg": "auto",
+    "de": "auto",
+    "es": "auto"
+   }
+  },
+  {
+   "id": "fr-je-me-douche",
+   "text": "je me douche",
+   "kind": "phrase",
+   "translations": {
+    "en": "I take a shower",
+    "bg": "къпя се (под душа)",
+    "de": "ich dusche",
+    "es": "me ducho"
+   },
+   "translationStatus": {
+    "en": "auto",
+    "bg": "auto",
+    "de": "auto",
+    "es": "auto"
+   }
+  },
+  {
+   "id": "fr-le-petit-dejeuner",
+   "text": "le petit-déjeuner",
+   "kind": "word",
+   "translations": {
+    "en": "breakfast",
+    "bg": "закуската",
+    "de": "das Frühstück",
+    "es": "el desayuno"
+   },
+   "translationStatus": {
+    "en": "auto",
+    "bg": "auto",
+    "de": "auto",
+    "es": "auto"
+   },
+   "native": "le petit-déj",
+   "slang": {
+    "fr-FR": "le petit-déj",
+    "fr-BE": "le déjeuner",
+    "fr-CH": "le déjeuner",
+    "fr-CA": "le déjeuner"
+   },
+   "notes": {
+    "en": "In Belgium, Switzerland and Québec breakfast is “le déjeuner”, lunch is “le dîner” and dinner is “le souper”.",
+    "bg": "В Белгия, Швейцария и Квебек закуската е „le déjeuner“, обядът – „le dîner“, а вечерята – „le souper“.",
+    "de": "In Belgien, der Schweiz und Québec heißt das Frühstück „le déjeuner“, das Mittagessen „le dîner“ und das Abendessen „le souper“.",
+    "es": "En Bélgica, Suiza y Quebec el desayuno es «le déjeuner», la comida es «le dîner» y la cena es «le souper»."
+   }
+  },
+  {
+   "id": "fr-je-commence-a-neuf-heures",
+   "text": "je commence à neuf heures",
+   "kind": "sentence",
+   "translations": {
+    "en": "I start at nine",
+    "bg": "започвам в девет",
+    "de": "ich fange um neun an",
+    "es": "empiezo a las nueve"
+   },
+   "translationStatus": {
+    "en": "auto",
+    "bg": "auto",
+    "de": "auto",
+    "es": "auto"
+   }
+  },
+  {
+   "id": "fr-la-pause-dejeuner",
+   "text": "la pause déjeuner",
+   "kind": "phrase",
+   "translations": {
+    "en": "the lunch break",
+    "bg": "обедната почивка",
+    "de": "die Mittagspause",
+    "es": "la pausa para comer"
+   },
+   "translationStatus": {
+    "en": "auto",
+    "bg": "auto",
+    "de": "auto",
+    "es": "auto"
+   },
+   "notes": {
+    "en": "In France it's often a real hour, sometimes more – a proper meal, not a sandwich at the desk.",
+    "bg": "Във Франция често е цял час, понякога и повече – истински обяд, а не сандвич на бюрото.",
+    "de": "In Frankreich oft eine ganze Stunde oder mehr – ein richtiges Essen, kein Sandwich am Schreibtisch.",
+    "es": "En Francia suele ser una hora entera, a veces más: una comida de verdad, no un bocadillo en la mesa."
+   }
+  },
+  {
+   "id": "fr-je-suis-en-teletravail",
+   "text": "je suis en télétravail",
+   "kind": "sentence",
+   "translations": {
+    "en": "I'm working from home",
+    "bg": "работя от вкъщи (дистанционно)",
+    "de": "ich bin im Homeoffice",
+    "es": "estoy teletrabajando"
+   },
+   "translationStatus": {
+    "en": "auto",
+    "bg": "auto",
+    "de": "auto",
+    "es": "auto"
+   },
+   "native": "je suis en télétravail / je bosse de chez moi",
+   "slang": {
+    "fr-FR": "je suis en télétravail / en TT",
+    "fr-BE": "je suis en télétravail",
+    "fr-CH": "je suis en télétravail / en home office",
+    "fr-CA": "je travaille de la maison"
+   }
+  },
+  {
+   "id": "fr-je-finis-a-dix-huit-heures",
+   "text": "je finis à dix-huit heures",
+   "kind": "sentence",
+   "translations": {
+    "en": "I finish at 6 p.m.",
+    "bg": "приключвам в шест вечерта",
+    "de": "ich höre um 18 Uhr auf",
+    "es": "termino a las seis de la tarde"
+   },
+   "translationStatus": {
+    "en": "auto",
+    "bg": "auto",
+    "de": "auto",
+    "es": "auto"
+   },
+   "notes": {
+    "en": "Times at work are given on the 24-hour clock: dix-huit heures = 18:00.",
+    "bg": "В работата часовете се казват в 24-часов формат: dix-huit heures = 18:00 ч.",
+    "de": "Bei der Arbeit nutzt man die 24-Stunden-Uhr: dix-huit heures = 18 Uhr.",
+    "es": "En el trabajo se usa el reloj de 24 horas: dix-huit heures = las 18:00."
+   }
+  },
+  {
+   "id": "fr-je-rentre-a-la-maison",
+   "text": "je rentre à la maison",
+   "kind": "phrase",
+   "translations": {
+    "en": "I go back home",
+    "bg": "прибирам се вкъщи",
+    "de": "ich gehe nach Hause",
+    "es": "vuelvo a casa"
+   },
+   "translationStatus": {
+    "en": "auto",
+    "bg": "auto",
+    "de": "auto",
+    "es": "auto"
+   },
+   "native": "je rentre chez moi"
+  },
+  {
+   "id": "fr-le-diner",
+   "text": "le dîner",
+   "kind": "word",
+   "translations": {
+    "en": "dinner (France)",
+    "bg": "вечерята (във Франция)",
+    "de": "das Abendessen (Frankreich)",
+    "es": "la cena (en Francia)"
+   },
+   "translationStatus": {
+    "en": "auto",
+    "bg": "auto",
+    "de": "auto",
+    "es": "auto"
+   },
+   "slang": {
+    "fr-FR": "le dîner",
+    "fr-BE": "le souper",
+    "fr-CH": "le souper",
+    "fr-CA": "le souper"
+   },
+   "notes": {
+    "en": "Careful: in Belgium, Switzerland and Québec “le dîner” is lunch!",
+    "bg": "Внимание: в Белгия, Швейцария и Квебек „le dîner“ е обядът!",
+    "de": "Achtung: In Belgien, der Schweiz und Québec ist „le dîner“ das Mittagessen!",
+    "es": "¡Ojo! En Bélgica, Suiza y Quebec «le dîner» es la comida del mediodía."
+   }
+  },
+  {
+   "id": "fr-je-me-couche",
+   "text": "je me couche",
+   "kind": "phrase",
+   "translations": {
+    "en": "I go to bed",
+    "bg": "лягам си",
+    "de": "ich gehe ins Bett",
+    "es": "me acuesto"
+   },
+   "translationStatus": {
+    "en": "auto",
+    "bg": "auto",
+    "de": "auto",
+    "es": "auto"
+   }
   }
  ],
  "grammarNotes": [
@@ -2063,6 +2505,38 @@
     "bg": "Дните са от мъжки род и се пишат с малка буква.\n\n- **Lundi**, j'ai une réunion. = В понеделник (този) имам среща. → един конкретен ден, без член\n- **Le lundi**, je travaille de chez moi. = В понеделник (всеки) работя от вкъщи. → всяка седмица\n\nПолезно: **à lundi !** = до понеделник! · **du lundi au vendredi** = от понеделник до петък.",
     "de": "Wochentage sind männlich und werden kleingeschrieben.\n\n- **Lundi**, j'ai une réunion. = (Diesen) Montag habe ich ein Meeting. → ein bestimmter Tag, ohne Artikel\n- **Le lundi**, je travaille de chez moi. = Montags arbeite ich von zu Hause. → jede Woche\n\nPraktisch: **à lundi !** = bis Montag! · **du lundi au vendredi** = von Montag bis Freitag.",
     "es": "Los días son masculinos y se escriben con minúscula, como en español.\n\n- **Lundi**, j'ai une réunion. = El lunes tengo una reunión. → un día concreto, sin artículo\n- **Le lundi**, je travaille de chez moi. = Los lunes trabajo desde casa. → cada semana\n\nÚtil: **à lundi !** = ¡hasta el lunes! · **du lundi au vendredi** = de lunes a viernes."
+   }
+  },
+  {
+   "id": "fr-g-avoir-faim",
+   "level": "A1",
+   "title": {
+    "en": "J'ai faim – feelings with avoir",
+    "bg": "J'ai faim – усещания с avoir",
+    "de": "J'ai faim – Gefühle mit avoir",
+    "es": "J'ai faim – sensaciones con avoir"
+   },
+   "body": {
+    "en": "French uses **avoir** (to have) for many body feelings, where English uses “to be”:\n\n- **j'ai faim** = I'm hungry · **j'ai soif** = I'm thirsty\n- **j'ai froid / chaud** = I'm cold / hot · **j'ai sommeil** = I'm sleepy\n- **j'ai peur** = I'm scared\n\nNever say ~~je suis faim~~. “Very” = **très**: j'ai très faim.\n\nPain: **avoir mal à** + body part. À + le → **au**, à + les → **aux**:\n\n- j'ai mal **à la** tête · j'ai mal **au** dos · j'ai mal **aux** dents\n\nStates and moods use **être** + adjective: je suis fatigué(e), je suis malade.",
+    "bg": "На френски много усещания на тялото се казват с **avoir** (имам), докато на български казваме „гладен съм“:\n\n- **j'ai faim** = гладен съм · **j'ai soif** = жаден съм\n- **j'ai froid / chaud** = студено / горещо ми е · **j'ai sommeil** = спи ми се\n- **j'ai peur** = страх ме е\n\nНикога не казвай ~~je suis faim~~. „Много“ = **très**: j'ai très faim.\n\nБолка: **avoir mal à** + част от тялото. À + le → **au**, à + les → **aux**:\n\n- j'ai mal **à la** tête (боли ме главата) · j'ai mal **au** dos (боли ме гърбът) · j'ai mal **aux** dents (болят ме зъбите)\n\nСъстоянията и настроенията се казват с **être** + прилагателно: je suis fatigué(e) (уморен съм), je suis malade (болен съм).",
+    "de": "Viele Körpergefühle drückt man mit **avoir** (haben) aus:\n\n- **j'ai faim** = ich habe Hunger · **j'ai soif** = ich habe Durst\n- **j'ai froid / chaud** = mir ist kalt / warm · **j'ai sommeil** = ich bin müde\n- **j'ai peur** = ich habe Angst\n\nNie ~~je suis faim~~ sagen. „Sehr“ = **très**: j'ai très faim.\n\nSchmerzen: **avoir mal à** + Körperteil. À + le → **au**, à + les → **aux**:\n\n- j'ai mal **à la** tête · j'ai mal **au** dos · j'ai mal **aux** dents\n\nZustände und Stimmungen: **être** + Adjektiv: je suis fatigué(e), je suis malade.",
+    "es": "Como en español, muchas sensaciones se expresan con **avoir** (tener):\n\n- **j'ai faim** = tengo hambre · **j'ai soif** = tengo sed\n- **j'ai froid / chaud** = tengo frío / calor · **j'ai sommeil** = tengo sueño\n- **j'ai peur** = tengo miedo\n\nNunca digas ~~je suis faim~~. «Mucho» = **très**: j'ai très faim.\n\nEl dolor: **avoir mal à** + parte del cuerpo. À + le → **au**, à + les → **aux**:\n\n- j'ai mal **à la** tête · j'ai mal **au** dos · j'ai mal **aux** dents\n\nLos estados y el ánimo van con **être** + adjetivo: je suis fatigué(e), je suis malade."
+   }
+  },
+  {
+   "id": "fr-g-pronominaux",
+   "level": "A1",
+   "title": {
+    "en": "Je me lève – reflexive verbs",
+    "bg": "Je me lève – възвратни глаголи",
+    "de": "Je me lève – reflexive Verben",
+    "es": "Je me lève – verbos pronominales"
+   },
+   "body": {
+    "en": "Some verbs come with a pronoun that points back to the person. You already know one: **je m'appelle**!\n\n**se lever** (to get up):\n\n- je **me** lève · tu **te** lèves · il / elle / on **se** lève\n- nous **nous** levons · vous **vous** levez · ils / elles **se** lèvent\n\nBefore a vowel: me → **m'**, te → **t'**, se → **s'**: je **m'**habille (I get dressed).\n\nNote the accent: je me l**è**ve, but nous nous levons.\n\nOther daily ones: **se réveiller** (to wake up), **se doucher**, **se coucher**.",
+    "bg": "Някои глаголи вървят с местоимение, което сочи обратно към човека – като българското „се“. Един вече знаеш: **je m'appelle** (казвам се)!\n\n**se lever** (ставам):\n\n- je **me** lève · tu **te** lèves · il / elle / on **se** lève\n- nous **nous** levons · vous **vous** levez · ils / elles **se** lèvent\n\nПред гласна: me → **m'**, te → **t'**, se → **s'**: je **m'**habille (обличам се).\n\nОбърни внимание на ударението: je me l**è**ve, но nous nous levons.\n\nДруги ежедневни глаголи: **se réveiller** (събуждам се), **se doucher** (къпя се), **se coucher** (лягам си).",
+    "de": "Manche Verben haben ein Pronomen, das auf die Person zurückverweist – wie „sich“. Eines kennst du schon: **je m'appelle**!\n\n**se lever** (aufstehen):\n\n- je **me** lève · tu **te** lèves · il / elle / on **se** lève\n- nous **nous** levons · vous **vous** levez · ils / elles **se** lèvent\n\nVor Vokal: me → **m'**, te → **t'**, se → **s'**: je **m'**habille (ich ziehe mich an).\n\nAchte auf den Akzent: je me l**è**ve, aber nous nous levons.\n\nWeitere Alltagsverben: **se réveiller** (aufwachen), **se doucher**, **se coucher**.",
+    "es": "Como en español, algunos verbos llevan un pronombre que se refiere a la persona. Ya conoces uno: **je m'appelle** (me llamo).\n\n**se lever** (levantarse):\n\n- je **me** lève · tu **te** lèves · il / elle / on **se** lève\n- nous **nous** levons · vous **vous** levez · ils / elles **se** lèvent\n\nAnte vocal: me → **m'**, te → **t'**, se → **s'**: je **m'**habille (me visto).\n\nOjo con el acento: je me l**è**ve, pero nous nous levons.\n\nOtros verbos del día a día: **se réveiller** (despertarse), **se doucher** (ducharse), **se coucher** (acostarse)."
    }
   }
  ],
@@ -3240,6 +3714,300 @@
      }
     }
    ]
+  },
+  {
+   "id": "fr-a1-10",
+   "level": "A1",
+   "section": "core",
+   "title": {
+    "en": "Ça va pas ? – How are you feeling?",
+    "bg": "Ça va pas ? – Как се чувстваш?",
+    "de": "Ça va pas ? – Wie fühlst du dich?",
+    "es": "Ça va pas ? – ¿Cómo te sientes?"
+   },
+   "description": {
+    "en": "Say you're hungry, tired or sick, explain where it hurts – and tell work you're on sick leave",
+    "bg": "Кажи, че си гладен, уморен или болен, обясни какво те боли – и съобщи в работата, че си в болничен",
+    "de": "Sag, dass du Hunger hast, müde oder krank bist, wo es wehtut – und melde dich bei der Arbeit krank",
+    "es": "Di que tienes hambre, que estás cansado o enfermo, dónde te duele – y avisa en el trabajo de que estás de baja"
+   },
+   "items": [
+    "fr-je-suis-fatigue",
+    "fr-jai-faim",
+    "fr-jai-soif",
+    "fr-jai-froid",
+    "fr-jai-mal-a-la-tete",
+    "fr-quest-ce-qui-ne-va-pas",
+    "fr-bof",
+    "fr-je-suis-malade",
+    "fr-arret-maladie",
+    "fr-tu-as-lair-fatigue"
+   ],
+   "grammar": [
+    "fr-g-avoir-faim"
+   ],
+   "exercises": [
+    {
+     "type": "fill_blank",
+     "prompt": "J'___ faim, on mange ?",
+     "answer": "ai",
+     "options": [
+      "ai",
+      "suis",
+      "es"
+     ],
+     "itemId": "fr-jai-faim",
+     "explanation": {
+      "en": "In French you “have” hunger: avoir faim → j'ai faim.",
+      "bg": "На френски „имаш“ глад: avoir faim → j'ai faim.",
+      "de": "Auf Französisch „hat“ man Hunger: avoir faim → j'ai faim.",
+      "es": "En francés se «tiene» hambre: avoir faim → j'ai faim."
+     }
+    },
+    {
+     "type": "fill_blank",
+     "prompt": "J'ai mal ___ dos.",
+     "answer": "au",
+     "options": [
+      "au",
+      "à la",
+      "aux"
+     ],
+     "itemId": "fr-jai-mal-a-la-tete",
+     "explanation": {
+      "en": "Le dos is masculine: à + le → au.",
+      "bg": "Le dos е от мъжки род: à + le → au.",
+      "de": "Le dos ist männlich: à + le → au.",
+      "es": "Le dos es masculino: à + le → au."
+     }
+    },
+    {
+     "type": "fill_blank",
+     "prompt": "— Ça va ? — ___… pas terrible.",
+     "answer": "Bof",
+     "options": [
+      "Bof",
+      "Bravo",
+      "Bonsoir"
+     ],
+     "itemId": "fr-bof"
+    },
+    {
+     "type": "choose",
+     "prompt": {
+      "en": "A colleague's email says: “Je suis en arrêt maladie jusqu'à vendredi.” She is…",
+      "bg": "Имейл от колежка: „Je suis en arrêt maladie jusqu'à vendredi.“ Тя е…",
+      "de": "In der E-Mail einer Kollegin steht: „Je suis en arrêt maladie jusqu'à vendredi.“ Sie ist…",
+      "es": "Un correo de una compañera dice: «Je suis en arrêt maladie jusqu'à vendredi.» Ella está…"
+     },
+     "options": [
+      {
+       "en": "on sick leave until Friday",
+       "bg": "в болничен до петък",
+       "de": "bis Freitag krankgeschrieben",
+       "es": "de baja hasta el viernes"
+      },
+      {
+       "en": "in meetings until Friday",
+       "bg": "на срещи до петък",
+       "de": "bis Freitag in Meetings",
+       "es": "en reuniones hasta el viernes"
+      },
+      {
+       "en": "on holiday until Friday",
+       "bg": "в отпуска до петък",
+       "de": "bis Freitag im Urlaub",
+       "es": "de vacaciones hasta el viernes"
+      }
+     ],
+     "answer": {
+      "en": "on sick leave until Friday",
+      "bg": "в болничен до петък",
+      "de": "bis Freitag krankgeschrieben",
+      "es": "de baja hasta el viernes"
+     },
+     "itemId": "fr-arret-maladie"
+    },
+    {
+     "type": "choose",
+     "prompt": {
+      "en": "In Montréal a friend sighs: “Chu brûlé !” He is…",
+      "bg": "В Монреал приятел въздиша: „Chu brûlé !“ Той е…",
+      "de": "In Montréal seufzt ein Freund: „Chu brûlé !“ Er ist…",
+      "es": "En Montreal, un amigo suspira: «Chu brûlé !». Está…"
+     },
+     "options": [
+      {
+       "en": "exhausted",
+       "bg": "капнал от умора",
+       "de": "total erschöpft",
+       "es": "agotado"
+      },
+      {
+       "en": "sunburnt",
+       "bg": "изгорял от слънцето",
+       "de": "sonnenverbrannt",
+       "es": "quemado por el sol"
+      },
+      {
+       "en": "angry",
+       "bg": "ядосан",
+       "de": "wütend",
+       "es": "enfadado"
+      }
+     ],
+     "answer": {
+      "en": "exhausted",
+      "bg": "капнал от умора",
+      "de": "total erschöpft",
+      "es": "agotado"
+     },
+     "itemId": "fr-je-suis-fatigue",
+     "explanation": {
+      "en": "In casual Québec French “chu” = je suis, and “brûlé” = worn out.",
+      "bg": "В разговорния квебекски френски „chu“ = je suis, а „brûlé“ = изтощен.",
+      "de": "Im lockeren Québec-Französisch ist „chu“ = je suis und „brûlé“ = völlig fertig.",
+      "es": "En el francés coloquial de Quebec, «chu» = je suis y «brûlé» = agotado."
+     }
+    },
+    {
+     "type": "order_words",
+     "sentence": "tu as l'air fatigué aujourd'hui",
+     "itemId": "fr-tu-as-lair-fatigue",
+     "translation": {
+      "en": "you look tired today",
+      "bg": "изглеждаш уморен днес",
+      "de": "du siehst heute müde aus",
+      "es": "hoy pareces cansado"
+     }
+    }
+   ]
+  },
+  {
+   "id": "fr-a1-11",
+   "level": "A1",
+   "section": "core",
+   "title": {
+    "en": "Ma journée – My day",
+    "bg": "Ma journée – Моят ден",
+    "de": "Ma journée – Mein Tag",
+    "es": "Ma journée – Mi día"
+   },
+   "description": {
+    "en": "Describe your day from getting up to going to bed – work hours, the lunch break, working from home",
+    "bg": "Опиши деня си от ставането до лягането – работно време, обедна почивка, работа от вкъщи",
+    "de": "Beschreibe deinen Tag vom Aufstehen bis zum Schlafengehen – Arbeitszeiten, Mittagspause, Homeoffice",
+    "es": "Describe tu día desde que te levantas hasta que te acuestas: horario, pausa para comer, teletrabajo"
+   },
+   "items": [
+    "fr-je-me-leve",
+    "fr-je-me-douche",
+    "fr-le-petit-dejeuner",
+    "fr-je-commence-a-neuf-heures",
+    "fr-la-pause-dejeuner",
+    "fr-je-suis-en-teletravail",
+    "fr-je-finis-a-dix-huit-heures",
+    "fr-je-rentre-a-la-maison",
+    "fr-le-diner",
+    "fr-je-me-couche"
+   ],
+   "grammar": [
+    "fr-g-pronominaux"
+   ],
+   "exercises": [
+    {
+     "type": "fill_blank",
+     "prompt": "Le matin, je ___ lève à sept heures.",
+     "answer": "me",
+     "options": [
+      "me",
+      "te",
+      "se"
+     ],
+     "itemId": "fr-je-me-leve",
+     "explanation": {
+      "en": "Je → me, tu → te, il / elle → se.",
+      "bg": "Je → me, tu → te, il / elle → se.",
+      "de": "Je → me, tu → te, il / elle → se.",
+      "es": "Je → me, tu → te, il / elle → se."
+     }
+    },
+    {
+     "type": "fill_blank",
+     "prompt": "Tu ___ couches à quelle heure ?",
+     "answer": "te",
+     "options": [
+      "te",
+      "me",
+      "se"
+     ],
+     "itemId": "fr-je-me-couche"
+    },
+    {
+     "type": "fill_blank",
+     "prompt": "Demain, je suis en ___ : je travaille de chez moi.",
+     "answer": "télétravail",
+     "options": [
+      "télétravail",
+      "télévision",
+      "téléphone"
+     ],
+     "itemId": "fr-je-suis-en-teletravail"
+    },
+    {
+     "type": "choose",
+     "prompt": {
+      "en": "A colleague in Montréal invites you “pour dîner” at noon. Which meal is it?",
+      "bg": "Колега в Монреал те кани „pour dîner“ по обед. Кое хранене е това?",
+      "de": "Ein Kollege in Montréal lädt dich mittags „pour dîner“ ein. Welche Mahlzeit ist das?",
+      "es": "Un compañero en Montreal te invita «pour dîner» a mediodía. ¿Qué comida es?"
+     },
+     "options": [
+      {
+       "en": "lunch",
+       "bg": "обяд",
+       "de": "Mittagessen",
+       "es": "la comida (del mediodía)"
+      },
+      {
+       "en": "dinner",
+       "bg": "вечеря",
+       "de": "Abendessen",
+       "es": "la cena"
+      },
+      {
+       "en": "breakfast",
+       "bg": "закуска",
+       "de": "Frühstück",
+       "es": "el desayuno"
+      }
+     ],
+     "answer": {
+      "en": "lunch",
+      "bg": "обяд",
+      "de": "Mittagessen",
+      "es": "la comida (del mediodía)"
+     },
+     "itemId": "fr-le-diner",
+     "explanation": {
+      "en": "In Québec, Belgium and Switzerland: déjeuner = breakfast, dîner = lunch, souper = dinner.",
+      "bg": "В Квебек, Белгия и Швейцария: déjeuner = закуска, dîner = обяд, souper = вечеря.",
+      "de": "In Québec, Belgien und der Schweiz: déjeuner = Frühstück, dîner = Mittagessen, souper = Abendessen.",
+      "es": "En Quebec, Bélgica y Suiza: déjeuner = desayuno, dîner = comida, souper = cena."
+     }
+    },
+    {
+     "type": "order_words",
+     "sentence": "je prends le petit-déjeuner à huit heures",
+     "itemId": "fr-le-petit-dejeuner",
+     "translation": {
+      "en": "I have breakfast at eight",
+      "bg": "закусвам в осем",
+      "de": "ich frühstücke um acht",
+      "es": "desayuno a las ocho"
+     }
+    }
+   ]
   }
  ],
  "phrasePacks": [
@@ -3844,6 +4612,239 @@
       "de": "Perfekt. Danke, und einen schönen Tag noch!",
       "es": "Perfecto. ¡Gracias y que tenga un buen día!"
      }
+    }
+   ]
+  },
+  {
+   "id": "fr-d-pause-cafe",
+   "level": "A1",
+   "icon": "☕",
+   "title": {
+    "en": "Coffee break at the office",
+    "bg": "Кафе пауза в офиса",
+    "de": "Kaffeepause im Büro",
+    "es": "Pausa para el café en la oficina"
+   },
+   "situation": {
+    "en": "It's half past ten. Your colleague Julien finds you at the coffee machine.",
+    "bg": "Десет и половина е. Колегата ти Жулиен те заварва при кафе машината.",
+    "de": "Es ist halb elf. Dein Kollege Julien trifft dich am Kaffeeautomaten.",
+    "es": "Son las diez y media. Tu compañero Julien te encuentra en la máquina de café."
+   },
+   "speakers": {
+    "julien": {
+     "name": "Julien",
+     "accessory": "beret"
+    },
+    "you": {
+     "name": "Toi",
+     "accessory": "beret"
+    }
+   },
+   "lines": [
+    {
+     "speaker": "julien",
+     "text": "Salut ! Ça va ? Tu as l'air fatigué ce matin.",
+     "translations": {
+      "en": "Hi! How are you? You look tired this morning.",
+      "bg": "Здрасти! Как си? Изглеждаш уморен тази сутрин.",
+      "de": "Hallo! Wie geht's? Du siehst heute Morgen müde aus.",
+      "es": "¡Hola! ¿Qué tal? Pareces cansado esta mañana."
+     }
+    },
+    {
+     "speaker": "you",
+     "text": "",
+     "translations": {},
+     "choices": [
+      {
+       "text": "Bof… j'ai sommeil. Je me couche trop tard.",
+       "correct": true,
+       "translations": {
+        "en": "Meh… I'm sleepy. I go to bed too late.",
+        "bg": "Горе-долу… спи ми се. Лягам си твърде късно.",
+        "de": "Naja… ich bin müde. Ich gehe zu spät ins Bett.",
+        "es": "Bah… tengo sueño. Me acuesto demasiado tarde."
+       }
+      },
+      {
+       "text": "Enchanté de faire votre connaissance.",
+       "correct": false,
+       "translations": {
+        "en": "Pleased to meet you.",
+        "bg": "Приятно ми е да се запознаем.",
+        "de": "Freut mich, Sie kennenzulernen.",
+        "es": "Encantado de conocerle."
+       },
+       "feedback": {
+        "en": "You already know Julien – he's asking how you are!",
+        "bg": "Ти вече познаваш Жулиен – той пита как си!",
+        "de": "Du kennst Julien schon – er fragt, wie es dir geht!",
+        "es": "Ya conoces a Julien: ¡te pregunta cómo estás!"
+       }
+      },
+      {
+       "text": "Il est dix heures et demie.",
+       "correct": false,
+       "translations": {
+        "en": "It's half past ten.",
+        "bg": "Десет и половина е.",
+        "de": "Es ist halb elf.",
+        "es": "Son las diez y media."
+       },
+       "feedback": {
+        "en": "He didn't ask the time – he said you look tired.",
+        "bg": "Той не пита колко е часът – каза, че изглеждаш уморен.",
+        "de": "Er hat nicht nach der Uhrzeit gefragt – er sagt, du siehst müde aus.",
+        "es": "No te ha preguntado la hora: dice que pareces cansado."
+       }
+      }
+     ]
+    },
+    {
+     "speaker": "julien",
+     "text": "Moi, j'ai faim ! Tu veux un croissant ? Il y en a à la cafétéria.",
+     "translations": {
+      "en": "I'm hungry! Do you want a croissant? There are some in the cafeteria.",
+      "bg": "Аз пък съм гладен! Искаш ли кроасан? В кафенето има.",
+      "de": "Ich habe Hunger! Willst du ein Croissant? In der Cafeteria gibt es welche.",
+      "es": "¡Yo tengo hambre! ¿Quieres un cruasán? Hay en la cafetería."
+     }
+    },
+    {
+     "speaker": "you",
+     "text": "",
+     "translations": {},
+     "choices": [
+      {
+       "text": "Non merci, mais j'ai soif. Un café, s'il te plaît !",
+       "correct": true,
+       "translations": {
+        "en": "No thanks, but I'm thirsty. A coffee, please!",
+        "bg": "Не, благодаря, но съм жаден. Едно кафе, моля!",
+        "de": "Nein danke, aber ich habe Durst. Einen Kaffee, bitte!",
+        "es": "No, gracias, pero tengo sed. ¡Un café, por favor!"
+       }
+      },
+      {
+       "text": "Je suis en arrêt maladie.",
+       "correct": false,
+       "translations": {
+        "en": "I'm on sick leave.",
+        "bg": "В болничен съм.",
+        "de": "Ich bin krankgeschrieben.",
+        "es": "Estoy de baja."
+       },
+       "feedback": {
+        "en": "If you were on sick leave, you wouldn't be at the coffee machine!",
+        "bg": "Ако беше в болничен, нямаше да си при кафе машината!",
+        "de": "Wenn du krankgeschrieben wärst, stündest du nicht am Kaffeeautomaten!",
+        "es": "Si estuvieras de baja, ¡no estarías en la máquina de café!"
+       }
+      },
+      {
+       "text": "J'ai mal à la tête.",
+       "correct": false,
+       "translations": {
+        "en": "I have a headache.",
+        "bg": "Боли ме главата.",
+        "de": "Ich habe Kopfschmerzen.",
+        "es": "Me duele la cabeza."
+       },
+       "feedback": {
+        "en": "Poor you – but first answer his question: do you want a croissant?",
+        "bg": "Горкият – но първо отговори на въпроса му: искаш ли кроасан?",
+        "de": "Du Armer – aber beantworte erst seine Frage: Willst du ein Croissant?",
+        "es": "Pobre… pero primero contesta a su pregunta: ¿quieres un cruasán?"
+       }
+      }
+     ]
+    },
+    {
+     "speaker": "julien",
+     "text": "Au fait, on a une réunion à quatorze heures. Tu es en télétravail cet après-midi ?",
+     "translations": {
+      "en": "By the way, we have a meeting at 2 p.m. Are you working from home this afternoon?",
+      "bg": "Между другото, имаме среща в два следобед. Работиш ли от вкъщи този следобед?",
+      "de": "Übrigens, wir haben um 14 Uhr ein Meeting. Bist du heute Nachmittag im Homeoffice?",
+      "es": "Por cierto, tenemos una reunión a las dos. ¿Teletrabajas esta tarde?"
+     }
+    },
+    {
+     "speaker": "you",
+     "text": "",
+     "translations": {},
+     "choices": [
+      {
+       "text": "Non, je suis au bureau. Je finis à dix-huit heures.",
+       "correct": true,
+       "translations": {
+        "en": "No, I'm at the office. I finish at 6 p.m.",
+        "bg": "Не, в офиса съм. Приключвам в шест.",
+        "de": "Nein, ich bin im Büro. Ich höre um 18 Uhr auf.",
+        "es": "No, estoy en la oficina. Termino a las seis."
+       }
+      },
+      {
+       "text": "Oui, je me lève à sept heures.",
+       "correct": false,
+       "translations": {
+        "en": "Yes, I get up at seven.",
+        "bg": "Да, ставам в седем.",
+        "de": "Ja, ich stehe um sieben auf.",
+        "es": "Sí, me levanto a las siete."
+       },
+       "feedback": {
+        "en": "He asked if you're working from home, not when you get up.",
+        "bg": "Той пита дали работиш от вкъщи, а не кога ставаш.",
+        "de": "Er fragt, ob du im Homeoffice bist, nicht wann du aufstehst.",
+        "es": "Te pregunta si teletrabajas, no a qué hora te levantas."
+       }
+      }
+     ]
+    },
+    {
+     "speaker": "julien",
+     "text": "Parfait. Bon, je retourne bosser. À tout à l'heure !",
+     "translations": {
+      "en": "Perfect. Right, back to work. See you later!",
+      "bg": "Чудесно. Е, връщам се на работа. До после!",
+      "de": "Perfekt. Also, ich geh wieder arbeiten. Bis später!",
+      "es": "Perfecto. Bueno, vuelvo al curro. ¡Hasta luego!"
+     }
+    },
+    {
+     "speaker": "you",
+     "text": "",
+     "translations": {},
+     "choices": [
+      {
+       "text": "À tout à l'heure !",
+       "correct": true,
+       "translations": {
+        "en": "See you later!",
+        "bg": "До после!",
+        "de": "Bis später!",
+        "es": "¡Hasta luego!"
+       }
+      },
+      {
+       "text": "Bonne nuit !",
+       "correct": false,
+       "translations": {
+        "en": "Good night!",
+        "bg": "Лека нощ!",
+        "de": "Gute Nacht!",
+        "es": "¡Buenas noches!"
+       },
+       "feedback": {
+        "en": "It's half past ten in the morning – “bonne nuit” is for bedtime!",
+        "bg": "Десет и половина сутринта е – „bonne nuit“ се казва преди лягане!",
+        "de": "Es ist halb elf am Vormittag – „bonne nuit“ sagt man vor dem Schlafengehen!",
+        "es": "Son las diez y media de la mañana: «bonne nuit» se dice al irse a dormir."
+       }
+      }
+     ]
     }
    ]
   }
