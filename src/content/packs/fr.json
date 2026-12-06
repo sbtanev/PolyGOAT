@@ -1,5 +1,5 @@
 {
- "version": "1.3.0",
+ "version": "1.4.0",
  "language": {
   "code": "fr",
   "name": {
@@ -54,10 +54,10 @@
     "es": "Historia"
    },
    "description": {
-    "en": "Historical vocabulary and adapted texts, from the Ancien Régime to Napoleon",
-    "bg": "Историческа лексика и адаптирани текстове, от Стария режим до Наполеон",
-    "de": "Historischer Wortschatz und vereinfachte Texte, vom Ancien Régime bis Napoleon",
-    "es": "Vocabulario histórico y textos adaptados, del Antiguo Régimen a Napoleón"
+    "en": "Historical vocabulary and adapted texts, from the Ancien Régime to the Great War",
+    "bg": "Историческа лексика и адаптирани текстове, от Стария режим до Голямата война",
+    "de": "Historischer Wortschatz und vereinfachte Texte, vom Ancien Régime bis zum Ersten Weltkrieg",
+    "es": "Vocabulario histórico y textos adaptados, del Antiguo Régimen a la Gran Guerra"
    },
    "unlockAfterLevel": "B1"
   }
@@ -2408,6 +2408,770 @@
     "de": "auto",
     "es": "auto"
    }
+  },
+  {
+   "id": "fr-une-table-pour-deux",
+   "text": "une table pour deux, s'il vous plaît",
+   "kind": "phrase",
+   "translations": {
+    "en": "a table for two, please",
+    "bg": "маса за двама, моля",
+    "de": "einen Tisch für zwei, bitte",
+    "es": "una mesa para dos, por favor"
+   },
+   "translationStatus": {
+    "en": "auto",
+    "bg": "auto",
+    "de": "auto",
+    "es": "auto"
+   },
+   "notes": {
+    "en": "The waiter may ask: “Vous avez réservé ?” – Do you have a booking?",
+    "bg": "Сервитьорът може да попита: „Vous avez réservé ?“ – Имате ли резервация?",
+    "de": "Der Kellner fragt vielleicht: „Vous avez réservé ?“ – Haben Sie reserviert?",
+    "es": "El camarero puede preguntar: «Vous avez réservé ?» – ¿Tienen reserva?"
+   }
+  },
+  {
+   "id": "fr-vous-avez-choisi",
+   "text": "vous avez choisi ?",
+   "kind": "phrase",
+   "translations": {
+    "en": "are you ready to order? (lit. have you chosen?)",
+    "bg": "избрахте ли? (готови ли сте да поръчате?)",
+    "de": "haben Sie gewählt?",
+    "es": "¿ya han elegido?"
+   },
+   "translationStatus": {
+    "en": "auto",
+    "bg": "auto",
+    "de": "auto",
+    "es": "auto"
+   },
+   "native": "c'est bon pour vous ?"
+  },
+  {
+   "id": "fr-je-vais-prendre",
+   "text": "je vais prendre…",
+   "kind": "phrase",
+   "translations": {
+    "en": "I'll have…",
+    "bg": "ще взема…",
+    "de": "ich nehme…",
+    "es": "voy a tomar… / para mí…"
+   },
+   "translationStatus": {
+    "en": "auto",
+    "bg": "auto",
+    "de": "auto",
+    "es": "auto"
+   },
+   "notes": {
+    "en": "The most natural way to order: Je vais prendre le plat du jour. Also: Pour moi, ce sera…",
+    "bg": "Най-естественият начин да поръчаш: Je vais prendre le plat du jour. (Ще взема ястието на деня.) Също: Pour moi, ce sera… (За мен ще бъде…)",
+    "de": "Die natürlichste Art zu bestellen: Je vais prendre le plat du jour. Auch: Pour moi, ce sera…",
+    "es": "La forma más natural de pedir: Je vais prendre le plat du jour. También: Pour moi, ce sera…"
+   }
+  },
+  {
+   "id": "fr-la-formule",
+   "text": "la formule",
+   "kind": "word",
+   "translations": {
+    "en": "the set menu (e.g. starter + main)",
+    "bg": "комбинираното меню (напр. предястие + основно)",
+    "de": "das Menü (z. B. Vorspeise + Hauptgericht)",
+    "es": "el menú (p. ej. entrante + plato principal)"
+   },
+   "translationStatus": {
+    "en": "auto",
+    "bg": "auto",
+    "de": "auto",
+    "es": "auto"
+   },
+   "notes": {
+    "en": "At lunchtime: “la formule du midi” = entrée + plat or plat + dessert at a fixed price. “Le plat du jour” = the dish of the day.",
+    "bg": "На обяд: „la formule du midi“ = предястие + основно или основно + десерт на фиксирана цена. „Le plat du jour“ = ястието на деня.",
+    "de": "Mittags: „la formule du midi“ = Vorspeise + Hauptgericht oder Hauptgericht + Dessert zum Festpreis. „Le plat du jour“ = das Tagesgericht.",
+    "es": "A mediodía: «la formule du midi» = entrante + plato o plato + postre a precio fijo. «Le plat du jour» = el plato del día."
+   }
+  },
+  {
+   "id": "fr-lentree",
+   "text": "l'entrée",
+   "kind": "word",
+   "translations": {
+    "en": "the starter",
+    "bg": "предястието",
+    "de": "die Vorspeise",
+    "es": "el entrante / el primer plato"
+   },
+   "translationStatus": {
+    "en": "auto",
+    "bg": "auto",
+    "de": "auto",
+    "es": "auto"
+   },
+   "gender": "f",
+   "notes": {
+    "en": "Careful: in American English an “entrée” is the main course. In French the main course is “le plat (principal)”.",
+    "bg": "Внимание: в американския английски „entrée“ е основното ястие. На френски основното е „le plat (principal)“.",
+    "de": "Achtung: Im amerikanischen Englisch ist „entrée“ das Hauptgericht. Auf Französisch heißt das Hauptgericht „le plat (principal)“.",
+    "es": "Ojo: en inglés americano «entrée» es el plato principal. En francés, el principal es «le plat (principal)»."
+   }
+  },
+  {
+   "id": "fr-une-carafe-deau",
+   "text": "une carafe d'eau",
+   "kind": "phrase",
+   "translations": {
+    "en": "a jug of (tap) water",
+    "bg": "кана (чешмяна) вода",
+    "de": "eine Karaffe Leitungswasser",
+    "es": "una jarra de agua (del grifo)"
+   },
+   "translationStatus": {
+    "en": "auto",
+    "bg": "auto",
+    "de": "auto",
+    "es": "auto"
+   },
+   "notes": {
+    "en": "In France tap water in restaurants is free – just ask for “une carafe d'eau, s'il vous plaît”.",
+    "bg": "Във Франция чешмяната вода в ресторантите е безплатна – просто поискай „une carafe d'eau, s'il vous plaît“.",
+    "de": "In Frankreich ist Leitungswasser im Restaurant gratis – frag einfach nach „une carafe d'eau, s'il vous plaît“.",
+    "es": "En Francia el agua del grifo en los restaurantes es gratis: pide «une carafe d'eau, s'il vous plaît»."
+   }
+  },
+  {
+   "id": "fr-saignant-a-point",
+   "text": "saignant / à point / bien cuit",
+   "kind": "phrase",
+   "translations": {
+    "en": "rare / medium / well done (meat)",
+    "bg": "алангле / средно изпечено / добре изпечено (месо)",
+    "de": "blutig / medium / durchgebraten",
+    "es": "poco hecho / en su punto / muy hecho"
+   },
+   "translationStatus": {
+    "en": "auto",
+    "bg": "auto",
+    "de": "auto",
+    "es": "auto"
+   },
+   "notes": {
+    "en": "“Vous voulez la viande comment ?” French “à point” is a bit pinker than you might expect.",
+    "bg": "„Vous voulez la viande comment ?“ (Как искате месото?) Френското „à point“ е малко по-розово, отколкото очакваш.",
+    "de": "„Vous voulez la viande comment ?“ Das französische „à point“ ist etwas rosiger, als man denkt.",
+    "es": "«Vous voulez la viande comment ?» El «à point» francés es algo más rosado de lo que esperas."
+   },
+   "slang": {
+    "fr-FR": "bleu (very rare) / saignant / à point",
+    "fr-BE": "saignant / à point",
+    "fr-CH": "saignant / à point",
+    "fr-CA": "saignant / médium / bien cuit"
+   }
+  },
+  {
+   "id": "fr-cest-moi-qui-invite",
+   "text": "c'est moi qui invite",
+   "kind": "sentence",
+   "translations": {
+    "en": "it's on me / my treat",
+    "bg": "аз черпя",
+    "de": "ich lade dich / Sie ein",
+    "es": "invito yo"
+   },
+   "translationStatus": {
+    "en": "auto",
+    "bg": "auto",
+    "de": "auto",
+    "es": "auto"
+   },
+   "native": "laisse, c'est pour moi",
+   "slang": {
+    "fr-FR": "c'est pour moi / je t'invite",
+    "fr-BE": "c'est pour moi",
+    "fr-CH": "c'est moi qui paie",
+    "fr-CA": "c'est sur moi"
+   }
+  },
+  {
+   "id": "fr-un-dejeuner-daffaires",
+   "text": "un déjeuner d'affaires",
+   "kind": "phrase",
+   "translations": {
+    "en": "a business lunch",
+    "bg": "бизнес обяд",
+    "de": "ein Geschäftsessen (mittags)",
+    "es": "una comida de negocios"
+   },
+   "translationStatus": {
+    "en": "auto",
+    "bg": "auto",
+    "de": "auto",
+    "es": "auto"
+   },
+   "notes": {
+    "en": "Lunch in France often lasts over an hour – business is discussed after the main course, not before.",
+    "bg": "Обядът във Франция често продължава над час – по работа се говори след основното ястие, не преди него.",
+    "de": "Mittagessen dauert in Frankreich oft über eine Stunde – Geschäftliches bespricht man nach dem Hauptgang, nicht vorher.",
+    "es": "En Francia la comida suele durar más de una hora: de negocios se habla después del plato principal, no antes."
+   }
+  },
+  {
+   "id": "fr-la-note-de-frais",
+   "text": "la note de frais",
+   "kind": "phrase",
+   "translations": {
+    "en": "the expense report / expense claim",
+    "bg": "разходният отчет (за служебни разходи)",
+    "de": "die Spesenabrechnung",
+    "es": "la nota de gastos"
+   },
+   "translationStatus": {
+    "en": "auto",
+    "bg": "auto",
+    "de": "auto",
+    "es": "auto"
+   },
+   "notes": {
+    "en": "“Je vais le mettre en note de frais” = I'll put it on expenses. Keep the receipt: “Vous pouvez me faire une facture ?”",
+    "bg": "„Je vais le mettre en note de frais“ = Ще го пусна като служебен разход. Пази бележката: „Vous pouvez me faire une facture ?“ (Може ли фактура?)",
+    "de": "„Je vais le mettre en note de frais“ = Ich rechne das als Spesen ab. Beleg aufheben: „Vous pouvez me faire une facture ?“",
+    "es": "«Je vais le mettre en note de frais» = Lo pondré como gasto de empresa. Guarda el tique: «Vous pouvez me faire une facture ?»"
+   }
+  },
+  {
+   "id": "fr-quel-temps-fait-il",
+   "text": "quel temps fait-il ?",
+   "kind": "phrase",
+   "translations": {
+    "en": "what's the weather like?",
+    "bg": "какво е времето?",
+    "de": "wie ist das Wetter?",
+    "es": "¿qué tiempo hace?"
+   },
+   "translationStatus": {
+    "en": "auto",
+    "bg": "auto",
+    "de": "auto",
+    "es": "auto"
+   },
+   "native": "il fait quel temps chez toi ?"
+  },
+  {
+   "id": "fr-il-fait-beau",
+   "text": "il fait beau",
+   "kind": "phrase",
+   "translations": {
+    "en": "the weather is nice",
+    "bg": "времето е хубаво",
+    "de": "das Wetter ist schön",
+    "es": "hace buen tiempo"
+   },
+   "translationStatus": {
+    "en": "auto",
+    "bg": "auto",
+    "de": "auto",
+    "es": "auto"
+   },
+   "notes": {
+    "en": "The opposite: il fait mauvais / il fait gris (it's grey).",
+    "bg": "Обратното: il fait mauvais (времето е лошо) / il fait gris (сиво е).",
+    "de": "Das Gegenteil: il fait mauvais / il fait gris (es ist trüb).",
+    "es": "Lo contrario: il fait mauvais / il fait gris (está gris)."
+   }
+  },
+  {
+   "id": "fr-il-pleut",
+   "text": "il pleut",
+   "kind": "phrase",
+   "translations": {
+    "en": "it's raining",
+    "bg": "вали (дъжд)",
+    "de": "es regnet",
+    "es": "llueve / está lloviendo"
+   },
+   "translationStatus": {
+    "en": "auto",
+    "bg": "auto",
+    "de": "auto",
+    "es": "auto"
+   },
+   "slang": {
+    "fr-FR": "il pleut des cordes / il flotte",
+    "fr-BE": "il drache",
+    "fr-CH": "il roille",
+    "fr-CA": "il pleut à boire debout"
+   }
+  },
+  {
+   "id": "fr-il-fait-froid",
+   "text": "il fait froid / il fait chaud",
+   "kind": "phrase",
+   "translations": {
+    "en": "it's cold / it's hot",
+    "bg": "студено е / горещо е",
+    "de": "es ist kalt / es ist heiß",
+    "es": "hace frío / hace calor"
+   },
+   "translationStatus": {
+    "en": "auto",
+    "bg": "auto",
+    "de": "auto",
+    "es": "auto"
+   },
+   "slang": {
+    "fr-FR": "ça caille ! / il fait une chaleur… !",
+    "fr-CA": "il fait frette ! / il fait chaud en titi !"
+   },
+   "notes": {
+    "en": "Compare: j'ai froid = I feel cold; il fait froid = it's cold (the weather).",
+    "bg": "Сравни: j'ai froid = студено ми е (на мен); il fait froid = студено е (времето).",
+    "de": "Vergleich: j'ai froid = mir ist kalt; il fait froid = es ist kalt (Wetter).",
+    "es": "Compara: j'ai froid = tengo frío; il fait froid = hace frío (el tiempo)."
+   }
+  },
+  {
+   "id": "fr-il-y-a-du-vent",
+   "text": "il y a du vent",
+   "kind": "phrase",
+   "translations": {
+    "en": "it's windy",
+    "bg": "ветровито е / има вятър",
+    "de": "es ist windig",
+    "es": "hace viento"
+   },
+   "translationStatus": {
+    "en": "auto",
+    "bg": "auto",
+    "de": "auto",
+    "es": "auto"
+   },
+   "notes": {
+    "en": "Also: il y a du soleil (it's sunny), il y a des nuages (it's cloudy), il y a du brouillard (it's foggy).",
+    "bg": "Също: il y a du soleil (слънчево е), il y a des nuages (облачно е), il y a du brouillard (има мъгла).",
+    "de": "Auch: il y a du soleil (die Sonne scheint), il y a des nuages (es ist bewölkt), il y a du brouillard (es ist neblig).",
+    "es": "También: il y a du soleil (hace sol), il y a des nuages (está nublado), il y a du brouillard (hay niebla)."
+   }
+  },
+  {
+   "id": "fr-il-neige",
+   "text": "il neige",
+   "kind": "phrase",
+   "translations": {
+    "en": "it's snowing",
+    "bg": "вали сняг",
+    "de": "es schneit",
+    "es": "nieva / está nevando"
+   },
+   "translationStatus": {
+    "en": "auto",
+    "bg": "auto",
+    "de": "auto",
+    "es": "auto"
+   }
+  },
+  {
+   "id": "fr-la-meteo",
+   "text": "la météo",
+   "kind": "word",
+   "translations": {
+    "en": "the weather forecast",
+    "bg": "прогнозата за времето",
+    "de": "der Wetterbericht",
+    "es": "el pronóstico del tiempo"
+   },
+   "translationStatus": {
+    "en": "auto",
+    "bg": "auto",
+    "de": "auto",
+    "es": "auto"
+   },
+   "gender": "f",
+   "notes": {
+    "en": "“Tu as vu la météo ?” = Have you checked the forecast? “La météo annonce de la pluie.” = Rain is forecast.",
+    "bg": "„Tu as vu la météo ?“ = Видя ли прогнозата? „La météo annonce de la pluie.“ = Обещават дъжд.",
+    "de": "„Tu as vu la météo ?“ = Hast du den Wetterbericht gesehen? „La météo annonce de la pluie.“ = Es soll regnen.",
+    "es": "«Tu as vu la météo ?» = ¿Has visto el tiempo? «La météo annonce de la pluie.» = Anuncian lluvia."
+   }
+  },
+  {
+   "id": "fr-tu-fais-quoi-ce-week-end",
+   "text": "tu fais quoi ce week-end ?",
+   "kind": "sentence",
+   "translations": {
+    "en": "what are you doing this weekend?",
+    "bg": "какво ще правиш този уикенд?",
+    "de": "was machst du am Wochenende?",
+    "es": "¿qué haces este fin de semana?"
+   },
+   "translationStatus": {
+    "en": "auto",
+    "bg": "auto",
+    "de": "auto",
+    "es": "auto"
+   },
+   "notes": {
+    "en": "Spoken French. The more formal version: Qu'est-ce que vous faites ce week-end ?",
+    "bg": "Разговорен френски. По-официално: Qu'est-ce que vous faites ce week-end ?",
+    "de": "Gesprochenes Französisch. Förmlicher: Qu'est-ce que vous faites ce week-end ?",
+    "es": "Francés hablado. Más formal: Qu'est-ce que vous faites ce week-end ?"
+   },
+   "slang": {
+    "fr-FR": "tu fais quoi ce week-end ?",
+    "fr-BE": "tu fais quoi ce week-end ?",
+    "fr-CH": "tu fais quoi ce week-end ?",
+    "fr-CA": "tu fais quoi en fin de semaine ?"
+   }
+  },
+  {
+   "id": "fr-on-pourrait",
+   "text": "on pourrait…",
+   "kind": "phrase",
+   "translations": {
+    "en": "we could…",
+    "bg": "можем да… / може да…",
+    "de": "wir könnten…",
+    "es": "podríamos…"
+   },
+   "translationStatus": {
+    "en": "auto",
+    "bg": "auto",
+    "de": "auto",
+    "es": "auto"
+   },
+   "native": "et si on allait au cinéma ?",
+   "notes": {
+    "en": "A soft way to suggest something: On pourrait aller au lac ?",
+    "bg": "Мек начин да предложиш нещо: On pourrait aller au lac ? (Да отидем ли до езерото?)",
+    "de": "Eine sanfte Art, etwas vorzuschlagen: On pourrait aller au lac ?",
+    "es": "Una forma suave de proponer algo: On pourrait aller au lac ?"
+   }
+  },
+  {
+   "id": "fr-sil-fait-beau",
+   "text": "s'il fait beau, …",
+   "kind": "phrase",
+   "translations": {
+    "en": "if the weather is nice, …",
+    "bg": "ако времето е хубаво, …",
+    "de": "wenn das Wetter schön ist, …",
+    "es": "si hace buen tiempo, …"
+   },
+   "translationStatus": {
+    "en": "auto",
+    "bg": "auto",
+    "de": "auto",
+    "es": "auto"
+   },
+   "notes": {
+    "en": "Si + il = s'il. But si + elle stays “si elle”.",
+    "bg": "Si + il = s'il. Но si + elle си остава „si elle“.",
+    "de": "Si + il = s'il. Aber si + elle bleibt „si elle“.",
+    "es": "Si + il = s'il. Pero si + elle sigue siendo «si elle»."
+   }
+  },
+  {
+   "id": "fr-la-belle-epoque",
+   "text": "la Belle Époque",
+   "kind": "phrase",
+   "translations": {
+    "en": "the Belle Époque (c. 1871–1914)",
+    "bg": "Бел епок, „Хубавата епоха“ (ок. 1871–1914)",
+    "de": "die Belle Époque (ca. 1871–1914)",
+    "es": "la Belle Époque (h. 1871–1914)"
+   },
+   "translationStatus": {
+    "en": "auto",
+    "bg": "auto",
+    "de": "auto",
+    "es": "auto"
+   },
+   "notes": {
+    "en": "A name given afterwards, looking back after the war: an age of peace, progress, cafés, cinema and the first cars.",
+    "bg": "Име, дадено по-късно, със спомен след войната: епоха на мир, прогрес, кафенета, кино и първите автомобили.",
+    "de": "Ein Name, der erst später, im Rückblick nach dem Krieg, vergeben wurde: eine Zeit des Friedens, des Fortschritts, der Cafés, des Kinos und der ersten Autos.",
+    "es": "Un nombre dado más tarde, mirando atrás tras la guerra: una época de paz, progreso, cafés, cine y los primeros coches."
+   }
+  },
+  {
+   "id": "fr-lexposition-universelle",
+   "text": "l'Exposition universelle",
+   "kind": "phrase",
+   "translations": {
+    "en": "the World's Fair",
+    "bg": "Световното изложение",
+    "de": "die Weltausstellung",
+    "es": "la Exposición Universal"
+   },
+   "translationStatus": {
+    "en": "auto",
+    "bg": "auto",
+    "de": "auto",
+    "es": "auto"
+   },
+   "notes": {
+    "en": "The Eiffel Tower was built for the Exposition universelle of 1889.",
+    "bg": "Айфеловата кула е построена за Световното изложение през 1889 г.",
+    "de": "Der Eiffelturm wurde für die Weltausstellung von 1889 gebaut.",
+    "es": "La torre Eiffel se construyó para la Exposición Universal de 1889."
+   }
+  },
+  {
+   "id": "fr-la-grande-guerre",
+   "text": "la Grande Guerre",
+   "kind": "phrase",
+   "translations": {
+    "en": "the Great War (World War I)",
+    "bg": "Голямата война (Първата световна война)",
+    "de": "der Große Krieg (Erster Weltkrieg)",
+    "es": "la Gran Guerra (Primera Guerra Mundial)"
+   },
+   "translationStatus": {
+    "en": "auto",
+    "bg": "auto",
+    "de": "auto",
+    "es": "auto"
+   },
+   "notes": {
+    "en": "Also called la Première Guerre mondiale (1914–1918).",
+    "bg": "Нарича се и la Première Guerre mondiale (1914–1918).",
+    "de": "Auch: la Première Guerre mondiale (1914–1918).",
+    "es": "También: la Première Guerre mondiale (1914–1918)."
+   }
+  },
+  {
+   "id": "fr-la-mobilisation",
+   "text": "la mobilisation",
+   "kind": "word",
+   "translations": {
+    "en": "the mobilisation (calling up the army)",
+    "bg": "мобилизацията",
+    "de": "die Mobilmachung",
+    "es": "la movilización"
+   },
+   "translationStatus": {
+    "en": "auto",
+    "bg": "auto",
+    "de": "auto",
+    "es": "auto"
+   },
+   "gender": "f",
+   "notes": {
+    "en": "The general mobilisation in France was ordered on 1 August 1914.",
+    "bg": "Общата мобилизация във Франция е обявена на 1 август 1914 г.",
+    "de": "Die allgemeine Mobilmachung in Frankreich wurde am 1. August 1914 angeordnet.",
+    "es": "La movilización general en Francia se decretó el 1 de agosto de 1914."
+   }
+  },
+  {
+   "id": "fr-le-front",
+   "text": "le front",
+   "kind": "word",
+   "translations": {
+    "en": "the front (line)",
+    "bg": "фронтът",
+    "de": "die Front",
+    "es": "el frente"
+   },
+   "translationStatus": {
+    "en": "auto",
+    "bg": "auto",
+    "de": "auto",
+    "es": "auto"
+   },
+   "gender": "m",
+   "notes": {
+    "en": "Also “le front” = the forehead. Partir au front = to go to the front.",
+    "bg": "„Le front“ значи и „челото“. Partir au front = заминавам на фронта.",
+    "de": "„Le front“ heißt auch „die Stirn“. Partir au front = an die Front gehen.",
+    "es": "«Le front» también es «la frente». Partir au front = ir al frente."
+   }
+  },
+  {
+   "id": "fr-les-tranchees",
+   "text": "les tranchées",
+   "kind": "word",
+   "translations": {
+    "en": "the trenches",
+    "bg": "окопите",
+    "de": "die Schützengräben",
+    "es": "las trincheras"
+   },
+   "translationStatus": {
+    "en": "auto",
+    "bg": "auto",
+    "de": "auto",
+    "es": "auto"
+   },
+   "gender": "f"
+  },
+  {
+   "id": "fr-le-poilu",
+   "text": "le poilu",
+   "kind": "word",
+   "translations": {
+    "en": "the poilu – a French soldier of WWI (lit. “the hairy one”)",
+    "bg": "поалю – френски войник от Първата световна война (букв. „космат“)",
+    "de": "der Poilu – französischer Soldat im Ersten Weltkrieg (wörtl. „der Behaarte“)",
+    "es": "el poilu – soldado francés de la Primera Guerra Mundial (lit. «el peludo»)"
+   },
+   "translationStatus": {
+    "en": "auto",
+    "bg": "auto",
+    "de": "auto",
+    "es": "auto"
+   },
+   "gender": "m",
+   "notes": {
+    "en": "A nickname meaning brave and tough – and many soldiers wore beards and moustaches.",
+    "bg": "Прякор, който означава смел и издръжлив – а и много войници носели бради и мустаци.",
+    "de": "Ein Spitzname für tapfer und zäh – und viele Soldaten trugen Bart und Schnurrbart.",
+    "es": "Un apodo que significa valiente y duro; además, muchos soldados llevaban barba y bigote."
+   }
+  },
+  {
+   "id": "fr-larmistice",
+   "text": "l'armistice",
+   "kind": "word",
+   "translations": {
+    "en": "the armistice",
+    "bg": "примирието",
+    "de": "der Waffenstillstand",
+    "es": "el armisticio"
+   },
+   "translationStatus": {
+    "en": "auto",
+    "bg": "auto",
+    "de": "auto",
+    "es": "auto"
+   },
+   "gender": "m",
+   "notes": {
+    "en": "Signed on 11 November 1918 near Compiègne. 11 November is a public holiday in France and Belgium.",
+    "bg": "Подписано на 11 ноември 1918 г. край Компиен. 11 ноември е официален празник във Франция и Белгия.",
+    "de": "Unterzeichnet am 11. November 1918 bei Compiègne. Der 11. November ist in Frankreich und Belgien Feiertag.",
+    "es": "Firmado el 11 de noviembre de 1918 cerca de Compiègne. El 11 de noviembre es festivo en Francia y Bélgica."
+   }
+  },
+  {
+   "id": "fr-le-traite-de-paix",
+   "text": "le traité de paix",
+   "kind": "phrase",
+   "translations": {
+    "en": "the peace treaty",
+    "bg": "мирният договор",
+    "de": "der Friedensvertrag",
+    "es": "el tratado de paz"
+   },
+   "translationStatus": {
+    "en": "auto",
+    "bg": "auto",
+    "de": "auto",
+    "es": "auto"
+   },
+   "notes": {
+    "en": "Le traité de Versailles was signed on 28 June 1919.",
+    "bg": "Версайският договор е подписан на 28 юни 1919 г.",
+    "de": "Der Vertrag von Versailles wurde am 28. Juni 1919 unterzeichnet.",
+    "es": "El Tratado de Versalles se firmó el 28 de junio de 1919."
+   }
+  },
+  {
+   "id": "fr-le-monument-aux-morts",
+   "text": "le monument aux morts",
+   "kind": "phrase",
+   "translations": {
+    "en": "the war memorial",
+    "bg": "паметникът на загиналите",
+    "de": "das Kriegerdenkmal",
+    "es": "el monumento a los caídos"
+   },
+   "translationStatus": {
+    "en": "auto",
+    "bg": "auto",
+    "de": "auto",
+    "es": "auto"
+   },
+   "notes": {
+    "en": "Almost every French village has one, with the names of its soldiers who died in 1914–1918.",
+    "bg": "Почти всяко френско село има такъв, с имената на своите войници, загинали през 1914–1918 г.",
+    "de": "Fast jedes französische Dorf hat eines, mit den Namen seiner 1914–1918 gefallenen Soldaten.",
+    "es": "Casi todos los pueblos de Francia tienen uno, con los nombres de sus soldados muertos en 1914–1918."
+   }
+  },
+  {
+   "id": "fr-ca-joue",
+   "text": "ça joue ?",
+   "kind": "phrase",
+   "translations": {
+    "en": "is that OK? / does that work? (Switzerland)",
+    "bg": "става ли? / добре ли е? (Швейцария)",
+    "de": "passt das? (Schweiz)",
+    "es": "¿te va bien? / ¿vale? (Suiza)"
+   },
+   "translationStatus": {
+    "en": "auto",
+    "bg": "auto",
+    "de": "auto",
+    "es": "auto"
+   },
+   "notes": {
+    "en": "Answer: “Ça joue !” = fine, it works. “Ça joue pas” = that doesn't work.",
+    "bg": "Отговор: „Ça joue !“ = става, добре е. „Ça joue pas“ = не става.",
+    "de": "Antwort: „Ça joue !“ = passt. „Ça joue pas“ = das geht nicht.",
+    "es": "Respuesta: «Ça joue !» = vale, me va bien. «Ça joue pas» = no funciona."
+   }
+  },
+  {
+   "id": "fr-le-cornet",
+   "text": "le cornet",
+   "kind": "word",
+   "translations": {
+    "en": "the (shopping) bag – in Switzerland",
+    "bg": "торбичката (за покупки) – в Швейцария",
+    "de": "das (Einkaufs-)Säckli – in der Schweiz",
+    "es": "la bolsa (de la compra) – en Suiza"
+   },
+   "translationStatus": {
+    "en": "auto",
+    "bg": "auto",
+    "de": "auto",
+    "es": "auto"
+   },
+   "gender": "m",
+   "notes": {
+    "en": "At the till: “Vous voulez un cornet ?” In France a “cornet” is an ice-cream cone, and a bag is “un sac”.",
+    "bg": "На касата: „Vous voulez un cornet ?“ (Искате ли торбичка?) Във Франция „cornet“ е фунийка за сладолед, а торбичката е „un sac“.",
+    "de": "An der Kasse: „Vous voulez un cornet ?“ In Frankreich ist ein „cornet“ eine Eistüte, eine Tüte heißt „un sac“.",
+    "es": "En la caja: «Vous voulez un cornet ?» En Francia un «cornet» es un cucurucho de helado, y la bolsa es «un sac»."
+   }
+  },
+  {
+   "id": "fr-pas-le-feu-au-lac",
+   "text": "il n'y a pas le feu au lac",
+   "kind": "sentence",
+   "translations": {
+    "en": "there's no rush (lit. the lake isn't on fire)",
+    "bg": "няма за къде да бързаме (букв. езерото не гори)",
+    "de": "es brennt nicht (wörtl. der See brennt nicht)",
+    "es": "no hay prisa (lit. el lago no está ardiendo)"
+   },
+   "translationStatus": {
+    "en": "auto",
+    "bg": "auto",
+    "de": "auto",
+    "es": "auto"
+   },
+   "native": "y a pas le feu au lac !",
+   "notes": {
+    "en": "A Swiss expression about Lake Geneva, now heard all over the French-speaking world.",
+    "bg": "Швейцарски израз за Женевското езеро, който вече се чува навсякъде във френскоговорящия свят.",
+    "de": "Ein Schweizer Ausdruck über den Genfersee, den man inzwischen überall im französischsprachigen Raum hört.",
+    "es": "Una expresión suiza sobre el lago Lemán que ya se oye en todo el mundo francófono."
+   }
   }
  ],
  "grammarNotes": [
@@ -2538,6 +3302,54 @@
     "de": "Manche Verben haben ein Pronomen, das auf die Person zurückverweist – wie „sich“. Eines kennst du schon: **je m'appelle**!\n\n**se lever** (aufstehen):\n\n- je **me** lève · tu **te** lèves · il / elle / on **se** lève\n- nous **nous** levons · vous **vous** levez · ils / elles **se** lèvent\n\nVor Vokal: me → **m'**, te → **t'**, se → **s'**: je **m'**habille (ich ziehe mich an).\n\nAchte auf den Akzent: je me l**è**ve, aber nous nous levons.\n\nWeitere Alltagsverben: **se réveiller** (aufwachen), **se doucher**, **se coucher**.",
     "es": "Como en español, algunos verbos llevan un pronombre que se refiere a la persona. Ya conoces uno: **je m'appelle** (me llamo).\n\n**se lever** (levantarse):\n\n- je **me** lève · tu **te** lèves · il / elle / on **se** lève\n- nous **nous** levons · vous **vous** levez · ils / elles **se** lèvent\n\nAnte vocal: me → **m'**, te → **t'**, se → **s'**: je **m'**habille (me visto).\n\nOjo con el acento: je me l**è**ve, pero nous nous levons.\n\nOtros verbos del día a día: **se réveiller** (despertarse), **se doucher** (ducharse), **se coucher** (acostarse)."
    }
+  },
+  {
+   "id": "fr-g-partitif",
+   "level": "A1",
+   "title": {
+    "en": "Du pain, de la soupe – the partitive",
+    "bg": "Du pain, de la soupe – делителен член",
+    "de": "Du pain, de la soupe – der Teilungsartikel",
+    "es": "Du pain, de la soupe – el partitivo"
+   },
+   "body": {
+    "en": "When you talk about **some** of something (food, drinks), French needs a little word in front:\n\n- **du** pain (masculine) · **de la** soupe (feminine) · **de l'**eau (vowel) · **des** frites (plural)\n\nEnglish often says nothing: *I drink water* = je bois **de l'**eau.\n\nAfter a **negation** they all become **de / d'**:\n\n- Je ne bois pas **de** vin. · Il n'y a plus **d'**eau.\n\nBut with likes and dislikes you use **le / la / les**: J'aime **le** fromage.",
+    "bg": "Когато говориш за **малко / някакво количество** от нещо (храна, напитки), френският изисква малка думичка отпред:\n\n- **du** pain (м. р.) · **de la** soupe (ж. р.) · **de l'**eau (пред гласна) · **des** frites (мн. ч.)\n\nНа български не казваме нищо: *пия вода* = je bois **de l'**eau.\n\nСлед **отрицание** всички стават **de / d'**:\n\n- Je ne bois pas **de** vin. (Не пия вино.) · Il n'y a plus **d'**eau. (Няма повече вода.)\n\nНо с „харесвам / не харесвам“ се използват **le / la / les**: J'aime **le** fromage. (Обичам сирене.)",
+    "de": "Wenn man von **etwas** (einer Menge) spricht – Essen, Getränke –, braucht das Französische ein kleines Wort davor:\n\n- **du** pain (maskulin) · **de la** soupe (feminin) · **de l'**eau (vor Vokal) · **des** frites (Plural)\n\nIm Deutschen sagt man nichts: *ich trinke Wasser* = je bois **de l'**eau.\n\nNach einer **Verneinung** wird alles zu **de / d'**:\n\n- Je ne bois pas **de** vin. · Il n'y a plus **d'**eau.\n\nBei Vorlieben aber **le / la / les**: J'aime **le** fromage.",
+    "es": "Cuando hablas de **una parte o cantidad** de algo (comida, bebida), el francés necesita una palabrita delante:\n\n- **du** pain (masculino) · **de la** soupe (femenino) · **de l'**eau (ante vocal) · **des** frites (plural)\n\nEn español no decimos nada: *bebo agua* = je bois **de l'**eau.\n\nTras una **negación** todos pasan a **de / d'**:\n\n- Je ne bois pas **de** vin. · Il n'y a plus **d'**eau.\n\nPero con los gustos se usa **le / la / les**: J'aime **le** fromage."
+   }
+  },
+  {
+   "id": "fr-g-il-fait",
+   "level": "A1",
+   "title": {
+    "en": "Il fait beau, il pleut – talking about the weather",
+    "bg": "Il fait beau, il pleut – как говорим за времето",
+    "de": "Il fait beau, il pleut – übers Wetter sprechen",
+    "es": "Il fait beau, il pleut – hablar del tiempo"
+   },
+   "body": {
+    "en": "The weather always starts with **il** (it), but with three patterns:\n\n- **il fait** + adjective: il fait beau, il fait chaud, il fait froid, il fait mauvais, il fait gris\n- **il** + weather verb: il **pleut**, il **neige**\n- **il y a** + du / de la / des: il y a **du** vent, il y a **du** soleil, il y a **des** nuages\n\nPlans that depend on the weather: **si + present, on va + infinitive**:\n\n- **S'il fait beau, on va aller** au lac.\n- **S'il pleut, on va rester** à la maison.",
+    "bg": "Времето винаги започва с **il** (то, безличното „it“), но по три модела:\n\n- **il fait** + прилагателно: il fait beau (хубаво е), il fait chaud (горещо е), il fait froid (студено е), il fait mauvais (лошо време е), il fait gris (сиво е)\n- **il** + глагол за времето: il **pleut** (вали), il **neige** (вали сняг)\n- **il y a** + du / de la / des: il y a **du** vent (ветровито е), il y a **du** soleil (слънчево е), il y a **des** nuages (облачно е)\n\nПланове, които зависят от времето: **si + сегашно време, on va + инфинитив**:\n\n- **S'il fait beau, on va aller** au lac. (Ако е хубаво, ще отидем на езерото.)\n- **S'il pleut, on va rester** à la maison. (Ако вали, ще си останем вкъщи.)",
+    "de": "Das Wetter beginnt immer mit **il** (es), aber mit drei Mustern:\n\n- **il fait** + Adjektiv: il fait beau, il fait chaud, il fait froid, il fait mauvais, il fait gris\n- **il** + Wetterverb: il **pleut** (es regnet), il **neige** (es schneit)\n- **il y a** + du / de la / des: il y a **du** vent, il y a **du** soleil, il y a **des** nuages\n\nPläne, die vom Wetter abhängen: **si + Präsens, on va + Infinitiv**:\n\n- **S'il fait beau, on va aller** au lac.\n- **S'il pleut, on va rester** à la maison.",
+    "es": "El tiempo siempre empieza con **il**, pero con tres estructuras:\n\n- **il fait** + adjetivo: il fait beau, il fait chaud, il fait froid, il fait mauvais, il fait gris\n- **il** + verbo meteorológico: il **pleut** (llueve), il **neige** (nieva)\n- **il y a** + du / de la / des: il y a **du** vent, il y a **du** soleil, il y a **des** nuages\n\nPlanes que dependen del tiempo: **si + presente, on va + infinitivo**:\n\n- **S'il fait beau, on va aller** au lac.\n- **S'il pleut, on va rester** à la maison."
+   }
+  },
+  {
+   "id": "fr-g-dates-histoire",
+   "level": "B1",
+   "title": {
+    "en": "Dates, centuries and wars in history texts",
+    "bg": "Дати, векове и войни в исторически текстове",
+    "de": "Daten, Jahrhunderte und Kriege in Geschichtstexten",
+    "es": "Fechas, siglos y guerras en los textos de historia"
+   },
+   "body": {
+    "en": "- **en** 1914 = in 1914 · **de** 1914 **à** 1918 = from 1914 to 1918 · **le** 11 novembre 1918 = on 11 November 1918\n- Centuries are written with Roman numerals: **le XIXe siècle** (dix-neuvième) = the 19th century · **au** XXe siècle = in the 20th century · **à la fin du** XIXe siècle = at the end of the 19th century\n- Wars: **la Première / Seconde Guerre mondiale** · **l'avant-guerre** (pre-war years) · **l'entre-deux-guerres** (1918–1939) · **l'après-guerre**\n- Passive in the passé simple: l'armistice **fut signé** = was signed; la tour **fut construite** = was built.",
+    "bg": "- **en** 1914 = през 1914 г. · **de** 1914 **à** 1918 = от 1914 до 1918 г. · **le** 11 novembre 1918 = на 11 ноември 1918 г.\n- Вековете се пишат с римски цифри: **le XIXe siècle** (dix-neuvième) = XIX век · **au** XXe siècle = през XX век · **à la fin du** XIXe siècle = в края на XIX век\n- Войни: **la Première / Seconde Guerre mondiale** (Първата / Втората световна война) · **l'avant-guerre** (предвоенните години) · **l'entre-deux-guerres** (периодът между двете войни, 1918–1939) · **l'après-guerre** (следвоенният период)\n- Страдателен залог в passé simple: l'armistice **fut signé** = примирието беше подписано; la tour **fut construite** = кулата беше построена.",
+    "de": "- **en** 1914 = 1914 / im Jahr 1914 · **de** 1914 **à** 1918 = von 1914 bis 1918 · **le** 11 novembre 1918 = am 11. November 1918\n- Jahrhunderte mit römischen Zahlen: **le XIXe siècle** (dix-neuvième) = das 19. Jahrhundert · **au** XXe siècle = im 20. Jahrhundert · **à la fin du** XIXe siècle = Ende des 19. Jahrhunderts\n- Kriege: **la Première / Seconde Guerre mondiale** · **l'avant-guerre** (Vorkriegszeit) · **l'entre-deux-guerres** (Zwischenkriegszeit, 1918–1939) · **l'après-guerre** (Nachkriegszeit)\n- Passiv im passé simple: l'armistice **fut signé** = wurde unterzeichnet; la tour **fut construite** = wurde gebaut.",
+    "es": "- **en** 1914 = en 1914 · **de** 1914 **à** 1918 = de 1914 a 1918 · **le** 11 novembre 1918 = el 11 de noviembre de 1918\n- Los siglos se escriben con números romanos: **le XIXe siècle** (dix-neuvième) = el siglo XIX · **au** XXe siècle = en el siglo XX · **à la fin du** XIXe siècle = a finales del siglo XIX\n- Guerras: **la Première / Seconde Guerre mondiale** · **l'avant-guerre** (preguerra) · **l'entre-deux-guerres** (entreguerras, 1918–1939) · **l'après-guerre** (posguerra)\n- Pasiva en passé simple: l'armistice **fut signé** = fue firmado; la tour **fut construite** = fue construida."
+   }
   }
  ],
  "cultureNotes": [
@@ -2599,6 +3411,21 @@
     "bg": "На 14 юли 1789 г. парижани щурмуват Бастилията, кралска крепост и затвор. Тя става символ на Революцията, а денят е националният празник на Франция.",
     "de": "Am 14. Juli 1789 stürmten Pariser die Bastille, eine königliche Festung und Gefängnis. Sie wurde zum Symbol der Revolution, der Tag zum Nationalfeiertag.",
     "es": "El 14 de julio de 1789 los parisinos tomaron la Bastilla, fortaleza y prisión real. Se convirtió en símbolo de la Revolución y en la fiesta nacional."
+   }
+  },
+  {
+   "id": "fr-c-suisse",
+   "title": {
+    "en": "Geneva: French with a Swiss accent",
+    "bg": "Женева: френски с швейцарски акцент",
+    "de": "Genf: Französisch mit Schweizer Akzent",
+    "es": "Ginebra: francés con acento suizo"
+   },
+   "body": {
+    "en": "Switzerland has four national languages, and Geneva is on the French-speaking side (la Suisse romande). People say septante (70) and nonante (90), call their mobile a “natel”, and eat “le dîner” at noon and “le souper” in the evening. Geneva is home to the Red Cross, founded here in 1863, and to the UN's European headquarters – so you'll hear dozens of languages in the street. The Swiss are proud of being on time: arrive at a meeting five minutes early. And when someone says “Il n'y a pas le feu au lac”, relax – there's no rush.",
+    "bg": "Швейцария има четири официални езика, а Женева е във френскоговорящата част (la Suisse romande). Тук казват septante (70) и nonante (90), наричат мобилния си телефон „natel“, а „le dîner“ е обядът, докато вечерята е „le souper“. В Женева се намира Червеният кръст, основан тук през 1863 г., както и европейското седалище на ООН – затова по улиците се чуват десетки езици. Швейцарците държат на точността: на среща се идва пет минути по-рано. А когато някой каже „Il n'y a pas le feu au lac“, отпусни се – няма за къде да бързаш.",
+    "de": "Die Schweiz hat vier Landessprachen, und Genf liegt im französischsprachigen Teil (la Suisse romande). Man sagt septante (70) und nonante (90), nennt das Handy „Natel“ und isst mittags „le dîner“ und abends „le souper“. In Genf hat das Rote Kreuz seinen Sitz, das hier 1863 gegründet wurde, ebenso wie der europäische Sitz der UNO – auf der Straße hört man Dutzende Sprachen. Die Schweizer sind stolz auf ihre Pünktlichkeit: Zu einem Termin kommt man fünf Minuten früher. Und wenn jemand sagt „Il n'y a pas le feu au lac“, entspann dich – es eilt nicht.",
+    "es": "Suiza tiene cuatro lenguas nacionales y Ginebra está en la parte francófona (la Suisse romande). Allí se dice septante (70) y nonante (90), el móvil es el «natel», «le dîner» es la comida del mediodía y «le souper» la cena. En Ginebra tiene su sede la Cruz Roja, fundada aquí en 1863, y la sede europea de la ONU, así que por la calle se oyen decenas de idiomas. Los suizos presumen de puntualidad: a una reunión se llega cinco minutos antes. Y si alguien te dice «Il n'y a pas le feu au lac», tranquilo: no hay prisa."
    }
   }
  ],
@@ -4005,6 +4832,422 @@
       "bg": "закусвам в осем",
       "de": "ich frühstücke um acht",
       "es": "desayuno a las ocho"
+     }
+    }
+   ]
+  },
+  {
+   "id": "fr-a1-12",
+   "level": "A1",
+   "section": "core",
+   "title": {
+    "en": "Au restaurant – Eating out",
+    "bg": "Au restaurant – В ресторанта",
+    "de": "Au restaurant – Im Restaurant",
+    "es": "Au restaurant – En el restaurante"
+   },
+   "description": {
+    "en": "Get a table, order the lunch menu, tap water and your steak just right – plus the business lunch and the expense report",
+    "bg": "Вземи маса, поръчай обедното меню, вода и пържола точно както я искаш – плюс бизнес обядът и разходният отчет",
+    "de": "Einen Tisch bekommen, das Mittagsmenü, Wasser und das Steak genau richtig bestellen – dazu Geschäftsessen und Spesenabrechnung",
+    "es": "Conseguir mesa, pedir el menú del mediodía, agua y el filete en su punto, y además la comida de negocios y la nota de gastos"
+   },
+   "items": [
+    "fr-une-table-pour-deux",
+    "fr-vous-avez-choisi",
+    "fr-je-vais-prendre",
+    "fr-la-formule",
+    "fr-lentree",
+    "fr-une-carafe-deau",
+    "fr-saignant-a-point",
+    "fr-cest-moi-qui-invite",
+    "fr-un-dejeuner-daffaires",
+    "fr-la-note-de-frais"
+   ],
+   "grammar": [
+    "fr-g-partitif"
+   ],
+   "exercises": [
+    {
+     "type": "fill_blank",
+     "prompt": "Je voudrais ___ pain, s'il vous plaît.",
+     "answer": "du",
+     "options": [
+      "du",
+      "de la",
+      "des"
+     ],
+     "itemId": "fr-je-vais-prendre",
+     "explanation": {
+      "en": "“Pain” is masculine → du pain. Feminine: de la soupe. Plural: des frites.",
+      "bg": "„Pain“ е от мъжки род → du pain. Женски род: de la soupe. Множествено число: des frites.",
+      "de": "„Pain“ ist maskulin → du pain. Feminin: de la soupe. Plural: des frites.",
+      "es": "«Pain» es masculino → du pain. Femenino: de la soupe. Plural: des frites."
+     }
+    },
+    {
+     "type": "fill_blank",
+     "prompt": "Non merci, je ne bois pas ___ vin.",
+     "answer": "de",
+     "options": [
+      "de",
+      "du",
+      "le"
+     ],
+     "itemId": "fr-une-carafe-deau",
+     "explanation": {
+      "en": "After a negation du / de la / des become de: je ne bois pas de vin.",
+      "bg": "След отрицание du / de la / des стават de: je ne bois pas de vin (не пия вино).",
+      "de": "Nach Verneinung werden du / de la / des zu de: je ne bois pas de vin.",
+      "es": "Tras una negación, du / de la / des pasan a de: je ne bois pas de vin."
+     }
+    },
+    {
+     "type": "fill_blank",
+     "prompt": "En ___, je vais prendre la soupe, et en plat, le poulet.",
+     "answer": "entrée",
+     "options": [
+      "entrée",
+      "dessert",
+      "addition"
+     ],
+     "itemId": "fr-lentree"
+    },
+    {
+     "type": "choose",
+     "prompt": {
+      "en": "You want your steak medium. What do you say?",
+      "bg": "Искаш пържолата средно изпечена. Какво казваш?",
+      "de": "Du möchtest dein Steak medium. Was sagst du?",
+      "es": "Quieres el filete en su punto. ¿Qué dices?"
+     },
+     "options": [
+      "À point, s'il vous plaît.",
+      "Saignant, s'il vous plaît.",
+      "Bien cuit, s'il vous plaît."
+     ],
+     "answer": "À point, s'il vous plaît.",
+     "itemId": "fr-saignant-a-point"
+    },
+    {
+     "type": "choose",
+     "prompt": {
+      "en": "At a business lunch your French client says: “Laissez, c'est moi qui invite.” What does she mean?",
+      "bg": "На бизнес обяд френската ти клиентка казва: „Laissez, c'est moi qui invite.“ Какво има предвид?",
+      "de": "Beim Geschäftsessen sagt deine französische Kundin: „Laissez, c'est moi qui invite.“ Was meint sie?",
+      "es": "En una comida de negocios tu clienta francesa dice: «Laissez, c'est moi qui invite.» ¿Qué quiere decir?"
+     },
+     "options": [
+      {
+       "en": "She's paying.",
+       "bg": "Тя черпи.",
+       "de": "Sie bezahlt.",
+       "es": "Ella paga."
+      },
+      {
+       "en": "She's inviting you to another lunch.",
+       "bg": "Кани те на друг обяд.",
+       "de": "Sie lädt dich zu einem anderen Essen ein.",
+       "es": "Te invita a otra comida."
+      },
+      {
+       "en": "She wants to split the bill.",
+       "bg": "Иска да разделите сметката.",
+       "de": "Sie will die Rechnung teilen.",
+       "es": "Quiere dividir la cuenta."
+      }
+     ],
+     "answer": {
+      "en": "She's paying.",
+      "bg": "Тя черпи.",
+      "de": "Sie bezahlt.",
+      "es": "Ella paga."
+     },
+     "itemId": "fr-cest-moi-qui-invite",
+     "explanation": {
+      "en": "A polite answer: “Merci beaucoup, la prochaine fois, c'est pour moi !”",
+      "bg": "Учтив отговор: „Merci beaucoup, la prochaine fois, c'est pour moi !“ (Много благодаря, следващия път аз черпя!)",
+      "de": "Höfliche Antwort: „Merci beaucoup, la prochaine fois, c'est pour moi !“",
+      "es": "Una respuesta educada: «Merci beaucoup, la prochaine fois, c'est pour moi !»"
+     }
+    },
+    {
+     "type": "order_words",
+     "sentence": "je vais prendre la formule du midi",
+     "itemId": "fr-la-formule",
+     "translation": {
+      "en": "I'll have the lunch menu",
+      "bg": "ще взема обедното меню",
+      "de": "ich nehme das Mittagsmenü",
+      "es": "voy a tomar el menú del mediodía"
+     }
+    }
+   ]
+  },
+  {
+   "id": "fr-a1-13",
+   "level": "A1",
+   "section": "core",
+   "title": {
+    "en": "Quel temps fait-il ? – Weather and weekend plans",
+    "bg": "Quel temps fait-il ? – Времето и плановете за уикенда",
+    "de": "Quel temps fait-il ? – Wetter und Wochenendpläne",
+    "es": "Quel temps fait-il ? – El tiempo y los planes del finde"
+   },
+   "description": {
+    "en": "Small talk about the weather (with regional rain words!) and suggesting weekend plans: on pourrait…, s'il fait beau…",
+    "bg": "Разговор за времето (с регионални думи за дъжд!) и предложения за уикенда: on pourrait…, s'il fait beau…",
+    "de": "Smalltalk übers Wetter (mit regionalen Regenwörtern!) und Vorschläge fürs Wochenende: on pourrait…, s'il fait beau…",
+    "es": "Hablar del tiempo (¡con palabras regionales para la lluvia!) y proponer planes: on pourrait…, s'il fait beau…"
+   },
+   "items": [
+    "fr-quel-temps-fait-il",
+    "fr-il-fait-beau",
+    "fr-il-pleut",
+    "fr-il-fait-froid",
+    "fr-il-y-a-du-vent",
+    "fr-il-neige",
+    "fr-la-meteo",
+    "fr-tu-fais-quoi-ce-week-end",
+    "fr-on-pourrait",
+    "fr-sil-fait-beau"
+   ],
+   "grammar": [
+    "fr-g-il-fait"
+   ],
+   "exercises": [
+    {
+     "type": "fill_blank",
+     "prompt": "Aujourd'hui, il ___ beau.",
+     "answer": "fait",
+     "options": [
+      "fait",
+      "est",
+      "a"
+     ],
+     "itemId": "fr-il-fait-beau",
+     "explanation": {
+      "en": "Weather + adjective uses “il fait”: il fait beau, il fait froid.",
+      "bg": "Времето + прилагателно се изразява с „il fait“: il fait beau, il fait froid.",
+      "de": "Wetter + Adjektiv: „il fait“: il fait beau, il fait froid.",
+      "es": "Tiempo + adjetivo usa «il fait»: il fait beau, il fait froid."
+     }
+    },
+    {
+     "type": "fill_blank",
+     "prompt": "Prends un parapluie, il ___ !",
+     "answer": "pleut",
+     "options": [
+      "pleut",
+      "fait",
+      "pluie"
+     ],
+     "itemId": "fr-il-pleut"
+    },
+    {
+     "type": "fill_blank",
+     "prompt": "Sur le lac, il y a ___ vent.",
+     "answer": "du",
+     "options": [
+      "du",
+      "de la",
+      "le"
+     ],
+     "itemId": "fr-il-y-a-du-vent"
+    },
+    {
+     "type": "choose",
+     "prompt": {
+      "en": "Your colleague from Brussels looks out of the window: “Oh non, il drache !” What's happening?",
+      "bg": "Колега от Брюксел поглежда през прозореца: „Oh non, il drache !“ Какво става?",
+      "de": "Deine Kollegin aus Brüssel schaut aus dem Fenster: „Oh non, il drache !“ Was ist los?",
+      "es": "Tu colega de Bruselas mira por la ventana: «Oh non, il drache !» ¿Qué pasa?"
+     },
+     "options": [
+      {
+       "en": "It's pouring with rain.",
+       "bg": "Вали като из ведро.",
+       "de": "Es schüttet.",
+       "es": "Está diluviando."
+      },
+      {
+       "en": "It's snowing.",
+       "bg": "Вали сняг.",
+       "de": "Es schneit.",
+       "es": "Está nevando."
+      },
+      {
+       "en": "It's very hot.",
+       "bg": "Много е горещо.",
+       "de": "Es ist sehr heiß.",
+       "es": "Hace mucho calor."
+      }
+     ],
+     "answer": {
+      "en": "It's pouring with rain.",
+      "bg": "Вали като из ведро.",
+      "de": "Es schüttet.",
+      "es": "Está diluviando."
+     },
+     "itemId": "fr-il-pleut",
+     "explanation": {
+      "en": "Belgian French: “la drache” = a downpour. In Québec: il pleut à boire debout.",
+      "bg": "Белгийски френски: „la drache“ = порой. В Квебек: il pleut à boire debout.",
+      "de": "Belgisches Französisch: „la drache“ = Platzregen. In Québec: il pleut à boire debout.",
+      "es": "Francés de Bélgica: «la drache» = chaparrón. En Quebec: il pleut à boire debout."
+     }
+    },
+    {
+     "type": "choose",
+     "prompt": {
+      "en": "Which one means “If it's nice, we'll go to the lake”?",
+      "bg": "Кое означава „Ако времето е хубаво, ще отидем на езерото“?",
+      "de": "Was bedeutet „Wenn das Wetter schön ist, gehen wir an den See“?",
+      "es": "¿Cuál significa «Si hace buen tiempo, iremos al lago»?"
+     },
+     "options": [
+      "S'il fait beau, on va aller au lac.",
+      "Il fait beau, on est allés au lac.",
+      "S'il fait beau, on allait au lac."
+     ],
+     "answer": "S'il fait beau, on va aller au lac.",
+     "itemId": "fr-sil-fait-beau"
+    },
+    {
+     "type": "order_words",
+     "sentence": "on pourrait faire une balade au bord du lac",
+     "itemId": "fr-on-pourrait",
+     "translation": {
+      "en": "we could go for a walk by the lake",
+      "bg": "можем да се разходим край езерото",
+      "de": "wir könnten am See spazieren gehen",
+      "es": "podríamos dar un paseo junto al lago"
+     }
+    }
+   ]
+  },
+  {
+   "id": "fr-h-03",
+   "level": "B1",
+   "section": "histoire",
+   "title": {
+    "en": "The Belle Époque and the Great War",
+    "bg": "Бел епок и Голямата война",
+    "de": "Die Belle Époque und der Erste Weltkrieg",
+    "es": "La Belle Époque y la Gran Guerra"
+   },
+   "description": {
+    "en": "From the World's Fair and the Eiffel Tower to the trenches, the armistice and the war memorials – plus dates and centuries",
+    "bg": "От Световното изложение и Айфеловата кула до окопите, примирието и паметниците на загиналите – плюс дати и векове",
+    "de": "Von der Weltausstellung und dem Eiffelturm bis zu den Schützengräben, dem Waffenstillstand und den Kriegerdenkmälern – dazu Daten und Jahrhunderte",
+    "es": "De la Exposición Universal y la torre Eiffel a las trincheras, el armisticio y los monumentos a los caídos, con fechas y siglos"
+   },
+   "items": [
+    "fr-la-belle-epoque",
+    "fr-lexposition-universelle",
+    "fr-la-grande-guerre",
+    "fr-la-mobilisation",
+    "fr-le-front",
+    "fr-les-tranchees",
+    "fr-le-poilu",
+    "fr-larmistice",
+    "fr-le-traite-de-paix",
+    "fr-le-monument-aux-morts"
+   ],
+   "grammar": [
+    "fr-g-dates-histoire"
+   ],
+   "exercises": [
+    {
+     "type": "fill_blank",
+     "prompt": "La tour Eiffel fut construite pour l'Exposition ___ de 1889.",
+     "answer": "universelle",
+     "options": [
+      "universelle",
+      "mondiale",
+      "nationale"
+     ],
+     "itemId": "fr-lexposition-universelle"
+    },
+    {
+     "type": "fill_blank",
+     "prompt": "Pendant la guerre, les poilus vivaient dans les ___.",
+     "answer": "tranchées",
+     "options": [
+      "tranchées",
+      "expositions",
+      "monuments"
+     ],
+     "itemId": "fr-les-tranchees"
+    },
+    {
+     "type": "fill_blank",
+     "prompt": "La Grande Guerre a duré ___ 1914 à 1918.",
+     "answer": "de",
+     "options": [
+      "de",
+      "en",
+      "au"
+     ],
+     "itemId": "fr-la-grande-guerre",
+     "explanation": {
+      "en": "de 1914 à 1918 = from 1914 to 1918; en 1914 = in 1914.",
+      "bg": "de 1914 à 1918 = от 1914 до 1918 г.; en 1914 = през 1914 г.",
+      "de": "de 1914 à 1918 = von 1914 bis 1918; en 1914 = 1914.",
+      "es": "de 1914 à 1918 = de 1914 a 1918; en 1914 = en 1914."
+     }
+    },
+    {
+     "type": "choose",
+     "prompt": {
+      "en": "“L'armistice fut signé le 11 novembre 1918.” What does this sentence say?",
+      "bg": "„L'armistice fut signé le 11 novembre 1918.“ Какво казва това изречение?",
+      "de": "„L'armistice fut signé le 11 novembre 1918.“ Was sagt dieser Satz?",
+      "es": "«L'armistice fut signé le 11 novembre 1918.» ¿Qué dice esta frase?"
+     },
+     "options": [
+      {
+       "en": "The fighting stopped on 11 November 1918.",
+       "bg": "Боевете са спрели на 11 ноември 1918 г.",
+       "de": "Die Kämpfe endeten am 11. November 1918.",
+       "es": "Los combates terminaron el 11 de noviembre de 1918."
+      },
+      {
+       "en": "The war started on 11 November 1918.",
+       "bg": "Войната е започнала на 11 ноември 1918 г.",
+       "de": "Der Krieg begann am 11. November 1918.",
+       "es": "La guerra empezó el 11 de noviembre de 1918."
+      },
+      {
+       "en": "The peace treaty was signed in 1918.",
+       "bg": "Мирният договор е подписан през 1918 г.",
+       "de": "Der Friedensvertrag wurde 1918 unterzeichnet.",
+       "es": "El tratado de paz se firmó en 1918."
+      }
+     ],
+     "answer": {
+      "en": "The fighting stopped on 11 November 1918.",
+      "bg": "Боевете са спрели на 11 ноември 1918 г.",
+      "de": "Die Kämpfe endeten am 11. November 1918.",
+      "es": "Los combates terminaron el 11 de noviembre de 1918."
+     },
+     "itemId": "fr-larmistice",
+     "explanation": {
+      "en": "An armistice stops the fighting; the peace treaty (Versailles) came later, in 1919. “Fut signé” = passé simple of “a été signé”.",
+      "bg": "Примирието спира боевете; мирният договор (Версайският) идва по-късно, през 1919 г. „Fut signé“ = passé simple на „a été signé“.",
+      "de": "Ein Waffenstillstand beendet die Kämpfe; der Friedensvertrag (Versailles) kam erst 1919. „Fut signé“ = passé simple von „a été signé“.",
+      "es": "Un armisticio detiene los combates; el tratado de paz (Versalles) llegó después, en 1919. «Fut signé» = passé simple de «a été signé»."
+     }
+    },
+    {
+     "type": "order_words",
+     "sentence": "chaque village a son monument aux morts",
+     "itemId": "fr-le-monument-aux-morts",
+     "translation": {
+      "en": "every village has its war memorial",
+      "bg": "всяко село има свой паметник на загиналите",
+      "de": "jedes Dorf hat sein Kriegerdenkmal",
+      "es": "cada pueblo tiene su monumento a los caídos"
      }
     }
    ]
@@ -5538,6 +6781,258 @@
      }
     }
    }
+  },
+  {
+   "id": "fr-r-geneve",
+   "section": "core",
+   "level": "A1",
+   "title": {
+    "en": "A weekend in Geneva",
+    "bg": "Уикенд в Женева",
+    "de": "Ein Wochenende in Genf",
+    "es": "Un fin de semana en Ginebra"
+   },
+   "sentences": [
+    {
+     "text": "Je m'appelle Léa et je travaille à Genève, dans une organisation internationale.",
+     "translations": {
+      "en": "My name is Léa and I work in Geneva, at an international organisation.",
+      "bg": "Казвам се Леа и работя в Женева, в международна организация.",
+      "de": "Ich heiße Léa und arbeite in Genf bei einer internationalen Organisation.",
+      "es": "Me llamo Léa y trabajo en Ginebra, en una organización internacional."
+     }
+    },
+    {
+     "text": "Vendredi, j'ai un déjeuner d'affaires avec une cliente de Lyon.",
+     "translations": {
+      "en": "On Friday I have a business lunch with a client from Lyon.",
+      "bg": "В петък имам бизнес обяд с клиентка от Лион.",
+      "de": "Am Freitag habe ich ein Geschäftsessen mit einer Kundin aus Lyon.",
+      "es": "El viernes tengo una comida de negocios con una clienta de Lyon."
+     }
+    },
+    {
+     "text": "Nous prenons la formule du midi : une entrée et le plat du jour.",
+     "translations": {
+      "en": "We have the lunch menu: a starter and the dish of the day.",
+      "bg": "Вземаме обедното меню: предястие и ястието на деня.",
+      "de": "Wir nehmen das Mittagsmenü: eine Vorspeise und das Tagesgericht.",
+      "es": "Tomamos el menú del mediodía: un entrante y el plato del día."
+     }
+    },
+    {
+     "text": "À la fin, elle dit : « C'est moi qui invite, je vais le mettre en note de frais ! »",
+     "translations": {
+      "en": "At the end she says: “It's on me, I'll put it on expenses!”",
+      "bg": "Накрая тя казва: „Аз черпя, ще го пусна като служебен разход!“",
+      "de": "Am Ende sagt sie: „Ich lade Sie ein, das geht auf Spesen!“",
+      "es": "Al final dice: «¡Invito yo, lo pondré en la nota de gastos!»"
+     }
+    },
+    {
+     "text": "Samedi, il fait beau, mais il y a du vent sur le lac Léman.",
+     "translations": {
+      "en": "On Saturday the weather is nice, but it's windy on Lake Geneva.",
+      "bg": "В събота времето е хубаво, но на Женевското езеро духа вятър.",
+      "de": "Am Samstag ist das Wetter schön, aber auf dem Genfersee ist es windig.",
+      "es": "El sábado hace buen tiempo, pero hace viento en el lago Lemán."
+     }
+    },
+    {
+     "text": "Avec mon copain, on fait une balade jusqu'au Jet d'eau.",
+     "translations": {
+      "en": "My boyfriend and I go for a walk to the Jet d'eau fountain.",
+      "bg": "С приятеля ми се разхождаме до големия фонтан Жет д'о.",
+      "de": "Mit meinem Freund mache ich einen Spaziergang bis zum Jet d'eau.",
+      "es": "Con mi novio damos un paseo hasta el Jet d'eau."
+     }
+    },
+    {
+     "text": "Le soir, la météo annonce de la pluie pour dimanche.",
+     "translations": {
+      "en": "In the evening the forecast says rain for Sunday.",
+      "bg": "Вечерта прогнозата обещава дъжд за неделя.",
+      "de": "Am Abend meldet der Wetterbericht Regen für Sonntag.",
+      "es": "Por la noche, el pronóstico anuncia lluvia para el domingo."
+     }
+    },
+    {
+     "text": "« S'il pleut, on va rester à la maison et manger une fondue. Ça joue ? » « Ça joue ! »",
+     "translations": {
+      "en": "“If it rains, we'll stay at home and have a fondue. Does that work?” “Sounds good!”",
+      "bg": "„Ако вали, ще си останем вкъщи и ще ядем фондю. Става ли?“ „Става!“",
+      "de": "„Wenn es regnet, bleiben wir zu Hause und essen ein Fondue. Passt das?“ – „Passt!“",
+      "es": "«Si llueve, nos quedamos en casa y comemos una fondue. ¿Te va bien?» «¡Me va bien!»"
+     }
+    }
+   ],
+   "glossary": {
+    "travaille": {
+     "translations": {
+      "en": "I work",
+      "bg": "работя",
+      "de": "ich arbeite",
+      "es": "trabajo"
+     }
+    },
+    "organisation": {
+     "translations": {
+      "en": "organisation",
+      "bg": "организация",
+      "de": "Organisation",
+      "es": "organización"
+     }
+    },
+    "internationale": {
+     "translations": {
+      "en": "international",
+      "bg": "международна",
+      "de": "international",
+      "es": "internacional"
+     }
+    },
+    "vendredi": {
+     "item": "fr-vendredi"
+    },
+    "déjeuner": {
+     "item": "fr-un-dejeuner-daffaires"
+    },
+    "cliente": {
+     "translations": {
+      "en": "client (female)",
+      "bg": "клиентка",
+      "de": "Kundin",
+      "es": "clienta"
+     }
+    },
+    "prenons": {
+     "item": "fr-je-vais-prendre"
+    },
+    "formule": {
+     "item": "fr-la-formule"
+    },
+    "entrée": {
+     "item": "fr-lentree"
+    },
+    "plat": {
+     "translations": {
+      "en": "dish, main course (le plat du jour = dish of the day)",
+      "bg": "ястие, основно ястие (le plat du jour = ястието на деня)",
+      "de": "Gericht, Hauptgang (le plat du jour = Tagesgericht)",
+      "es": "plato (le plat du jour = plato del día)"
+     }
+    },
+    "fin": {
+     "translations": {
+      "en": "end (à la fin = at the end)",
+      "bg": "край (à la fin = накрая)",
+      "de": "Ende (à la fin = am Ende)",
+      "es": "final (à la fin = al final)"
+     }
+    },
+    "invite": {
+     "item": "fr-cest-moi-qui-invite"
+    },
+    "frais": {
+     "item": "fr-la-note-de-frais"
+    },
+    "samedi": {
+     "item": "fr-samedi"
+    },
+    "beau": {
+     "item": "fr-il-fait-beau"
+    },
+    "vent": {
+     "item": "fr-il-y-a-du-vent"
+    },
+    "lac": {
+     "translations": {
+      "en": "lake",
+      "bg": "езеро",
+      "de": "See",
+      "es": "lago"
+     }
+    },
+    "copain": {
+     "item": "fr-mon-copain"
+    },
+    "balade": {
+     "translations": {
+      "en": "walk, stroll",
+      "bg": "разходка",
+      "de": "Spaziergang",
+      "es": "paseo"
+     }
+    },
+    "soir": {
+     "translations": {
+      "en": "evening",
+      "bg": "вечер",
+      "de": "Abend",
+      "es": "tarde, noche"
+     }
+    },
+    "météo": {
+     "item": "fr-la-meteo"
+    },
+    "annonce": {
+     "translations": {
+      "en": "forecasts, announces",
+      "bg": "обявява, обещава",
+      "de": "meldet, kündigt an",
+      "es": "anuncia"
+     }
+    },
+    "pluie": {
+     "translations": {
+      "en": "rain",
+      "bg": "дъжд",
+      "de": "Regen",
+      "es": "lluvia"
+     }
+    },
+    "dimanche": {
+     "item": "fr-dimanche"
+    },
+    "pleut": {
+     "item": "fr-il-pleut"
+    },
+    "rester": {
+     "translations": {
+      "en": "to stay",
+      "bg": "оставам",
+      "de": "bleiben",
+      "es": "quedarse"
+     }
+    },
+    "maison": {
+     "translations": {
+      "en": "house, home (à la maison = at home)",
+      "bg": "къща, дом (à la maison = вкъщи)",
+      "de": "Haus (à la maison = zu Hause)",
+      "es": "casa (à la maison = en casa)"
+     }
+    },
+    "manger": {
+     "translations": {
+      "en": "to eat",
+      "bg": "ям, хапвам",
+      "de": "essen",
+      "es": "comer"
+     }
+    },
+    "fondue": {
+     "translations": {
+      "en": "fondue (melted cheese, a Swiss classic)",
+      "bg": "фондю (разтопено сирене, швейцарска класика)",
+      "de": "Fondue (geschmolzener Käse, Schweizer Klassiker)",
+      "es": "fondue (queso fundido, un clásico suizo)"
+     }
+    },
+    "joue": {
+     "item": "fr-ca-joue"
+    }
+   }
   }
  ],
  "places": [
@@ -5659,6 +7154,28 @@
    ],
    "cultureNote": "fr-c-1789",
    "reading": "fr-r-bastille"
+  },
+  {
+   "id": "fr-p-geneve",
+   "section": "core",
+   "name": "Genève",
+   "country": "Switzerland",
+   "lat": 46.2044,
+   "lng": 6.1432,
+   "unlockAfterLesson": "fr-a1-13",
+   "description": {
+    "en": "An international city on Lake Geneva – Swiss French, the Red Cross, the UN and a fountain 140 m high.",
+    "bg": "Международен град на Женевското езеро – швейцарски френски, Червеният кръст, ООН и фонтан, висок 140 м.",
+    "de": "Eine internationale Stadt am Genfersee – Schweizer Französisch, das Rote Kreuz, die UNO und eine 140 m hohe Fontäne.",
+    "es": "Una ciudad internacional a orillas del lago Lemán: francés suizo, la Cruz Roja, la ONU y una fuente de 140 m."
+   },
+   "localItems": [
+    "fr-ca-joue",
+    "fr-le-cornet",
+    "fr-pas-le-feu-au-lac"
+   ],
+   "cultureNote": "fr-c-suisse",
+   "reading": "fr-r-geneve"
   }
  ]
 }

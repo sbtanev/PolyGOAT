@@ -1,5 +1,5 @@
 {
- "version": "1.3.0",
+ "version": "1.4.0",
  "language": {
   "code": "es",
   "name": {
@@ -2662,6 +2662,535 @@
     "de": "Während der Fallas (1.–19. März) gibt es jeden Tag um 14 Uhr eine auf dem Rathausplatz. Es geht um Lärm und Rhythmus, nicht um Farben!",
     "fr": "Pendant les Fallas (du 1er au 19 mars), il y en a une chaque jour à 14 h sur la place de la mairie. Ce qui compte, c'est le bruit et le rythme, pas les couleurs !"
    }
+  },
+  {
+   "id": "es-una-mesa-para-dos",
+   "text": "una mesa para dos, por favor",
+   "kind": "phrase",
+   "translations": {
+    "en": "a table for two, please",
+    "bg": "маса за двама, моля",
+    "de": "einen Tisch für zwei, bitte",
+    "fr": "une table pour deux, s'il vous plaît"
+   },
+   "translationStatus": {
+    "en": "auto",
+    "bg": "auto",
+    "de": "auto",
+    "fr": "auto"
+   },
+   "notes": {
+    "en": "Often the waiter answers: “¿Para comer o solo para tomar algo?” – to eat, or just for a drink?",
+    "bg": "Сервитьорът често пита: „¿Para comer o solo para tomar algo?“ – за хранене ли, или само за едно питие?",
+    "de": "Oft fragt der Kellner: „¿Para comer o solo para tomar algo?“ – zum Essen oder nur auf ein Getränk?",
+    "fr": "Souvent, le serveur répond : « ¿Para comer o solo para tomar algo? » – pour manger ou juste pour boire un verre ?"
+   }
+  },
+  {
+   "id": "es-el-menu-del-dia",
+   "text": "el menú del día",
+   "kind": "phrase",
+   "translations": {
+    "en": "the set lunch menu",
+    "bg": "обедното меню на деня",
+    "de": "das Mittagsmenü",
+    "fr": "le menu du jour"
+   },
+   "translationStatus": {
+    "en": "auto",
+    "bg": "auto",
+    "de": "auto",
+    "fr": "auto"
+   },
+   "notes": {
+    "en": "In Spain, on weekdays at lunchtime: first course, main course, dessert or coffee, bread and a drink for a fixed price. “La carta” is the full menu.",
+    "bg": "В Испания, в делнични дни на обяд: първо, основно, десерт или кафе, хляб и напитка на фиксирана цена. „La carta“ е цялото меню.",
+    "de": "In Spanien werktags mittags: Vorspeise, Hauptgang, Dessert oder Kaffee, Brot und ein Getränk zum Festpreis. „La carta“ ist die ganze Speisekarte.",
+    "fr": "En Espagne, en semaine le midi : entrée, plat, dessert ou café, pain et boisson à prix fixe. « La carta », c'est la carte complète."
+   },
+   "slang": {
+    "es-ES": "el menú del día",
+    "es-MX": "la comida corrida",
+    "es-AR": "el menú ejecutivo",
+    "es-CO": "el corrientazo / el almuerzo ejecutivo"
+   }
+  },
+  {
+   "id": "es-de-primero",
+   "text": "de primero",
+   "kind": "phrase",
+   "translations": {
+    "en": "as a first course",
+    "bg": "за първо (ястие)",
+    "de": "als Vorspeise / als ersten Gang",
+    "fr": "en entrée"
+   },
+   "translationStatus": {
+    "en": "auto",
+    "bg": "auto",
+    "de": "auto",
+    "fr": "auto"
+   },
+   "notes": {
+    "en": "Then: de segundo (main course), de postre (dessert). De primero, sopa; de segundo, pescado.",
+    "bg": "После: de segundo (за основно), de postre (за десерт). De primero, sopa; de segundo, pescado. = За първо супа, за основно риба.",
+    "de": "Danach: de segundo (Hauptgang), de postre (Nachtisch). De primero, sopa; de segundo, pescado.",
+    "fr": "Ensuite : de segundo (en plat), de postre (en dessert). De primero, sopa; de segundo, pescado."
+   }
+  },
+  {
+   "id": "es-de-postre",
+   "text": "de postre",
+   "kind": "phrase",
+   "translations": {
+    "en": "for dessert",
+    "bg": "за десерт",
+    "de": "zum Nachtisch",
+    "fr": "en dessert"
+   },
+   "translationStatus": {
+    "en": "auto",
+    "bg": "auto",
+    "de": "auto",
+    "fr": "auto"
+   },
+   "notes": {
+    "en": "The waiter asks: “¿Algo de postre? ¿Un café?”",
+    "bg": "Сервитьорът пита: „¿Algo de postre? ¿Un café?“ – Нещо за десерт? Кафе?",
+    "de": "Der Kellner fragt: „¿Algo de postre? ¿Un café?“",
+    "fr": "Le serveur demande : « ¿Algo de postre? ¿Un café? »"
+   }
+  },
+  {
+   "id": "es-para-mi",
+   "text": "para mí…",
+   "kind": "phrase",
+   "translations": {
+    "en": "for me… (when ordering)",
+    "bg": "за мен… (при поръчка)",
+    "de": "für mich… (beim Bestellen)",
+    "fr": "pour moi… (pour commander)"
+   },
+   "translationStatus": {
+    "en": "auto",
+    "bg": "auto",
+    "de": "auto",
+    "fr": "auto"
+   },
+   "native": "para mí, la paella"
+  },
+  {
+   "id": "es-me-pone",
+   "text": "¿me pone…?",
+   "kind": "phrase",
+   "translations": {
+    "en": "could I have…? (lit. will you put me…?)",
+    "bg": "ще ми дадете ли…? (букв. ще ми сложите ли…?)",
+    "de": "bekomme ich…? / ich hätte gern…",
+    "fr": "vous me mettez… ? / je pourrais avoir… ?"
+   },
+   "translationStatus": {
+    "en": "auto",
+    "bg": "auto",
+    "de": "auto",
+    "fr": "auto"
+   },
+   "slang": {
+    "es-ES": "¿me pone…? / ¿me pones…?",
+    "es-MX": "¿me da…? / ¿me trae…?",
+    "es-AR": "¿me traés…?",
+    "es-CO": "¿me regala…?"
+   },
+   "notes": {
+    "en": "Not rude at all: a direct question is the normal polite way to order in Spain. In Colombia “¿me regala un tinto?” doesn't mean it's free!",
+    "bg": "Изобщо не е грубо: прекият въпрос е нормалният учтив начин да поръчаш в Испания. В Колумбия „¿me regala un tinto?“ (букв. „ще ми подарите ли кафе?“) не значи, че е безплатно!",
+    "de": "Gar nicht unhöflich: Eine direkte Frage ist in Spanien die normale höfliche Art zu bestellen. In Kolumbien heißt „¿me regala un tinto?“ nicht, dass er gratis ist!",
+    "fr": "Pas du tout impoli : en Espagne, la question directe est la façon polie de commander. En Colombie, « ¿me regala un tinto? » ne veut pas dire que c'est gratuit !"
+   }
+  },
+  {
+   "id": "es-que-me-recomienda",
+   "text": "¿qué me recomienda?",
+   "kind": "phrase",
+   "translations": {
+    "en": "what do you recommend?",
+    "bg": "какво ще ми препоръчате?",
+    "de": "was empfehlen Sie mir?",
+    "fr": "qu'est-ce que vous me conseillez ?"
+   },
+   "translationStatus": {
+    "en": "auto",
+    "bg": "auto",
+    "de": "auto",
+    "fr": "auto"
+   },
+   "native": "¿qué está bueno hoy?"
+  },
+  {
+   "id": "es-soy-alergico",
+   "text": "soy alérgico / alérgica a…",
+   "kind": "phrase",
+   "translations": {
+    "en": "I'm allergic to…",
+    "bg": "алергичен / алергична съм към…",
+    "de": "ich bin allergisch gegen…",
+    "fr": "je suis allergique à…"
+   },
+   "translationStatus": {
+    "en": "auto",
+    "bg": "auto",
+    "de": "auto",
+    "fr": "auto"
+   },
+   "notes": {
+    "en": "Soy alérgica a los frutos secos (nuts) / al marisco (seafood) / al gluten.",
+    "bg": "Soy alérgica a los frutos secos (ядки) / al marisco (морски дарове) / al gluten (глутен).",
+    "de": "Soy alérgica a los frutos secos (Nüsse) / al marisco (Meeresfrüchte) / al gluten (Gluten).",
+    "fr": "Soy alérgica a los frutos secos (fruits à coque) / al marisco (fruits de mer) / al gluten (gluten)."
+   }
+  },
+  {
+   "id": "es-sin-cebolla",
+   "text": "sin cebolla, por favor",
+   "kind": "phrase",
+   "translations": {
+    "en": "without onion, please",
+    "bg": "без лук, моля",
+    "de": "ohne Zwiebeln, bitte",
+    "fr": "sans oignon, s'il vous plaît"
+   },
+   "translationStatus": {
+    "en": "auto",
+    "bg": "auto",
+    "de": "auto",
+    "fr": "auto"
+   },
+   "notes": {
+    "en": "Sin = without, con = with: con hielo (with ice), sin azúcar (without sugar).",
+    "bg": "Sin = без, con = с: con hielo (с лед), sin azúcar (без захар).",
+    "de": "Sin = ohne, con = mit: con hielo (mit Eis), sin azúcar (ohne Zucker).",
+    "fr": "Sin = sans, con = avec : con hielo (avec des glaçons), sin azúcar (sans sucre)."
+   }
+  },
+  {
+   "id": "es-la-propina",
+   "text": "la propina",
+   "kind": "word",
+   "translations": {
+    "en": "the tip",
+    "bg": "бакшишът",
+    "de": "das Trinkgeld",
+    "fr": "le pourboire"
+   },
+   "translationStatus": {
+    "en": "auto",
+    "bg": "auto",
+    "de": "auto",
+    "fr": "auto"
+   },
+   "notes": {
+    "en": "In Spain a tip is optional – people round up or leave a few coins. In Mexico 10–15 % is expected; in Colombia the bill often asks “¿desea incluir el servicio?”",
+    "bg": "В Испания бакшишът не е задължителен – закръгля се сметката или се оставят няколко монети. В Мексико се очакват 10–15 %, а в Колумбия на сметката често пита „¿desea incluir el servicio?“ (да включим ли обслужването?).",
+    "de": "In Spanien ist Trinkgeld freiwillig – man rundet auf oder lässt ein paar Münzen liegen. In Mexiko erwartet man 10–15 %; in Kolumbien fragt die Rechnung oft „¿desea incluir el servicio?“",
+    "fr": "En Espagne, le pourboire est facultatif – on arrondit ou on laisse quelques pièces. Au Mexique, on attend 10 à 15 % ; en Colombie, on vous demande souvent « ¿desea incluir el servicio? »"
+   }
+  },
+  {
+   "id": "es-que-tiempo-hace",
+   "text": "¿qué tiempo hace?",
+   "kind": "phrase",
+   "translations": {
+    "en": "what's the weather like?",
+    "bg": "какво е времето?",
+    "de": "wie ist das Wetter?",
+    "fr": "quel temps fait-il ?"
+   },
+   "translationStatus": {
+    "en": "auto",
+    "bg": "auto",
+    "de": "auto",
+    "fr": "auto"
+   },
+   "native": "¿qué tal el tiempo por ahí?"
+  },
+  {
+   "id": "es-hace-sol",
+   "text": "hace sol",
+   "kind": "phrase",
+   "translations": {
+    "en": "it's sunny",
+    "bg": "слънчево е",
+    "de": "die Sonne scheint",
+    "fr": "il y a du soleil"
+   },
+   "translationStatus": {
+    "en": "auto",
+    "bg": "auto",
+    "de": "auto",
+    "fr": "auto"
+   },
+   "notes": {
+    "en": "Hace + noun: hace sol, hace viento (it's windy).",
+    "bg": "Hace + съществително: hace sol (слънчево е), hace viento (ветровито е).",
+    "de": "Hace + Nomen: hace sol, hace viento (es ist windig).",
+    "fr": "Hace + nom : hace sol, hace viento (il y a du vent)."
+   }
+  },
+  {
+   "id": "es-hace-frio",
+   "text": "hace frío / hace calor",
+   "kind": "phrase",
+   "translations": {
+    "en": "it's cold / it's hot",
+    "bg": "студено е / горещо е",
+    "de": "es ist kalt / es ist heiß",
+    "fr": "il fait froid / il fait chaud"
+   },
+   "translationStatus": {
+    "en": "auto",
+    "bg": "auto",
+    "de": "auto",
+    "fr": "auto"
+   },
+   "slang": {
+    "es-ES": "hace un frío que pela / hace un calor horrible",
+    "es-MX": "está haciendo un frío / hace un calorón",
+    "es-AR": "hace un frío bárbaro / hace un calor bárbaro",
+    "es-CO": "está haciendo un frío tenaz / un calor tenaz"
+   },
+   "notes": {
+    "en": "Compare: tengo frío = I feel cold (me); hace frío = it's cold (the weather).",
+    "bg": "Сравни: tengo frío = студено ми е (на мен); hace frío = студено е (времето).",
+    "de": "Vergleich: tengo frío = mir ist kalt; hace frío = es ist kalt (Wetter).",
+    "fr": "Compare : tengo frío = j'ai froid ; hace frío = il fait froid (la météo)."
+   }
+  },
+  {
+   "id": "es-esta-lloviendo",
+   "text": "está lloviendo",
+   "kind": "phrase",
+   "translations": {
+    "en": "it's raining",
+    "bg": "вали дъжд",
+    "de": "es regnet (gerade)",
+    "fr": "il pleut"
+   },
+   "translationStatus": {
+    "en": "auto",
+    "bg": "auto",
+    "de": "auto",
+    "fr": "auto"
+   },
+   "slang": {
+    "es-ES": "está diluviando / caen chuzos de punta",
+    "es-MX": "está lloviendo a cántaros",
+    "es-AR": "llueve a cántaros",
+    "es-CO": "está cayendo un aguacero"
+   }
+  },
+  {
+   "id": "es-esta-nublado",
+   "text": "está nublado",
+   "kind": "phrase",
+   "translations": {
+    "en": "it's cloudy",
+    "bg": "облачно е",
+    "de": "es ist bewölkt",
+    "fr": "le temps est nuageux"
+   },
+   "translationStatus": {
+    "en": "auto",
+    "bg": "auto",
+    "de": "auto",
+    "fr": "auto"
+   },
+   "notes": {
+    "en": "Also: está despejado – the sky is clear.",
+    "bg": "Също: está despejado – ясно е, няма облаци.",
+    "de": "Auch: está despejado – der Himmel ist klar.",
+    "fr": "Aussi : está despejado – le ciel est dégagé."
+   }
+  },
+  {
+   "id": "es-hace-buen-tiempo",
+   "text": "hace buen tiempo",
+   "kind": "phrase",
+   "translations": {
+    "en": "the weather is nice",
+    "bg": "времето е хубаво",
+    "de": "das Wetter ist schön",
+    "fr": "il fait beau"
+   },
+   "translationStatus": {
+    "en": "auto",
+    "bg": "auto",
+    "de": "auto",
+    "fr": "auto"
+   },
+   "native": "hace un día buenísimo",
+   "notes": {
+    "en": "The opposite: hace mal tiempo. In Mexico you'll also hear “está bonito el día”.",
+    "bg": "Обратното: hace mal tiempo (времето е лошо). В Мексико ще чуеш и „está bonito el día“ (денят е хубав).",
+    "de": "Das Gegenteil: hace mal tiempo. In Mexiko hört man auch „está bonito el día“.",
+    "fr": "Le contraire : hace mal tiempo. Au Mexique, on entend aussi « está bonito el día »."
+   }
+  },
+  {
+   "id": "es-que-vas-a-hacer",
+   "text": "¿qué vas a hacer el sábado?",
+   "kind": "sentence",
+   "translations": {
+    "en": "what are you going to do on Saturday?",
+    "bg": "какво ще правиш в събота?",
+    "de": "was machst du am Samstag?",
+    "fr": "qu'est-ce que tu vas faire samedi ?"
+   },
+   "translationStatus": {
+    "en": "auto",
+    "bg": "auto",
+    "de": "auto",
+    "fr": "auto"
+   },
+   "native": "¿qué haces el sábado?",
+   "slang": {
+    "es-ES": "¿qué planes tienes para el sábado?",
+    "es-MX": "¿qué onda, qué vas a hacer el sábado?",
+    "es-AR": "¿qué hacés el sábado?",
+    "es-CO": "¿qué plan para el sábado?"
+   }
+  },
+  {
+   "id": "es-voy-a",
+   "text": "voy a…",
+   "kind": "phrase",
+   "translations": {
+    "en": "I'm going to… (+ verb)",
+    "bg": "ще… / смятам да… (+ глагол)",
+    "de": "ich werde… / ich habe vor…",
+    "fr": "je vais… (+ verbe)"
+   },
+   "translationStatus": {
+    "en": "auto",
+    "bg": "auto",
+    "de": "auto",
+    "fr": "auto"
+   },
+   "notes": {
+    "en": "Voy a descansar = I'm going to rest. The easiest way to talk about the future!",
+    "bg": "Voy a descansar = ще си почина. Най-лесният начин да говориш за бъдещето!",
+    "de": "Voy a descansar = ich werde mich ausruhen. Der einfachste Weg, über die Zukunft zu sprechen!",
+    "fr": "Voy a descansar = je vais me reposer. La façon la plus simple de parler du futur !"
+   }
+  },
+  {
+   "id": "es-vamos-a-la-playa",
+   "text": "¡vamos a la playa!",
+   "kind": "sentence",
+   "translations": {
+    "en": "let's go to the beach!",
+    "bg": "хайде на плажа!",
+    "de": "lass uns an den Strand gehen!",
+    "fr": "allons à la plage !"
+   },
+   "translationStatus": {
+    "en": "auto",
+    "bg": "auto",
+    "de": "auto",
+    "fr": "auto"
+   },
+   "notes": {
+    "en": "“¡Vamos a…!” = let's go to… / let's…: ¡Vamos a comer!",
+    "bg": "„¡Vamos a…!“ = хайде да (отидем)…: ¡Vamos a comer! = Хайде да ядем!",
+    "de": "„¡Vamos a…!“ = lass uns…: ¡Vamos a comer!",
+    "fr": "« ¡Vamos a…! » = allons… : ¡Vamos a comer! = Allons manger !"
+   }
+  },
+  {
+   "id": "es-si-llueve",
+   "text": "si llueve, …",
+   "kind": "phrase",
+   "translations": {
+    "en": "if it rains, …",
+    "bg": "ако вали, …",
+    "de": "wenn es regnet, …",
+    "fr": "s'il pleut, …"
+   },
+   "translationStatus": {
+    "en": "auto",
+    "bg": "auto",
+    "de": "auto",
+    "fr": "auto"
+   },
+   "native": "si llueve, nos quedamos en casa"
+  },
+  {
+   "id": "es-cachai",
+   "text": "¿cachai?",
+   "kind": "phrase",
+   "translations": {
+    "en": "you get it? / you know? (Chile)",
+    "bg": "схващаш ли? / нали? (Чили)",
+    "de": "kapiert? / weißt du? (Chile)",
+    "fr": "tu piges ? / tu vois ? (Chili)"
+   },
+   "translationStatus": {
+    "en": "auto",
+    "bg": "auto",
+    "de": "auto",
+    "fr": "auto"
+   },
+   "notes": {
+    "en": "From “cachar” (to catch, to get it). Chileans use it all the time, often together with “po”: ¡Sí po! (yes, of course).",
+    "bg": "От „cachar“ (хващам, схващам). Чилийците го казват постоянно, често заедно с „po“: ¡Sí po! (ами да!).",
+    "de": "Von „cachar“ (fangen, kapieren). Chilenen sagen es ständig, oft zusammen mit „po“: ¡Sí po! (na klar!).",
+    "fr": "De « cachar » (attraper, piger). Les Chiliens le disent tout le temps, souvent avec « po » : ¡Sí po! (mais oui !)."
+   }
+  },
+  {
+   "id": "es-al-tiro",
+   "text": "al tiro",
+   "kind": "phrase",
+   "translations": {
+    "en": "right away (Chile)",
+    "bg": "веднага, на момента (Чили)",
+    "de": "sofort (Chile)",
+    "fr": "tout de suite (Chili)"
+   },
+   "translationStatus": {
+    "en": "auto",
+    "bg": "auto",
+    "de": "auto",
+    "fr": "auto"
+   },
+   "notes": {
+    "en": "Like Peruvian “al toque”. “¡Voy al tiro!” = I'm coming right now.",
+    "bg": "Като перуанското „al toque“. „¡Voy al tiro!“ = Идвам веднага!",
+    "de": "Wie das peruanische „al toque“. „¡Voy al tiro!“ = Ich komme sofort!",
+    "fr": "Comme le péruvien « al toque ». « ¡Voy al tiro! » = J'arrive tout de suite !"
+   }
+  },
+  {
+   "id": "es-la-once",
+   "text": "la once",
+   "kind": "word",
+   "translations": {
+    "en": "“once” – the light evening meal with tea and bread (Chile)",
+    "bg": "„онсе“ – лека вечеря с чай и хляб (Чили)",
+    "de": "„Once“ – leichte Abendmahlzeit mit Tee und Brot (Chile)",
+    "fr": "l'« once » – collation du soir avec thé et pain (Chili)"
+   },
+   "translationStatus": {
+    "en": "auto",
+    "bg": "auto",
+    "de": "auto",
+    "fr": "auto"
+   },
+   "notes": {
+    "en": "“Tomar once” (around 6–8 pm): tea, bread, avocado, cheese and ham. For many families it replaces dinner.",
+    "bg": "„Tomar once“ (около 18–20 ч.): чай, хляб, авокадо, сирене и шунка. За много семейства замества вечерята.",
+    "de": "„Tomar once“ (gegen 18–20 Uhr): Tee, Brot, Avocado, Käse und Schinken. In vielen Familien ersetzt sie das Abendessen.",
+    "fr": "« Tomar once » (vers 18 h–20 h) : thé, pain, avocat, fromage et jambon. Dans beaucoup de familles, elle remplace le dîner."
+   }
   }
  ],
  "grammarNotes": [
@@ -2804,6 +3333,38 @@
     "de": "Manche Verben haben ein Pronomen, das auf die Person zurückverweist – wie „sich“. Eines kennst du schon: **me llamo**!\n\n**levantarse** (aufstehen):\n\n- **me** levanto · **te** levantas · **se** levanta\n- **nos** levantamos · **os** levantáis · **se** levantan\n\nDas Pronomen steht vor dem Verb: Normalmente **me** ducho por la mañana.\n\nWeitere Alltagsverben: **ducharse** (me ducho), **acostarse** (me **acue**sto – o → ue), **despertarse** (me desp**ie**rto – e → ie).",
     "fr": "Comme en français, certains verbes ont un pronom qui renvoie à la personne. Tu en connais déjà un : **me llamo** !\n\n**levantarse** (se lever) :\n\n- **me** levanto · **te** levantas · **se** levanta\n- **nos** levantamos · **os** levantáis · **se** levantan\n\nLe pronom se place avant le verbe : Normalmente **me** ducho por la mañana.\n\nAutres verbes du quotidien : **ducharse** (me ducho), **acostarse** (me **acue**sto – o → ue), **despertarse** (me desp**ie**rto – e → ie)."
    }
+  },
+  {
+   "id": "es-g-pedir",
+   "level": "A1",
+   "title": {
+    "en": "Ordering like a local: ¿me pone…?, para mí",
+    "bg": "Поръчвай като местен: ¿me pone…?, para mí",
+    "de": "Bestellen wie die Einheimischen: ¿me pone…?, para mí",
+    "fr": "Commander comme un local : ¿me pone…?, para mí"
+   },
+   "body": {
+    "en": "Spanish speakers order with short, direct phrases – it's friendly, not rude:\n\n- **¿Me pone** un café? (Spain) · **¿Me da** un café? · **¿Me trae** la cuenta?\n- **Para mí**, la sopa. **Para ella**, el pescado.\n- **De primero**… **de segundo**… **de postre**…\n\nWant to sound extra polite? Use **quería** (lit. “I wanted”): **Quería** una mesa para dos.\n\nAnd don't forget **por favor** and **gracias** – that's all the politeness you need.",
+    "bg": "Испаноговорящите поръчват с кратки, преки фрази – това е приятелско, а не грубо:\n\n- **¿Me pone** un café? (Испания) · **¿Me da** un café? · **¿Me trae** la cuenta? (Ще ми донесете ли сметката?)\n- **Para mí**, la sopa. (За мен супата.) **Para ella**, el pescado. (За нея рибата.)\n- **De primero**… (за първо) **de segundo**… (за основно) **de postre**… (за десерт)\n\nИскаш да звучиш още по-учтиво? Използвай **quería** (букв. „исках“): **Quería** una mesa para dos. = Бих искал маса за двама.\n\nИ не забравяй **por favor** и **gracias** – това е цялата учтивост, която ти трябва.",
+    "de": "Spanischsprachige bestellen mit kurzen, direkten Sätzen – das ist freundlich, nicht unhöflich:\n\n- **¿Me pone** un café? (Spanien) · **¿Me da** un café? · **¿Me trae** la cuenta?\n- **Para mí**, la sopa. **Para ella**, el pescado.\n- **De primero**… **de segundo**… **de postre**…\n\nNoch höflicher? Nimm **quería** (wörtl. „ich wollte“): **Quería** una mesa para dos.\n\nUnd vergiss **por favor** und **gracias** nicht – mehr Höflichkeit braucht es nicht.",
+    "fr": "Les hispanophones commandent avec des phrases courtes et directes – c'est aimable, pas impoli :\n\n- **¿Me pone** un café? (Espagne) · **¿Me da** un café? · **¿Me trae** la cuenta?\n- **Para mí**, la sopa. **Para ella**, el pescado.\n- **De primero**… **de segundo**… **de postre**…\n\nPour être encore plus poli, utilise **quería** (litt. « je voulais ») : **Quería** una mesa para dos.\n\nEt n'oublie pas **por favor** et **gracias** – c'est toute la politesse qu'il faut."
+   }
+  },
+  {
+   "id": "es-g-ir-a-tiempo",
+   "level": "A1",
+   "title": {
+    "en": "Voy a… – the near future, and talking about the weather",
+    "bg": "Voy a… – близкото бъдеще и как говорим за времето",
+    "de": "Voy a… – die nahe Zukunft und das Wetter",
+    "fr": "Voy a… – le futur proche et la météo"
+   },
+   "body": {
+    "en": "**ir a + infinitive** = going to do something:\n\n- **voy a** descansar · **vas a** salir · **va a** llover\n- **vamos a** ir a la playa · **vais a** venir · **van a** comer\n\n**Weather** uses three different verbs:\n\n- **hace** + noun: hace sol, hace calor, hace frío, hace viento, hace buen / mal tiempo\n- **está** + -ndo / -do: está lloviendo, está nevando, está nublado\n- **hay** + noun: hay niebla (fog), hay tormenta (a storm)\n\nCombine them: **Si llueve, vamos a ir** al cine.",
+    "bg": "**ir a + инфинитив** = ще направя нещо / смятам да:\n\n- **voy a** descansar (ще си почина) · **vas a** salir (ще излизаш) · **va a** llover (ще вали)\n- **vamos a** ir a la playa (ще ходим на плаж) · **vais a** venir · **van a** comer\n\nЗа **времето** има три различни глагола:\n\n- **hace** + съществително: hace sol (слънчево е), hace calor (горещо е), hace frío (студено е), hace viento (ветровито е), hace buen / mal tiempo (времето е хубаво / лошо)\n- **está** + -ndo / -do: está lloviendo (вали), está nevando (вали сняг), está nublado (облачно е)\n- **hay** + съществително: hay niebla (има мъгла), hay tormenta (има буря)\n\nКомбинирай ги: **Si llueve, vamos a ir** al cine. = Ако вали, ще отидем на кино.",
+    "de": "**ir a + Infinitiv** = etwas vorhaben, die nahe Zukunft:\n\n- **voy a** descansar · **vas a** salir · **va a** llover\n- **vamos a** ir a la playa · **vais a** venir · **van a** comer\n\nDas **Wetter** nutzt drei verschiedene Verben:\n\n- **hace** + Nomen: hace sol, hace calor, hace frío, hace viento, hace buen / mal tiempo\n- **está** + -ndo / -do: está lloviendo, está nevando (es schneit), está nublado\n- **hay** + Nomen: hay niebla (Nebel), hay tormenta (Gewitter)\n\nKombiniert: **Si llueve, vamos a ir** al cine.",
+    "fr": "**ir a + infinitif** = le futur proche, comme « aller + infinitif » :\n\n- **voy a** descansar · **vas a** salir · **va a** llover\n- **vamos a** ir a la playa · **vais a** venir · **van a** comer\n\nLa **météo** utilise trois verbes différents :\n\n- **hace** + nom : hace sol, hace calor, hace frío, hace viento, hace buen / mal tiempo\n- **está** + -ndo / -do : está lloviendo, está nevando (il neige), está nublado\n- **hay** + nom : hay niebla (du brouillard), hay tormenta (un orage)\n\nOn combine : **Si llueve, vamos a ir** al cine."
+   }
   }
  ],
  "cultureNotes": [
@@ -2906,6 +3467,21 @@
     "bg": "Паелята се е родила в оризовите полета около Валенсия. Традиционната „paella valenciana“ е с пиле, заек и зелен фасул – без морски дарове и в никакъв случай с чоризо! Местните я ядат на обед, често в неделя със семейството, почти никога за вечеря. Градът е двуезичен: ще чуеш испански и валенсийски (вариант на каталонския), а табелите по улиците често са и на двата езика. През март, по време на Фалас, огромни фигури изпълват улиците и се изгарят в нощта на 19 март.",
     "de": "Die Paella stammt aus den Reisfeldern rund um Valencia. Die traditionelle „paella valenciana“ hat Huhn, Kaninchen und grüne Bohnen – keine Meeresfrüchte und niemals Chorizo! Einheimische essen sie mittags, oft sonntags mit der Familie, fast nie zum Abendessen. Die Stadt ist zweisprachig: Man hört Spanisch und Valencianisch (eine Form des Katalanischen), und Straßenschilder sind oft in beiden Sprachen. Im März, während der Fallas, füllen riesige Figuren die Straßen und werden in der Nacht zum 19. März verbrannt.",
     "fr": "La paella est née dans les rizières autour de Valence. La « paella valenciana » traditionnelle contient du poulet, du lapin et des haricots verts – pas de fruits de mer, et surtout pas de chorizo ! Les Valenciens la mangent au déjeuner, souvent le dimanche en famille, presque jamais le soir. La ville est bilingue : on y entend l'espagnol et le valencien (une variété du catalan), et les panneaux sont souvent dans les deux langues. En mars, pendant les Fallas, d'immenses figures envahissent les rues et sont brûlées dans la nuit du 19 mars."
+   }
+  },
+  {
+   "id": "es-c-chile",
+   "title": {
+    "en": "Sí po, ya po – Chilean Spanish",
+    "bg": "Sí po, ya po – чилийският испански",
+    "de": "Sí po, ya po – chilenisches Spanisch",
+    "fr": "Sí po, ya po – l'espagnol du Chili"
+   },
+   "body": {
+    "en": "Chileans speak fast and often drop the final “s”: ¿cómo estái? instead of ¿cómo estás? Their favourite little word is “po” (from “pues”): sí po, ya po, no po. “Ya” on its own means OK. You'll hear “¿cachai?” in almost every sentence and “al tiro” when something happens right now. In the late afternoon many families “toman once” – tea with bread, avocado and cheese – instead of a big dinner. And from almost anywhere in Santiago you can see the snowy Andes.",
+    "bg": "Чилийците говорят бързо и често „гълтат“ крайното „s“: ¿cómo estái? вместо ¿cómo estás? Любимата им думичка е „po“ (от „pues“): sí po (ами да), ya po (хайде де), no po (ами не). Само „ya“ значи „добре, окей“. Почти във всяко изречение ще чуеш „¿cachai?“, а „al tiro“ – когато нещо става веднага. Късно следобед много семейства „toman once“ – чай с хляб, авокадо и сирене – вместо обилна вечеря. А от почти всяко място в Сантяго се виждат заснежените Анди.",
+    "de": "Chilenen sprechen schnell und verschlucken oft das End-„s“: ¿cómo estái? statt ¿cómo estás? Ihr Lieblingswörtchen ist „po“ (von „pues“): sí po, ya po, no po. „Ya“ allein heißt OK. „¿Cachai?“ hört man in fast jedem Satz und „al tiro“, wenn etwas sofort passiert. Am späten Nachmittag „toman once“ viele Familien – Tee mit Brot, Avocado und Käse – statt eines großen Abendessens. Und fast überall in Santiago sieht man die verschneiten Anden.",
+    "fr": "Les Chiliens parlent vite et avalent souvent le « s » final : ¿cómo estái? au lieu de ¿cómo estás? Leur petit mot préféré est « po » (de « pues ») : sí po, ya po, no po. « Ya » tout seul veut dire OK. On entend « ¿cachai? » dans presque chaque phrase et « al tiro » quand quelque chose se passe tout de suite. En fin d'après-midi, beaucoup de familles « toman once » – thé, pain, avocat et fromage – au lieu d'un gros dîner. Et de presque partout à Santiago, on voit les Andes enneigées."
    }
   }
  ],
@@ -4247,6 +4823,296 @@
       "bg": "в събота ставам много късно",
       "de": "samstags stehe ich sehr spät auf",
       "fr": "le samedi, je me lève très tard"
+     }
+    }
+   ]
+  },
+  {
+   "id": "es-a1-13",
+   "level": "A1",
+   "section": "core",
+   "title": {
+    "en": "En el restaurante – Eating out",
+    "bg": "En el restaurante – В ресторанта",
+    "de": "En el restaurante – Essen gehen",
+    "fr": "En el restaurante – Au restaurant"
+   },
+   "description": {
+    "en": "Get a table, order the menú del día course by course, ask for recommendations, mention allergies – and the tip",
+    "bg": "Вземи маса, поръчай менюто на деня ястие по ястие, поискай препоръка, кажи за алергия – и бакшишът",
+    "de": "Einen Tisch bekommen, das Tagesmenü Gang für Gang bestellen, nach Empfehlungen fragen, Allergien nennen – und das Trinkgeld",
+    "fr": "Avoir une table, commander le menu du jour plat par plat, demander un conseil, signaler une allergie – et le pourboire"
+   },
+   "items": [
+    "es-una-mesa-para-dos",
+    "es-el-menu-del-dia",
+    "es-de-primero",
+    "es-de-postre",
+    "es-para-mi",
+    "es-me-pone",
+    "es-que-me-recomienda",
+    "es-soy-alergico",
+    "es-sin-cebolla",
+    "es-la-propina"
+   ],
+   "grammar": [
+    "es-g-pedir"
+   ],
+   "exercises": [
+    {
+     "type": "fill_blank",
+     "prompt": "Una mesa ___ dos, por favor.",
+     "answer": "para",
+     "options": [
+      "para",
+      "por",
+      "de"
+     ],
+     "itemId": "es-una-mesa-para-dos",
+     "explanation": {
+      "en": "Para = for (a purpose or a person): una mesa para dos, para mí.",
+      "bg": "Para = за (цел или човек): una mesa para dos, para mí.",
+      "de": "Para = für (Zweck oder Person): una mesa para dos, para mí.",
+      "fr": "Para = pour (but ou personne) : una mesa para dos, para mí."
+     }
+    },
+    {
+     "type": "fill_blank",
+     "prompt": "De ___, una ensalada, y de segundo, pescado.",
+     "answer": "primero",
+     "options": [
+      "primero",
+      "postre",
+      "tarde"
+     ],
+     "itemId": "es-de-primero"
+    },
+    {
+     "type": "fill_blank",
+     "prompt": "No puedo comer esto: soy ___ a los frutos secos.",
+     "answer": "alérgica",
+     "options": [
+      "alérgica",
+      "alergia",
+      "cansada"
+     ],
+     "itemId": "es-soy-alergico"
+    },
+    {
+     "type": "choose",
+     "prompt": {
+      "en": "You're at a bar in Madrid and want a beer. What sounds most natural?",
+      "bg": "В бар в Мадрид си и искаш бира. Кое звучи най-естествено?",
+      "de": "Du bist in einer Bar in Madrid und möchtest ein Bier. Was klingt am natürlichsten?",
+      "fr": "Tu es dans un bar à Madrid et tu veux une bière. Qu'est-ce qui sonne le plus naturel ?"
+     },
+     "options": [
+      "¿Me pone una cerveza, por favor?",
+      "Yo querer cerveza.",
+      "Deme cerveza ahora."
+     ],
+     "answer": "¿Me pone una cerveza, por favor?",
+     "itemId": "es-me-pone",
+     "explanation": {
+      "en": "A direct question with “¿me pone…?” is friendly and normal in Spain.",
+      "bg": "Прекият въпрос с „¿me pone…?“ е приятелски и съвсем нормален в Испания.",
+      "de": "Eine direkte Frage mit „¿me pone…?“ ist in Spanien freundlich und normal.",
+      "fr": "Une question directe avec « ¿me pone…? » est aimable et normale en Espagne."
+     }
+    },
+    {
+     "type": "choose",
+     "prompt": {
+      "en": "The waiter in Mexico City asks: “¿Algo de postre?” What does he want to know?",
+      "bg": "Сервитьорът в Мексико сити пита: „¿Algo de postre?“ Какво иска да разбере?",
+      "de": "Der Kellner in Mexiko-Stadt fragt: „¿Algo de postre?“ Was will er wissen?",
+      "fr": "Le serveur à Mexico demande : « ¿Algo de postre? » Que veut-il savoir ?"
+     },
+     "options": [
+      {
+       "en": "if you want dessert",
+       "bg": "дали искаш десерт",
+       "de": "ob du Nachtisch möchtest",
+       "fr": "si tu veux un dessert"
+      },
+      {
+       "en": "if you want the bill",
+       "bg": "дали искаш сметката",
+       "de": "ob du die Rechnung möchtest",
+       "fr": "si tu veux l'addition"
+      },
+      {
+       "en": "if you have allergies",
+       "bg": "дали имаш алергии",
+       "de": "ob du Allergien hast",
+       "fr": "si tu as des allergies"
+      }
+     ],
+     "answer": {
+      "en": "if you want dessert",
+      "bg": "дали искаш десерт",
+      "de": "ob du Nachtisch möchtest",
+      "fr": "si tu veux un dessert"
+     },
+     "itemId": "es-de-postre"
+    },
+    {
+     "type": "order_words",
+     "sentence": "para mí el menú del día, por favor",
+     "itemId": "es-para-mi",
+     "translation": {
+      "en": "the set menu for me, please",
+      "bg": "за мен менюто на деня, моля",
+      "de": "für mich das Tagesmenü, bitte",
+      "fr": "pour moi le menu du jour, s'il vous plaît"
+     }
+    }
+   ]
+  },
+  {
+   "id": "es-a1-14",
+   "level": "A1",
+   "section": "core",
+   "title": {
+    "en": "¿Qué tiempo hace? – Weather and weekend plans",
+    "bg": "¿Qué tiempo hace? – Времето и плановете за уикенда",
+    "de": "¿Qué tiempo hace? – Wetter und Wochenendpläne",
+    "fr": "¿Qué tiempo hace? – La météo et les projets du week-end"
+   },
+   "description": {
+    "en": "Small talk about the weather and making plans with “voy a…”: beach if it's sunny, cinema if it rains",
+    "bg": "Разговор за времето и планове с „voy a…“: плаж, ако е слънчево, кино, ако вали",
+    "de": "Smalltalk übers Wetter und Pläne mit „voy a…“: Strand bei Sonne, Kino bei Regen",
+    "fr": "Parler de la météo et faire des projets avec « voy a… » : la plage s'il fait beau, le cinéma s'il pleut"
+   },
+   "items": [
+    "es-que-tiempo-hace",
+    "es-hace-sol",
+    "es-hace-frio",
+    "es-esta-lloviendo",
+    "es-esta-nublado",
+    "es-hace-buen-tiempo",
+    "es-que-vas-a-hacer",
+    "es-voy-a",
+    "es-vamos-a-la-playa",
+    "es-si-llueve"
+   ],
+   "grammar": [
+    "es-g-ir-a-tiempo"
+   ],
+   "exercises": [
+    {
+     "type": "fill_blank",
+     "prompt": "Hoy ___ mucho calor.",
+     "answer": "hace",
+     "options": [
+      "hace",
+      "está",
+      "tiene"
+     ],
+     "itemId": "es-hace-frio",
+     "explanation": {
+      "en": "Weather with nouns uses hace: hace calor, hace sol, hace viento.",
+      "bg": "За времето със съществително се използва hace: hace calor, hace sol, hace viento.",
+      "de": "Wetter mit Nomen: hace calor, hace sol, hace viento.",
+      "fr": "La météo avec un nom utilise hace : hace calor, hace sol, hace viento."
+     }
+    },
+    {
+     "type": "fill_blank",
+     "prompt": "¡Coge el paraguas, está ___!",
+     "answer": "lloviendo",
+     "options": [
+      "lloviendo",
+      "llueve",
+      "lluvia"
+     ],
+     "itemId": "es-esta-lloviendo"
+    },
+    {
+     "type": "fill_blank",
+     "prompt": "Mañana nosotros ___ a ir al cine.",
+     "answer": "vamos",
+     "options": [
+      "vamos",
+      "van",
+      "somos"
+     ],
+     "itemId": "es-voy-a",
+     "explanation": {
+      "en": "ir a + infinitive: voy, vas, va, vamos, vais, van + a + verb.",
+      "bg": "ir a + инфинитив: voy, vas, va, vamos, vais, van + a + глагол.",
+      "de": "ir a + Infinitiv: voy, vas, va, vamos, vais, van + a + Verb.",
+      "fr": "ir a + infinitif : voy, vas, va, vamos, vais, van + a + verbe."
+     }
+    },
+    {
+     "type": "choose",
+     "prompt": {
+      "en": "Your friend in Bogotá says: “Está haciendo un frío tenaz.” What does she mean?",
+      "bg": "Приятелка от Богота казва: „Está haciendo un frío tenaz.“ Какво има предвид?",
+      "de": "Deine Freundin in Bogotá sagt: „Está haciendo un frío tenaz.“ Was meint sie?",
+      "fr": "Ton amie à Bogotá dit : « Está haciendo un frío tenaz. » Que veut-elle dire ?"
+     },
+     "options": [
+      {
+       "en": "It's really cold.",
+       "bg": "Много е студено.",
+       "de": "Es ist richtig kalt.",
+       "fr": "Il fait vraiment froid."
+      },
+      {
+       "en": "It's a lovely day.",
+       "bg": "Денят е прекрасен.",
+       "de": "Es ist ein schöner Tag.",
+       "fr": "Il fait une belle journée."
+      },
+      {
+       "en": "It's raining a little.",
+       "bg": "Ръми малко.",
+       "de": "Es nieselt ein bisschen.",
+       "fr": "Il pleut un peu."
+      }
+     ],
+     "answer": {
+      "en": "It's really cold.",
+      "bg": "Много е студено.",
+      "de": "Es ist richtig kalt.",
+      "fr": "Il fait vraiment froid."
+     },
+     "itemId": "es-hace-frio",
+     "explanation": {
+      "en": "In Colombia “tenaz” means intense, tough: un frío tenaz, un trancón tenaz (a terrible traffic jam).",
+      "bg": "В Колумбия „tenaz“ значи силен, тежък: un frío tenaz (жесток студ), un trancón tenaz (ужасно задръстване).",
+      "de": "In Kolumbien heißt „tenaz“ heftig: un frío tenaz, un trancón tenaz (ein schlimmer Stau).",
+      "fr": "En Colombie, « tenaz » veut dire intense, terrible : un frío tenaz, un trancón tenaz (un embouteillage terrible)."
+     }
+    },
+    {
+     "type": "choose",
+     "prompt": {
+      "en": "Which sentence is correct?",
+      "bg": "Кое изречение е правилно?",
+      "de": "Welcher Satz ist richtig?",
+      "fr": "Quelle phrase est correcte ?"
+     },
+     "options": [
+      "Hace sol.",
+      "Está sol.",
+      "Es sol."
+     ],
+     "answer": "Hace sol.",
+     "itemId": "es-hace-sol"
+    },
+    {
+     "type": "order_words",
+     "sentence": "si llueve vamos a ir al cine",
+     "itemId": "es-si-llueve",
+     "translation": {
+      "en": "if it rains, we're going to go to the cinema",
+      "bg": "ако вали, ще отидем на кино",
+      "de": "wenn es regnet, gehen wir ins Kino",
+      "fr": "s'il pleut, on va aller au cinéma"
      }
     }
    ]
@@ -5715,6 +6581,284 @@
      "item": "es-que-bacan"
     }
    }
+  },
+  {
+   "id": "es-r-santiago",
+   "section": "core",
+   "level": "A1",
+   "title": {
+    "en": "A weekend in Santiago de Chile",
+    "bg": "Уикенд в Сантяго де Чиле",
+    "de": "Ein Wochenende in Santiago de Chile",
+    "fr": "Un week-end à Santiago du Chili"
+   },
+   "sentences": [
+    {
+     "text": "Es sábado y hace muy buen tiempo en Santiago.",
+     "translations": {
+      "en": "It's Saturday and the weather is very nice in Santiago.",
+      "bg": "Събота е и времето в Сантяго е много хубаво.",
+      "de": "Es ist Samstag und in Santiago ist das Wetter sehr schön.",
+      "fr": "C'est samedi et il fait très beau à Santiago."
+     }
+    },
+    {
+     "text": "Desde mi ventana veo la cordillera de los Andes con nieve.",
+     "translations": {
+      "en": "From my window I can see the Andes with snow.",
+      "bg": "От прозореца си виждам Андите със сняг.",
+      "de": "Von meinem Fenster aus sehe ich die verschneiten Anden.",
+      "fr": "De ma fenêtre, je vois la cordillère des Andes enneigée."
+     }
+    },
+    {
+     "text": "Mi amiga Javiera me llama: «¿Qué vas a hacer hoy?»",
+     "translations": {
+      "en": "My friend Javiera calls me: “What are you going to do today?”",
+      "bg": "Приятелката ми Хавиера ми се обажда: „Какво ще правиш днес?“",
+      "de": "Meine Freundin Javiera ruft mich an: „Was machst du heute?“",
+      "fr": "Mon amie Javiera m'appelle : « Qu'est-ce que tu vas faire aujourd'hui ? »"
+     }
+    },
+    {
+     "text": "Vamos a comer a un restaurante pequeño en el barrio Lastarria.",
+     "translations": {
+      "en": "We go to eat at a small restaurant in the Lastarria neighbourhood.",
+      "bg": "Отиваме да обядваме в малък ресторант в квартал Ластария.",
+      "de": "Wir gehen in einem kleinen Restaurant im Viertel Lastarria essen.",
+      "fr": "On va manger dans un petit restaurant du quartier Lastarria."
+     }
+    },
+    {
+     "text": "Para mí, de primero, una sopa, y de segundo, pastel de choclo.",
+     "translations": {
+      "en": "For me, soup as a first course, and corn pie as the main course.",
+      "bg": "За мен за първо супа, а за основно – пастел де чокло (пай от царевица).",
+      "de": "Für mich als Vorspeise eine Suppe und als Hauptgang Maisauflauf.",
+      "fr": "Pour moi, en entrée une soupe, et en plat un gratin de maïs."
+     }
+    },
+    {
+     "text": "De postre pedimos un helado, porque hace calor.",
+     "translations": {
+      "en": "For dessert we order ice cream, because it's hot.",
+      "bg": "За десерт си поръчваме сладолед, защото е горещо.",
+      "de": "Zum Nachtisch bestellen wir ein Eis, weil es heiß ist.",
+      "fr": "En dessert, on commande une glace, parce qu'il fait chaud."
+     }
+    },
+    {
+     "text": "Por la tarde está nublado, así que tomamos once en casa de Javiera.",
+     "translations": {
+      "en": "In the afternoon it's cloudy, so we have “once” at Javiera's place.",
+      "bg": "Следобед е облачно, затова пием чай с хапки („онсе“) у Хавиера.",
+      "de": "Am Nachmittag ist es bewölkt, also machen wir „once“ bei Javiera.",
+      "fr": "L'après-midi, le ciel est nuageux, alors on prend l'« once » chez Javiera."
+     }
+    },
+    {
+     "text": "—Mañana subimos al cerro San Cristóbal temprano, ¿cachai? —¡Ya, al tiro!",
+     "translations": {
+      "en": "“Tomorrow we're going up San Cristóbal hill early, got it?” “OK, sure thing!”",
+      "bg": "– Утре рано се качваме на хълма Сан Кристобал, схващаш ли? – Добре, веднага!",
+      "de": "„Morgen gehen wir früh auf den Cerro San Cristóbal, kapiert?“ – „Klar, sofort!“",
+      "fr": "« Demain, on monte tôt sur la colline San Cristóbal, tu piges ? » – « OK, carrément ! »"
+     }
+    }
+   ],
+   "glossary": {
+    "sábado": {
+     "translations": {
+      "en": "Saturday",
+      "bg": "събота",
+      "de": "Samstag",
+      "fr": "samedi"
+     }
+    },
+    "tiempo": {
+     "item": "es-hace-buen-tiempo"
+    },
+    "ventana": {
+     "translations": {
+      "en": "window",
+      "bg": "прозорец",
+      "de": "Fenster",
+      "fr": "fenêtre"
+     }
+    },
+    "veo": {
+     "translations": {
+      "en": "I see",
+      "bg": "виждам",
+      "de": "ich sehe",
+      "fr": "je vois"
+     }
+    },
+    "cordillera": {
+     "translations": {
+      "en": "mountain range",
+      "bg": "планинска верига",
+      "de": "Gebirgskette",
+      "fr": "cordillère"
+     }
+    },
+    "nieve": {
+     "translations": {
+      "en": "snow",
+      "bg": "сняг",
+      "de": "Schnee",
+      "fr": "neige"
+     }
+    },
+    "amiga": {
+     "translations": {
+      "en": "friend (female)",
+      "bg": "приятелка",
+      "de": "Freundin",
+      "fr": "amie"
+     }
+    },
+    "llama": {
+     "translations": {
+      "en": "calls (on the phone)",
+      "bg": "обажда се",
+      "de": "ruft an",
+      "fr": "appelle"
+     }
+    },
+    "vas": {
+     "item": "es-que-vas-a-hacer"
+    },
+    "hoy": {
+     "item": "es-hoy"
+    },
+    "vamos": {
+     "item": "es-vamos-a-la-playa"
+    },
+    "restaurante": {
+     "translations": {
+      "en": "restaurant",
+      "bg": "ресторант",
+      "de": "Restaurant",
+      "fr": "restaurant"
+     }
+    },
+    "pequeño": {
+     "translations": {
+      "en": "small",
+      "bg": "малък",
+      "de": "klein",
+      "fr": "petit"
+     }
+    },
+    "barrio": {
+     "translations": {
+      "en": "neighbourhood",
+      "bg": "квартал",
+      "de": "Viertel",
+      "fr": "quartier"
+     }
+    },
+    "mí": {
+     "item": "es-para-mi"
+    },
+    "primero": {
+     "item": "es-de-primero"
+    },
+    "sopa": {
+     "translations": {
+      "en": "soup",
+      "bg": "супа",
+      "de": "Suppe",
+      "fr": "soupe"
+     }
+    },
+    "segundo": {
+     "translations": {
+      "en": "main course (de segundo)",
+      "bg": "основно ястие (de segundo)",
+      "de": "Hauptgang (de segundo)",
+      "fr": "plat principal (de segundo)"
+     }
+    },
+    "choclo": {
+     "translations": {
+      "en": "corn (Chile, Peru, Argentina)",
+      "bg": "царевица (Чили, Перу, Аржентина)",
+      "de": "Mais (Chile, Peru, Argentinien)",
+      "fr": "maïs (Chili, Pérou, Argentine)"
+     }
+    },
+    "postre": {
+     "item": "es-de-postre"
+    },
+    "pedimos": {
+     "translations": {
+      "en": "we order",
+      "bg": "поръчваме",
+      "de": "wir bestellen",
+      "fr": "on commande"
+     }
+    },
+    "helado": {
+     "translations": {
+      "en": "ice cream",
+      "bg": "сладолед",
+      "de": "Eis",
+      "fr": "glace"
+     }
+    },
+    "calor": {
+     "item": "es-hace-frio"
+    },
+    "nublado": {
+     "item": "es-esta-nublado"
+    },
+    "once": {
+     "item": "es-la-once"
+    },
+    "casa": {
+     "translations": {
+      "en": "house, home (en casa de = at someone's place)",
+      "bg": "къща, дом (en casa de = у някого)",
+      "de": "Haus (en casa de = bei jemandem)",
+      "fr": "maison (en casa de = chez quelqu'un)"
+     }
+    },
+    "mañana": {
+     "item": "es-manana"
+    },
+    "subimos": {
+     "translations": {
+      "en": "we go up",
+      "bg": "качваме се",
+      "de": "wir steigen hinauf",
+      "fr": "on monte"
+     }
+    },
+    "cerro": {
+     "translations": {
+      "en": "hill",
+      "bg": "хълм",
+      "de": "Hügel, Berg",
+      "fr": "colline"
+     }
+    },
+    "temprano": {
+     "translations": {
+      "en": "early",
+      "bg": "рано",
+      "de": "früh",
+      "fr": "tôt"
+     }
+    },
+    "cachai": {
+     "item": "es-cachai"
+    },
+    "tiro": {
+     "item": "es-al-tiro"
+    }
+   }
   }
  ],
  "places": [
@@ -5883,6 +7027,28 @@
     "es-la-mascleta"
    ],
    "cultureNote": "es-c-valencia"
+  },
+  {
+   "id": "es-p-santiago",
+   "section": "core",
+   "name": "Santiago de Chile",
+   "country": "Chile",
+   "lat": -33.4489,
+   "lng": -70.6693,
+   "unlockAfterLesson": "es-a1-14",
+   "description": {
+    "en": "Chile's capital at the foot of the snowy Andes – fast, musical Spanish full of “po” and “cachai”.",
+    "bg": "Столицата на Чили в подножието на заснежените Анди – бърз, мелодичен испански, пълен с „po“ и „cachai“.",
+    "de": "Chiles Hauptstadt am Fuß der verschneiten Anden – schnelles, melodisches Spanisch voller „po“ und „cachai“.",
+    "fr": "La capitale du Chili au pied des Andes enneigées – un espagnol rapide et chantant, plein de « po » et de « cachai »."
+   },
+   "localItems": [
+    "es-cachai",
+    "es-al-tiro",
+    "es-la-once"
+   ],
+   "cultureNote": "es-c-chile",
+   "reading": "es-r-santiago"
   }
  ]
 }
