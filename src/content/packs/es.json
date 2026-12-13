@@ -1,5 +1,5 @@
 {
- "version": "1.4.0",
+ "version": "1.5.0",
  "language": {
   "code": "es",
   "name": {
@@ -3191,6 +3191,554 @@
     "de": "„Tomar once“ (gegen 18–20 Uhr): Tee, Brot, Avocado, Käse und Schinken. In vielen Familien ersetzt sie das Abendessen.",
     "fr": "« Tomar once » (vers 18 h–20 h) : thé, pain, avocat, fromage et jambon. Dans beaucoup de familles, elle remplace le dîner."
    }
+  },
+  {
+   "id": "es-el-billete",
+   "text": "el billete",
+   "kind": "word",
+   "translations": {
+    "en": "the ticket",
+    "bg": "билетът",
+    "de": "die Fahrkarte / das Ticket",
+    "fr": "le billet / le ticket"
+   },
+   "translationStatus": {
+    "en": "auto",
+    "bg": "auto",
+    "de": "auto",
+    "fr": "auto"
+   },
+   "pos": "noun",
+   "gender": "m",
+   "slang": {
+    "es-MX": "el boleto",
+    "es-AR": "el boleto",
+    "es-CO": "el tiquete / el pasaje"
+   },
+   "notes": {
+    "en": "In Spain: el billete (also a banknote!). In most of Latin America: el boleto.",
+    "bg": "В Испания: el billete (значи и банкнота!). В повечето страни от Латинска Америка: el boleto.",
+    "de": "In Spanien: el billete (heißt auch Geldschein!). In den meisten Ländern Lateinamerikas: el boleto.",
+    "fr": "En Espagne : el billete (aussi un billet de banque !). Dans la plupart de l'Amérique latine : el boleto."
+   }
+  },
+  {
+   "id": "es-de-ida-y-vuelta",
+   "text": "de ida y vuelta",
+   "kind": "phrase",
+   "translations": {
+    "en": "return / round trip",
+    "bg": "отиване и връщане (двупосочен)",
+    "de": "hin und zurück",
+    "fr": "aller-retour"
+   },
+   "translationStatus": {
+    "en": "auto",
+    "bg": "auto",
+    "de": "auto",
+    "fr": "auto"
+   },
+   "notes": {
+    "en": "One way = solo de ida. Un billete de ida y vuelta, por favor.",
+    "bg": "Еднопосочен = solo de ida. Un billete de ida y vuelta, por favor. = Един двупосочен билет, моля.",
+    "de": "Einfach = solo de ida. Un billete de ida y vuelta, por favor.",
+    "fr": "Aller simple = solo de ida. Un billete de ida y vuelta, por favor."
+   }
+  },
+  {
+   "id": "es-el-autobus",
+   "text": "el autobús",
+   "kind": "word",
+   "translations": {
+    "en": "the bus",
+    "bg": "автобусът",
+    "de": "der Bus",
+    "fr": "le bus"
+   },
+   "translationStatus": {
+    "en": "auto",
+    "bg": "auto",
+    "de": "auto",
+    "fr": "auto"
+   },
+   "pos": "noun",
+   "gender": "m",
+   "slang": {
+    "es-ES": "el bus",
+    "es-MX": "el camión",
+    "es-AR": "el colectivo / el bondi",
+    "es-CO": "el bus / la buseta"
+   },
+   "notes": {
+    "en": "Every country has its own word: in Mexico “el camión” is the city bus, in Buenos Aires “el colectivo” (slang: el bondi).",
+    "bg": "Всяка страна си има своя дума: в Мексико „el camión“ е градският автобус, в Буенос Айрес – „el colectivo“ (жаргонно: el bondi).",
+    "de": "Jedes Land hat sein eigenes Wort: In Mexiko ist „el camión“ der Stadtbus, in Buenos Aires „el colectivo“ (umgangssprachlich: el bondi).",
+    "fr": "Chaque pays a son mot : au Mexique, « el camión » est le bus de ville, à Buenos Aires « el colectivo » (argot : el bondi)."
+   }
+  },
+  {
+   "id": "es-tomar-el-metro",
+   "text": "tomar el metro",
+   "kind": "phrase",
+   "translations": {
+    "en": "to take the metro / subway",
+    "bg": "хващам метрото",
+    "de": "die U-Bahn nehmen",
+    "fr": "prendre le métro"
+   },
+   "translationStatus": {
+    "en": "auto",
+    "bg": "auto",
+    "de": "auto",
+    "fr": "auto"
+   },
+   "slang": {
+    "es-ES": "coger el metro"
+   },
+   "notes": {
+    "en": "In Spain people say “coger el metro / el bus”. In Mexico and Argentina use “tomar”: there “coger” has a rude meaning.",
+    "bg": "В Испания казват „coger el metro / el bus“. В Мексико и Аржентина казвай „tomar“ – там „coger“ има неприлично значение.",
+    "de": "In Spanien sagt man „coger el metro / el bus“. In Mexiko und Argentinien lieber „tomar“ – dort ist „coger“ vulgär.",
+    "fr": "En Espagne on dit « coger el metro / el bus ». Au Mexique et en Argentine, dis « tomar » : là-bas, « coger » est vulgaire."
+   }
+  },
+  {
+   "id": "es-que-linea-va",
+   "text": "¿qué línea va al centro?",
+   "kind": "sentence",
+   "translations": {
+    "en": "which line goes to the centre?",
+    "bg": "коя линия отива до центъра?",
+    "de": "welche Linie fährt ins Zentrum?",
+    "fr": "quelle ligne va au centre ?"
+   },
+   "translationStatus": {
+    "en": "auto",
+    "bg": "auto",
+    "de": "auto",
+    "fr": "auto"
+   }
+  },
+  {
+   "id": "es-la-parada",
+   "text": "la parada",
+   "kind": "word",
+   "translations": {
+    "en": "the stop (bus, tram)",
+    "bg": "спирката",
+    "de": "die Haltestelle",
+    "fr": "l'arrêt (de bus, de tram)"
+   },
+   "translationStatus": {
+    "en": "auto",
+    "bg": "auto",
+    "de": "auto",
+    "fr": "auto"
+   },
+   "pos": "noun",
+   "gender": "f",
+   "notes": {
+    "en": "La parada del autobús = the bus stop. La próxima parada = the next stop.",
+    "bg": "La parada del autobús = автобусната спирка. La próxima parada = следващата спирка.",
+    "de": "La parada del autobús = die Bushaltestelle. La próxima parada = die nächste Haltestelle.",
+    "fr": "La parada del autobús = l'arrêt de bus. La próxima parada = le prochain arrêt."
+   }
+  },
+  {
+   "id": "es-me-bajo-en-la-proxima",
+   "text": "me bajo en la próxima",
+   "kind": "sentence",
+   "translations": {
+    "en": "I'm getting off at the next one",
+    "bg": "слизам на следващата",
+    "de": "ich steige an der nächsten aus",
+    "fr": "je descends au prochain arrêt"
+   },
+   "translationStatus": {
+    "en": "auto",
+    "bg": "auto",
+    "de": "auto",
+    "fr": "auto"
+   },
+   "native": "¿se baja? – sí, en la próxima",
+   "notes": {
+    "en": "On a crowded bus people ask “¿Se baja?” (Are you getting off?) to get past you to the door.",
+    "bg": "В претъпкан автобус хората питат „¿Se baja?“ (Слизате ли?), за да минат покрай теб към вратата.",
+    "de": "Im vollen Bus fragt man „¿Se baja?“ (Steigen Sie aus?), um an dir vorbei zur Tür zu kommen.",
+    "fr": "Dans un bus bondé, on demande « ¿Se baja? » (Vous descendez ?) pour passer jusqu'à la porte."
+   }
+  },
+  {
+   "id": "es-cuanto-se-tarda",
+   "text": "¿cuánto se tarda?",
+   "kind": "phrase",
+   "translations": {
+    "en": "how long does it take?",
+    "bg": "колко време отнема?",
+    "de": "wie lange dauert es?",
+    "fr": "combien de temps ça prend ?"
+   },
+   "translationStatus": {
+    "en": "auto",
+    "bg": "auto",
+    "de": "auto",
+    "fr": "auto"
+   },
+   "slang": {
+    "es-MX": "¿cuánto tiempo se hace?",
+    "es-CO": "¿cuánto se demora?"
+   },
+   "notes": {
+    "en": "¿Cuánto se tarda en metro? – Unos veinte minutos. (About twenty minutes.)",
+    "bg": "¿Cuánto se tarda en metro? – Unos veinte minutos. (Колко време отнема с метро? – Около двайсет минути.)",
+    "de": "¿Cuánto se tarda en metro? – Unos veinte minutos. (Etwa zwanzig Minuten.)",
+    "fr": "¿Cuánto se tarda en metro? – Unos veinte minutos. (Une vingtaine de minutes.)"
+   }
+  },
+  {
+   "id": "es-hay-que",
+   "text": "hay que…",
+   "kind": "phrase",
+   "translations": {
+    "en": "you have to… / one must… (in general)",
+    "bg": "трябва да… (по принцип, за всички)",
+    "de": "man muss…",
+    "fr": "il faut…"
+   },
+   "translationStatus": {
+    "en": "auto",
+    "bg": "auto",
+    "de": "auto",
+    "fr": "auto"
+   },
+   "notes": {
+    "en": "Impersonal: Hay que cambiar en Sol. = You have to change at Sol.",
+    "bg": "Безлично: Hay que cambiar en Sol. = Трябва да се прекачиш на Сол.",
+    "de": "Unpersönlich: Hay que cambiar en Sol. = Man muss in Sol umsteigen.",
+    "fr": "Impersonnel : Hay que cambiar en Sol. = Il faut changer à Sol."
+   }
+  },
+  {
+   "id": "es-tengo-que",
+   "text": "tengo que…",
+   "kind": "phrase",
+   "translations": {
+    "en": "I have to…",
+    "bg": "трябва да… (аз)",
+    "de": "ich muss…",
+    "fr": "je dois…"
+   },
+   "translationStatus": {
+    "en": "auto",
+    "bg": "auto",
+    "de": "auto",
+    "fr": "auto"
+   },
+   "notes": {
+    "en": "Personal: Tengo que comprar un billete. = I have to buy a ticket.",
+    "bg": "Лично: Tengo que comprar un billete. = Трябва да си купя билет.",
+    "de": "Persönlich: Tengo que comprar un billete. = Ich muss eine Fahrkarte kaufen.",
+    "fr": "Personnel : Tengo que comprar un billete. = Je dois acheter un billet."
+   }
+  },
+  {
+   "id": "es-tengo-una-reserva",
+   "text": "tengo una reserva a nombre de…",
+   "kind": "sentence",
+   "translations": {
+    "en": "I have a reservation under the name…",
+    "bg": "имам резервация на името на…",
+    "de": "ich habe eine Reservierung auf den Namen…",
+    "fr": "j'ai une réservation au nom de…"
+   },
+   "translationStatus": {
+    "en": "auto",
+    "bg": "auto",
+    "de": "auto",
+    "fr": "auto"
+   },
+   "slang": {
+    "es-MX": "tengo una reservación a nombre de…",
+    "es-CO": "tengo una reservación a nombre de…"
+   },
+   "notes": {
+    "en": "Spain says “la reserva”; in Mexico and much of Latin America you'll hear “la reservación”.",
+    "bg": "В Испания казват „la reserva“, а в Мексико и голяма част от Латинска Америка – „la reservación“.",
+    "de": "In Spanien sagt man „la reserva“, in Mexiko und weiten Teilen Lateinamerikas „la reservación“.",
+    "fr": "En Espagne on dit « la reserva » ; au Mexique et dans une grande partie de l'Amérique latine, « la reservación »."
+   }
+  },
+  {
+   "id": "es-una-habitacion-doble",
+   "text": "una habitación doble",
+   "kind": "phrase",
+   "translations": {
+    "en": "a double room",
+    "bg": "двойна стая",
+    "de": "ein Doppelzimmer",
+    "fr": "une chambre double"
+   },
+   "translationStatus": {
+    "en": "auto",
+    "bg": "auto",
+    "de": "auto",
+    "fr": "auto"
+   },
+   "slang": {
+    "es-MX": "un cuarto doble"
+   },
+   "notes": {
+    "en": "A single room = una habitación individual.",
+    "bg": "Единична стая = una habitación individual.",
+    "de": "Ein Einzelzimmer = una habitación individual.",
+    "fr": "Une chambre simple = una habitación individual."
+   }
+  },
+  {
+   "id": "es-la-llave",
+   "text": "la llave",
+   "kind": "word",
+   "translations": {
+    "en": "the key",
+    "bg": "ключът",
+    "de": "der Schlüssel",
+    "fr": "la clé"
+   },
+   "translationStatus": {
+    "en": "auto",
+    "bg": "auto",
+    "de": "auto",
+    "fr": "auto"
+   },
+   "pos": "noun",
+   "gender": "f",
+   "notes": {
+    "en": "Many hotels give you a card instead: la tarjeta de la habitación.",
+    "bg": "В много хотели вместо ключ дават карта: la tarjeta de la habitación.",
+    "de": "Viele Hotels geben dir stattdessen eine Karte: la tarjeta de la habitación.",
+    "fr": "Beaucoup d'hôtels donnent plutôt une carte : la tarjeta de la habitación."
+   }
+  },
+  {
+   "id": "es-esta-incluido-el-desayuno",
+   "text": "¿está incluido el desayuno?",
+   "kind": "sentence",
+   "translations": {
+    "en": "is breakfast included?",
+    "bg": "закуската включена ли е?",
+    "de": "ist das Frühstück inklusive?",
+    "fr": "le petit-déjeuner est compris ?"
+   },
+   "translationStatus": {
+    "en": "auto",
+    "bg": "auto",
+    "de": "auto",
+    "fr": "auto"
+   }
+  },
+  {
+   "id": "es-la-clave-del-wifi",
+   "text": "¿cuál es la clave del wifi?",
+   "kind": "sentence",
+   "translations": {
+    "en": "what's the wifi password?",
+    "bg": "каква е паролата за wifi-то?",
+    "de": "wie lautet das WLAN-Passwort?",
+    "fr": "quel est le code wifi ?"
+   },
+   "translationStatus": {
+    "en": "auto",
+    "bg": "auto",
+    "de": "auto",
+    "fr": "auto"
+   },
+   "native": "¿me pasas la clave del wifi?",
+   "notes": {
+    "en": "Also: la contraseña. Spaniards pronounce it “güifi”.",
+    "bg": "Казва се и la contraseña. Испанците го произнасят „гуифи“.",
+    "de": "Auch: la contraseña. Spanier sprechen es „güifi“ aus.",
+    "fr": "On dit aussi la contraseña. Les Espagnols prononcent « güifi »."
+   }
+  },
+  {
+   "id": "es-puedo-dejar-la-maleta",
+   "text": "¿puedo dejar la maleta aquí?",
+   "kind": "sentence",
+   "translations": {
+    "en": "can I leave my suitcase here?",
+    "bg": "може ли да оставя куфара тук?",
+    "de": "kann ich den Koffer hier lassen?",
+    "fr": "je peux laisser ma valise ici ?"
+   },
+   "translationStatus": {
+    "en": "auto",
+    "bg": "auto",
+    "de": "auto",
+    "fr": "auto"
+   },
+   "slang": {
+    "es-AR": "¿puedo dejar la valija acá?"
+   }
+  },
+  {
+   "id": "es-a-que-hora-dejar-habitacion",
+   "text": "¿a qué hora hay que dejar la habitación?",
+   "kind": "sentence",
+   "translations": {
+    "en": "what time is check-out?",
+    "bg": "до колко часа трябва да освободя стаята?",
+    "de": "bis wann muss ich das Zimmer räumen?",
+    "fr": "à quelle heure faut-il libérer la chambre ?"
+   },
+   "translationStatus": {
+    "en": "auto",
+    "bg": "auto",
+    "de": "auto",
+    "fr": "auto"
+   }
+  },
+  {
+   "id": "es-no-funciona",
+   "text": "no funciona…",
+   "kind": "phrase",
+   "translations": {
+    "en": "… doesn't work",
+    "bg": "… не работи",
+    "de": "… funktioniert nicht",
+    "fr": "… ne marche pas"
+   },
+   "translationStatus": {
+    "en": "auto",
+    "bg": "auto",
+    "de": "auto",
+    "fr": "auto"
+   },
+   "slang": {
+    "es-MX": "no sirve…",
+    "es-CO": "no sirve…"
+   },
+   "notes": {
+    "en": "No funciona el aire acondicionado. = The air conditioning doesn't work. In Mexico and Colombia: no sirve.",
+    "bg": "No funciona el aire acondicionado. = Климатикът не работи. В Мексико и Колумбия: no sirve.",
+    "de": "No funciona el aire acondicionado. = Die Klimaanlage geht nicht. In Mexiko und Kolumbien: no sirve.",
+    "fr": "No funciona el aire acondicionado. = La clim ne marche pas. Au Mexique et en Colombie : no sirve."
+   }
+  },
+  {
+   "id": "es-se-puede",
+   "text": "¿se puede…?",
+   "kind": "phrase",
+   "translations": {
+    "en": "is it possible to… / is it allowed to…?",
+    "bg": "може ли…? (позволено ли е)",
+    "de": "kann man… / darf man…?",
+    "fr": "on peut… ? / c'est possible de… ?"
+   },
+   "translationStatus": {
+    "en": "auto",
+    "bg": "auto",
+    "de": "auto",
+    "fr": "auto"
+   },
+   "notes": {
+    "en": "¿Se puede fumar aquí? = Is smoking allowed here? ¿Se puede? is also what you say when knocking on a door.",
+    "bg": "¿Se puede fumar aquí? = Може ли да се пуши тук? „¿Se puede?“ казваш и когато чукаш на врата.",
+    "de": "¿Se puede fumar aquí? = Darf man hier rauchen? „¿Se puede?“ sagt man auch, wenn man an eine Tür klopft.",
+    "fr": "¿Se puede fumar aquí? = On peut fumer ici ? « ¿Se puede? » se dit aussi en frappant à une porte."
+   }
+  },
+  {
+   "id": "es-el-ascensor",
+   "text": "el ascensor",
+   "kind": "word",
+   "translations": {
+    "en": "the lift / elevator",
+    "bg": "асансьорът",
+    "de": "der Aufzug",
+    "fr": "l'ascenseur"
+   },
+   "translationStatus": {
+    "en": "auto",
+    "bg": "auto",
+    "de": "auto",
+    "fr": "auto"
+   },
+   "pos": "noun",
+   "gender": "m",
+   "slang": {
+    "es-MX": "el elevador"
+   }
+  },
+  {
+   "id": "es-que-bola",
+   "text": "¿qué bolá?",
+   "kind": "phrase",
+   "translations": {
+    "en": "what's up? (Cuba)",
+    "bg": "как е? какво става? (Куба)",
+    "de": "was geht? (Kuba)",
+    "fr": "quoi de neuf ? (Cuba)"
+   },
+   "translationStatus": {
+    "en": "auto",
+    "bg": "auto",
+    "de": "auto",
+    "fr": "auto"
+   },
+   "notes": {
+    "en": "The typical Cuban greeting among friends: ¿Qué bolá, asere? – Aquí, en la lucha. (Getting by.)",
+    "bg": "Типичният кубински поздрав между приятели: ¿Qué bolá, asere? – Aquí, en la lucha. (Бутаме я някак.)",
+    "de": "Der typische kubanische Gruß unter Freunden: ¿Qué bolá, asere? – Aquí, en la lucha. (Man schlägt sich durch.)",
+    "fr": "La salutation cubaine typique entre amis : ¿Qué bolá, asere? – Aquí, en la lucha. (On se débrouille.)"
+   }
+  },
+  {
+   "id": "es-la-guagua",
+   "text": "la guagua",
+   "kind": "word",
+   "translations": {
+    "en": "the bus (Cuba, Canary Islands, Puerto Rico)",
+    "bg": "автобусът (Куба, Канарските острови, Пуерто Рико)",
+    "de": "der Bus (Kuba, Kanaren, Puerto Rico)",
+    "fr": "le bus (Cuba, Canaries, Porto Rico)"
+   },
+   "translationStatus": {
+    "en": "auto",
+    "bg": "auto",
+    "de": "auto",
+    "fr": "auto"
+   },
+   "pos": "noun",
+   "gender": "f",
+   "notes": {
+    "en": "Careful: in Chile and the Andes “la guagua” means a baby!",
+    "bg": "Внимание: в Чили и Андите „la guagua“ значи бебе!",
+    "de": "Vorsicht: In Chile und den Anden heißt „la guagua“ Baby!",
+    "fr": "Attention : au Chili et dans les Andes, « la guagua » veut dire bébé !"
+   }
+  },
+  {
+   "id": "es-asere",
+   "text": "asere",
+   "kind": "word",
+   "translations": {
+    "en": "mate, buddy (Cuba)",
+    "bg": "приятелче, братле (Куба)",
+    "de": "Kumpel (Kuba)",
+    "fr": "mon pote (Cuba)"
+   },
+   "translationStatus": {
+    "en": "auto",
+    "bg": "auto",
+    "de": "auto",
+    "fr": "auto"
+   },
+   "notes": {
+    "en": "Very informal, used between friends – like “tío” in Spain or “parce” in Colombia.",
+    "bg": "Много неформално, между приятели – като „tío“ в Испания или „parce“ в Колумбия.",
+    "de": "Sehr locker, unter Freunden – wie „tío“ in Spanien oder „parce“ in Kolumbien.",
+    "fr": "Très familier, entre amis – comme « tío » en Espagne ou « parce » en Colombie."
+   }
   }
  ],
  "grammarNotes": [
@@ -3365,6 +3913,38 @@
     "de": "**ir a + Infinitiv** = etwas vorhaben, die nahe Zukunft:\n\n- **voy a** descansar · **vas a** salir · **va a** llover\n- **vamos a** ir a la playa · **vais a** venir · **van a** comer\n\nDas **Wetter** nutzt drei verschiedene Verben:\n\n- **hace** + Nomen: hace sol, hace calor, hace frío, hace viento, hace buen / mal tiempo\n- **está** + -ndo / -do: está lloviendo, está nevando (es schneit), está nublado\n- **hay** + Nomen: hay niebla (Nebel), hay tormenta (Gewitter)\n\nKombiniert: **Si llueve, vamos a ir** al cine.",
     "fr": "**ir a + infinitif** = le futur proche, comme « aller + infinitif » :\n\n- **voy a** descansar · **vas a** salir · **va a** llover\n- **vamos a** ir a la playa · **vais a** venir · **van a** comer\n\nLa **météo** utilise trois verbes différents :\n\n- **hace** + nom : hace sol, hace calor, hace frío, hace viento, hace buen / mal tiempo\n- **está** + -ndo / -do : está lloviendo, está nevando (il neige), está nublado\n- **hay** + nom : hay niebla (du brouillard), hay tormenta (un orage)\n\nOn combine : **Si llueve, vamos a ir** al cine."
    }
+  },
+  {
+   "id": "es-g-tener-que",
+   "level": "A1",
+   "title": {
+    "en": "Tener que / hay que – saying what you have to do",
+    "bg": "Tener que / hay que – как казваме, че трябва да направим нещо",
+    "de": "Tener que / hay que – sagen, was man tun muss",
+    "fr": "Tener que / hay que – dire ce qu'on doit faire"
+   },
+   "body": {
+    "en": "**tener que + infinitive** = someone has to do something:\n\n- **tengo que** comprar un billete · **tienes que** cambiar · **tiene que** esperar\n- **tenemos que** salir · **tenéis que** venir · **tienen que** bajar\n\n**hay que + infinitive** = you have to / one must (general, no person):\n\n- **Hay que** cambiar de línea en Sol.\n- Para entrar **hay que** tener billete.\n\nAsking how long: **¿Cuánto se tarda?** – Se tarda media hora. (It takes half an hour.)",
+    "bg": "**tener que + инфинитив** = някой трябва да направи нещо:\n\n- **tengo que** comprar un billete (трябва да си купя билет) · **tienes que** cambiar (трябва да се прекачиш) · **tiene que** esperar (трябва да чака)\n- **tenemos que** salir · **tenéis que** venir · **tienen que** bajar\n\n**hay que + инфинитив** = трябва (изобщо, без конкретно лице):\n\n- **Hay que** cambiar de línea en Sol. = На Сол трябва да се смени линията.\n- Para entrar **hay que** tener billete. = За да влезеш, трябва да имаш билет.\n\nКак питаме колко време отнема: **¿Cuánto se tarda?** – Se tarda media hora. (Отнема половин час.)",
+    "de": "**tener que + Infinitiv** = jemand muss etwas tun:\n\n- **tengo que** comprar un billete · **tienes que** cambiar · **tiene que** esperar\n- **tenemos que** salir · **tenéis que** venir · **tienen que** bajar\n\n**hay que + Infinitiv** = man muss (allgemein, ohne Person):\n\n- **Hay que** cambiar de línea en Sol.\n- Para entrar **hay que** tener billete.\n\nNach der Dauer fragen: **¿Cuánto se tarda?** – Se tarda media hora. (Es dauert eine halbe Stunde.)",
+    "fr": "**tener que + infinitif** = quelqu'un doit faire quelque chose :\n\n- **tengo que** comprar un billete · **tienes que** cambiar · **tiene que** esperar\n- **tenemos que** salir · **tenéis que** venir · **tienen que** bajar\n\n**hay que + infinitif** = il faut (en général, sans personne précise) :\n\n- **Hay que** cambiar de línea en Sol.\n- Para entrar **hay que** tener billete.\n\nDemander la durée : **¿Cuánto se tarda?** – Se tarda media hora. (Ça prend une demi-heure.)"
+   }
+  },
+  {
+   "id": "es-g-poder",
+   "level": "A1",
+   "title": {
+    "en": "Poder – asking if you can",
+    "bg": "Poder – как питаме „може ли“",
+    "de": "Poder – fragen, ob man darf",
+    "fr": "Poder – demander si on peut"
+   },
+   "body": {
+    "en": "**poder** (o → ue) + infinitive = can / be able to:\n\n- **puedo** · **puedes** · **puede**\n- **podemos** · **podéis** · **pueden**\n\nThree polite ways to ask:\n\n- **¿Puedo** dejar la maleta aquí? – Can I…? (permission for you)\n- **¿Me puede** ayudar, por favor? – Could you (usted) help me?\n- **¿Se puede** pagar con tarjeta? – Is it possible to…? (in general)\n\nNo puedo = I can't: Lo siento, no puedo.",
+    "bg": "**poder** (o → ue) + инфинитив = мога:\n\n- **puedo** (мога) · **puedes** (можеш) · **puede** (може)\n- **podemos** (можем) · **podéis** (можете) · **pueden** (могат)\n\nТри учтиви начина да попиташ:\n\n- **¿Puedo** dejar la maleta aquí? – Може ли да…? (разрешение за теб)\n- **¿Me puede** ayudar, por favor? – Бихте ли ми помогнали? (към usted)\n- **¿Se puede** pagar con tarjeta? – Може ли да се плати с карта? (по принцип)\n\nNo puedo = не мога: Lo siento, no puedo. (Съжалявам, не мога.)",
+    "de": "**poder** (o → ue) + Infinitiv = können / dürfen:\n\n- **puedo** · **puedes** · **puede**\n- **podemos** · **podéis** · **pueden**\n\nDrei höfliche Fragen:\n\n- **¿Puedo** dejar la maleta aquí? – Darf ich…? (Erlaubnis für dich)\n- **¿Me puede** ayudar, por favor? – Können Sie mir helfen? (usted)\n- **¿Se puede** pagar con tarjeta? – Kann man…? (allgemein)\n\nNo puedo = ich kann nicht: Lo siento, no puedo.",
+    "fr": "**poder** (o → ue) + infinitif = pouvoir :\n\n- **puedo** · **puedes** · **puede**\n- **podemos** · **podéis** · **pueden**\n\nTrois façons polies de demander :\n\n- **¿Puedo** dejar la maleta aquí? – Je peux… ? (permission pour toi)\n- **¿Me puede** ayudar, por favor? – Vous pouvez m'aider ? (usted)\n- **¿Se puede** pagar con tarjeta? – On peut… ? (en général)\n\nNo puedo = je ne peux pas : Lo siento, no puedo."
+   }
   }
  ],
  "cultureNotes": [
@@ -3482,6 +4062,21 @@
     "bg": "Чилийците говорят бързо и често „гълтат“ крайното „s“: ¿cómo estái? вместо ¿cómo estás? Любимата им думичка е „po“ (от „pues“): sí po (ами да), ya po (хайде де), no po (ами не). Само „ya“ значи „добре, окей“. Почти във всяко изречение ще чуеш „¿cachai?“, а „al tiro“ – когато нещо става веднага. Късно следобед много семейства „toman once“ – чай с хляб, авокадо и сирене – вместо обилна вечеря. А от почти всяко място в Сантяго се виждат заснежените Анди.",
     "de": "Chilenen sprechen schnell und verschlucken oft das End-„s“: ¿cómo estái? statt ¿cómo estás? Ihr Lieblingswörtchen ist „po“ (von „pues“): sí po, ya po, no po. „Ya“ allein heißt OK. „¿Cachai?“ hört man in fast jedem Satz und „al tiro“, wenn etwas sofort passiert. Am späten Nachmittag „toman once“ viele Familien – Tee mit Brot, Avocado und Käse – statt eines großen Abendessens. Und fast überall in Santiago sieht man die verschneiten Anden.",
     "fr": "Les Chiliens parlent vite et avalent souvent le « s » final : ¿cómo estái? au lieu de ¿cómo estás? Leur petit mot préféré est « po » (de « pues ») : sí po, ya po, no po. « Ya » tout seul veut dire OK. On entend « ¿cachai? » dans presque chaque phrase et « al tiro » quand quelque chose se passe tout de suite. En fin d'après-midi, beaucoup de familles « toman once » – thé, pain, avocat et fromage – au lieu d'un gros dîner. Et de presque partout à Santiago, on voit les Andes enneigées."
+   }
+  },
+  {
+   "id": "es-c-cuba",
+   "title": {
+    "en": "¿Qué bolá? – Cuban Spanish and the casa particular",
+    "bg": "¿Qué bolá? – кубинският испански и „casa particular“",
+    "de": "¿Qué bolá? – kubanisches Spanisch und die Casa particular",
+    "fr": "¿Qué bolá? – l'espagnol de Cuba et la casa particular"
+   },
+   "body": {
+    "en": "Cubans speak fast and musically: final “s” often disappears and “para” becomes “pa'”. Friends greet each other with “¿Qué bolá, asere?”. The bus is “la guagua”, and when you join a queue you ask “¿El último?” – who's last? – so you know whom to follow. Many visitors stay in a casa particular: a room in a family home licensed to take guests, with breakfast at the family table – the best way to practise your Spanish. In the evening, people meet on the Malecón, Havana's long seafront wall, to talk, fish and watch the sunset.",
+    "bg": "Кубинците говорят бързо и напевно: крайното „s“ често изчезва, а „para“ става „pa'“. Приятелите се поздравяват с „¿Qué bolá, asere?“. Автобусът е „la guagua“, а когато се нареждаш на опашка, питаш „¿El último?“ – кой е последен? – за да знаеш след кого си. Много туристи отсядат в casa particular: стая в семеен дом с разрешение да приема гости, със закуска на семейната маса – най-добрият начин да упражняваш испанския си. Вечер хората се събират на Малекона, дългата крайбрежна стена на Хавана, за да си говорят, да ловят риба и да гледат залеза.",
+    "de": "Kubaner sprechen schnell und melodisch: Das End-„s“ verschwindet oft, und aus „para“ wird „pa'“. Freunde begrüßen sich mit „¿Qué bolá, asere?“. Der Bus heißt „la guagua“, und wenn du dich in eine Schlange stellst, fragst du „¿El último?“ – wer ist der Letzte? –, damit du weißt, hinter wem du bist. Viele Reisende wohnen in einer Casa particular: ein Zimmer bei einer Familie mit Lizenz für Gäste, Frühstück am Familientisch inklusive – die beste Spanischübung. Abends trifft man sich am Malecón, Havannas langer Uferpromenade, um zu reden, zu angeln und den Sonnenuntergang zu sehen.",
+    "fr": "Les Cubains parlent vite et en chantant : le « s » final disparaît souvent et « para » devient « pa' ». Entre amis, on se salue avec « ¿Qué bolá, asere? ». Le bus, c'est « la guagua », et quand tu rejoins une file d'attente, tu demandes « ¿El último? » – qui est le dernier ? – pour savoir derrière qui tu es. Beaucoup de voyageurs logent dans une casa particular : une chambre chez une famille autorisée à recevoir des hôtes, avec le petit-déjeuner à la table familiale – le meilleur moyen de pratiquer ton espagnol. Le soir, on se retrouve sur le Malecón, la longue digue du front de mer de La Havane, pour parler, pêcher et regarder le coucher du soleil."
    }
   }
  ],
@@ -5116,6 +5711,302 @@
      }
     }
    ]
+  },
+  {
+   "id": "es-a1-15",
+   "level": "A1",
+   "section": "core",
+   "title": {
+    "en": "¿Cómo llego? – Getting around town",
+    "bg": "¿Cómo llego? – Придвижване из града",
+    "de": "¿Cómo llego? – Unterwegs in der Stadt",
+    "fr": "¿Cómo llego? – Se déplacer en ville"
+   },
+   "description": {
+    "en": "Buy a ticket, find the right line and get off at the right stop – plus the bus has a different name in every country",
+    "bg": "Купи билет, намери правилната линия и слез на точната спирка – а автобусът има различно име във всяка страна",
+    "de": "Fahrkarte kaufen, die richtige Linie finden und an der richtigen Haltestelle aussteigen – und der Bus heißt in jedem Land anders",
+    "fr": "Acheter un billet, trouver la bonne ligne et descendre au bon arrêt – et le bus a un nom différent dans chaque pays"
+   },
+   "items": [
+    "es-el-billete",
+    "es-de-ida-y-vuelta",
+    "es-el-autobus",
+    "es-tomar-el-metro",
+    "es-que-linea-va",
+    "es-la-parada",
+    "es-me-bajo-en-la-proxima",
+    "es-cuanto-se-tarda",
+    "es-hay-que",
+    "es-tengo-que"
+   ],
+   "grammar": [
+    "es-g-tener-que"
+   ],
+   "exercises": [
+    {
+     "type": "fill_blank",
+     "prompt": "Para ir al museo ___ que cambiar de línea.",
+     "answer": "hay",
+     "options": [
+      "hay",
+      "está",
+      "es"
+     ],
+     "itemId": "es-hay-que",
+     "explanation": {
+      "en": "A general rule for everybody → hay que + infinitive.",
+      "bg": "Общо правило за всички → hay que + инфинитив.",
+      "de": "Eine allgemeine Regel für alle → hay que + Infinitiv.",
+      "fr": "Une règle générale pour tout le monde → hay que + infinitif."
+     }
+    },
+    {
+     "type": "fill_blank",
+     "prompt": "Yo ___ que comprar un billete.",
+     "answer": "tengo",
+     "options": [
+      "tengo",
+      "tiene",
+      "hay"
+     ],
+     "itemId": "es-tengo-que",
+     "explanation": {
+      "en": "With a person (yo) → tener que: tengo que, tienes que, tiene que…",
+      "bg": "С конкретно лице (yo) → tener que: tengo que, tienes que, tiene que…",
+      "de": "Mit Person (yo) → tener que: tengo que, tienes que, tiene que…",
+      "fr": "Avec une personne (yo) → tener que : tengo que, tienes que, tiene que…"
+     }
+    },
+    {
+     "type": "fill_blank",
+     "prompt": "Un billete de ida y ___, por favor.",
+     "answer": "vuelta",
+     "options": [
+      "vuelta",
+      "parada",
+      "línea"
+     ],
+     "itemId": "es-de-ida-y-vuelta"
+    },
+    {
+     "type": "choose",
+     "prompt": {
+      "en": "Your friend in Buenos Aires says: “Vamos en bondi.” How are you going?",
+      "bg": "Приятел от Буенос Айрес казва: „Vamos en bondi.“ С какво ще пътувате?",
+      "de": "Dein Freund in Buenos Aires sagt: „Vamos en bondi.“ Womit fahrt ihr?",
+      "fr": "Ton ami à Buenos Aires dit : « Vamos en bondi. » Comment vous y allez ?"
+     },
+     "options": [
+      {
+       "en": "By bus",
+       "bg": "С автобус",
+       "de": "Mit dem Bus",
+       "fr": "En bus"
+      },
+      {
+       "en": "By taxi",
+       "bg": "С такси",
+       "de": "Mit dem Taxi",
+       "fr": "En taxi"
+      },
+      {
+       "en": "On foot",
+       "bg": "Пеша",
+       "de": "Zu Fuß",
+       "fr": "À pied"
+      }
+     ],
+     "answer": {
+      "en": "By bus",
+      "bg": "С автобус",
+      "de": "Mit dem Bus",
+      "fr": "En bus"
+     },
+     "itemId": "es-el-autobus",
+     "explanation": {
+      "en": "In Argentina the bus is “el colectivo”, or informally “el bondi”. In Mexico it's “el camión”.",
+      "bg": "В Аржентина автобусът е „el colectivo“, а разговорно – „el bondi“. В Мексико е „el camión“.",
+      "de": "In Argentinien heißt der Bus „el colectivo“, locker „el bondi“. In Mexiko „el camión“.",
+      "fr": "En Argentine, le bus c'est « el colectivo », familièrement « el bondi ». Au Mexique, « el camión »."
+     }
+    },
+    {
+     "type": "choose",
+     "prompt": {
+      "en": "You only want to go there, not come back. Which ticket do you ask for?",
+      "bg": "Искаш само да отидеш, без да се връщаш. Какъв билет искаш?",
+      "de": "Du willst nur hin, nicht zurück. Welche Fahrkarte verlangst du?",
+      "fr": "Tu veux seulement y aller, pas revenir. Quel billet demandes-tu ?"
+     },
+     "options": [
+      "solo de ida",
+      "de ida y vuelta",
+      "la parada"
+     ],
+     "answer": "solo de ida",
+     "itemId": "es-de-ida-y-vuelta"
+    },
+    {
+     "type": "order_words",
+     "sentence": "me bajo en la próxima parada",
+     "itemId": "es-me-bajo-en-la-proxima",
+     "translation": {
+      "en": "I'm getting off at the next stop",
+      "bg": "слизам на следващата спирка",
+      "de": "ich steige an der nächsten Haltestelle aus",
+      "fr": "je descends au prochain arrêt"
+     }
+    }
+   ]
+  },
+  {
+   "id": "es-a1-16",
+   "level": "A1",
+   "section": "core",
+   "title": {
+    "en": "En el hotel – Checking in",
+    "bg": "En el hotel – Настаняване в хотел",
+    "de": "En el hotel – Einchecken",
+    "fr": "En el hotel – À la réception"
+   },
+   "description": {
+    "en": "Check in, ask about breakfast and wifi, leave your bags and complain politely when something doesn't work",
+    "bg": "Настани се, попитай за закуската и wifi-то, остави багажа и се оплачи учтиво, когато нещо не работи",
+    "de": "Einchecken, nach Frühstück und WLAN fragen, Gepäck abgeben und höflich reklamieren, wenn etwas nicht funktioniert",
+    "fr": "Faire le check-in, demander le petit-déjeuner et le wifi, laisser ses bagages et se plaindre poliment quand quelque chose ne marche pas"
+   },
+   "items": [
+    "es-tengo-una-reserva",
+    "es-una-habitacion-doble",
+    "es-la-llave",
+    "es-esta-incluido-el-desayuno",
+    "es-la-clave-del-wifi",
+    "es-puedo-dejar-la-maleta",
+    "es-a-que-hora-dejar-habitacion",
+    "es-no-funciona",
+    "es-se-puede",
+    "es-el-ascensor"
+   ],
+   "grammar": [
+    "es-g-poder"
+   ],
+   "exercises": [
+    {
+     "type": "fill_blank",
+     "prompt": "Perdone, ¿me ___ ayudar con la maleta?",
+     "answer": "puede",
+     "alternatives": [
+      "pueden"
+     ],
+     "options": [
+      "puede",
+      "puedo",
+      "poder"
+     ],
+     "itemId": "es-se-puede",
+     "explanation": {
+      "en": "Asking someone (usted) to do something: ¿Me puede…?",
+      "bg": "Молба към някого (usted): ¿Me puede…? = Бихте ли ми…?",
+      "de": "Jemanden (usted) um etwas bitten: ¿Me puede…?",
+      "fr": "Demander à quelqu'un (usted) : ¿Me puede… ?"
+     }
+    },
+    {
+     "type": "fill_blank",
+     "prompt": "Tengo una ___ a nombre de García.",
+     "answer": "reserva",
+     "alternatives": [
+      "reservación"
+     ],
+     "options": [
+      "reserva",
+      "llave",
+      "parada"
+     ],
+     "itemId": "es-tengo-una-reserva"
+    },
+    {
+     "type": "fill_blank",
+     "prompt": "Perdone, no ___ el aire acondicionado.",
+     "answer": "funciona",
+     "options": [
+      "funciona",
+      "está",
+      "hay"
+     ],
+     "itemId": "es-no-funciona"
+    },
+    {
+     "type": "choose",
+     "prompt": {
+      "en": "In a hotel in Mexico the receptionist says: “El elevador está a la derecha.” What is on the right?",
+      "bg": "В хотел в Мексико рецепционистката казва: „El elevador está a la derecha.“ Какво има вдясно?",
+      "de": "In einem Hotel in Mexiko sagt die Rezeptionistin: „El elevador está a la derecha.“ Was ist rechts?",
+      "fr": "Dans un hôtel au Mexique, la réceptionniste dit : « El elevador está a la derecha. » Qu'est-ce qui est à droite ?"
+     },
+     "options": [
+      {
+       "en": "The lift",
+       "bg": "Асансьорът",
+       "de": "Der Aufzug",
+       "fr": "L'ascenseur"
+      },
+      {
+       "en": "The exit",
+       "bg": "Изходът",
+       "de": "Der Ausgang",
+       "fr": "La sortie"
+      },
+      {
+       "en": "The breakfast room",
+       "bg": "Залата за закуска",
+       "de": "Der Frühstücksraum",
+       "fr": "La salle du petit-déjeuner"
+      }
+     ],
+     "answer": {
+      "en": "The lift",
+      "bg": "Асансьорът",
+      "de": "Der Aufzug",
+      "fr": "L'ascenseur"
+     },
+     "itemId": "es-el-ascensor",
+     "explanation": {
+      "en": "Spain: el ascensor. Mexico: el elevador.",
+      "bg": "В Испания: el ascensor. В Мексико: el elevador.",
+      "de": "Spanien: el ascensor. Mexiko: el elevador.",
+      "fr": "Espagne : el ascensor. Mexique : el elevador."
+     }
+    },
+    {
+     "type": "choose",
+     "prompt": {
+      "en": "How do you ask whether smoking is allowed on the terrace?",
+      "bg": "Как ще попиташ дали може да се пуши на терасата?",
+      "de": "Wie fragst du, ob man auf der Terrasse rauchen darf?",
+      "fr": "Comment demander si on peut fumer sur la terrasse ?"
+     },
+     "options": [
+      "¿Se puede fumar en la terraza?",
+      "¿Está fumar en la terraza?",
+      "¿Hay que fumar en la terraza?"
+     ],
+     "answer": "¿Se puede fumar en la terraza?",
+     "itemId": "es-se-puede"
+    },
+    {
+     "type": "order_words",
+     "sentence": "el desayuno está incluido",
+     "itemId": "es-esta-incluido-el-desayuno",
+     "translation": {
+      "en": "breakfast is included",
+      "bg": "закуската е включена",
+      "de": "das Frühstück ist inklusive",
+      "fr": "le petit-déjeuner est compris"
+     }
+    }
+   ]
   }
  ],
  "phrasePacks": [
@@ -5920,6 +6811,324 @@
       "bg": "Дадено тогава! Хайде под душа, че вече е късно!",
       "de": "Abgemacht! Los, ab unter die Dusche, es ist schon spät!",
       "fr": "Marché conclu ! Allez, file sous la douche, il est déjà tard !"
+     }
+    }
+   ]
+  },
+  {
+   "id": "es-d-habana",
+   "level": "A1",
+   "icon": "🏨",
+   "title": {
+    "en": "Checking in at a casa particular in Havana",
+    "bg": "Настаняване в casa particular в Хавана",
+    "de": "Ankunft in einer Casa particular in Havanna",
+    "fr": "Arrivée dans une casa particular à La Havane"
+   },
+   "situation": {
+    "en": "You've just arrived in Havana with your bag. Yamilé, the owner of the family guesthouse, opens the door.",
+    "bg": "Току-що пристигаш в Хавана с багажа си. Ямиле, собственичката на семейната къща за гости, отваря вратата.",
+    "de": "Du bist gerade mit deiner Tasche in Havanna angekommen. Yamilé, die Besitzerin der Familienpension, öffnet die Tür.",
+    "fr": "Tu viens d'arriver à La Havane avec ton sac. Yamilé, la propriétaire de la maison d'hôtes familiale, ouvre la porte."
+   },
+   "speakers": {
+    "yamile": {
+     "name": "Yamilé",
+     "accessory": "sombrero"
+    },
+    "you": {
+     "name": "Tú",
+     "accessory": "sombrero"
+    }
+   },
+   "lines": [
+    {
+     "speaker": "yamile",
+     "text": "¡Buenas! Bienvenido a La Habana. ¿Usted es…?",
+     "translations": {
+      "en": "Hello! Welcome to Havana. And you are…?",
+      "bg": "Здравейте! Добре дошли в Хавана. Вие сте…?",
+      "de": "Hallo! Willkommen in Havanna. Und Sie sind…?",
+      "fr": "Bonjour ! Bienvenue à La Havane. Vous êtes… ?"
+     }
+    },
+    {
+     "speaker": "you",
+     "text": "",
+     "translations": {},
+     "choices": [
+      {
+       "text": "Sí, hola. Tengo una reserva a nombre de Petrov.",
+       "correct": true,
+       "translations": {
+        "en": "Yes, hello. I have a reservation under the name Petrov.",
+        "bg": "Да, здравейте. Имам резервация на името на Петров.",
+        "de": "Ja, hallo. Ich habe eine Reservierung auf den Namen Petrov.",
+        "fr": "Oui, bonjour. J'ai une réservation au nom de Petrov."
+       }
+      },
+      {
+       "text": "Me bajo en la próxima.",
+       "correct": false,
+       "translations": {
+        "en": "I'm getting off at the next one.",
+        "bg": "Слизам на следващата.",
+        "de": "Ich steige an der nächsten aus.",
+        "fr": "Je descends au prochain arrêt."
+       },
+       "feedback": {
+        "en": "That's for the bus – you've already arrived! Tell her your name and that you have a booking.",
+        "bg": "Това е за автобуса – ти вече си пристигнал! Кажи си името и че имаш резервация.",
+        "de": "Das sagt man im Bus – du bist schon da! Sag deinen Namen und dass du reserviert hast.",
+        "fr": "Ça, c'est pour le bus – tu es déjà arrivé ! Dis ton nom et que tu as une réservation."
+       }
+      },
+      {
+       "text": "Hace sol.",
+       "correct": false,
+       "translations": {
+        "en": "It's sunny.",
+        "bg": "Слънчево е.",
+        "de": "Die Sonne scheint.",
+        "fr": "Il y a du soleil."
+       },
+       "feedback": {
+        "en": "True in Havana almost every day! But she wants to know who you are.",
+        "bg": "В Хавана е вярно почти всеки ден! Но тя иска да знае кой си.",
+        "de": "In Havanna fast jeden Tag wahr! Aber sie möchte wissen, wer du bist.",
+        "fr": "Vrai presque tous les jours à La Havane ! Mais elle veut savoir qui tu es."
+       }
+      }
+     ]
+    },
+    {
+     "speaker": "yamile",
+     "text": "¡Ah, sí! Una habitación doble para tres noches. ¿Llegó en taxi o en guagua?",
+     "translations": {
+      "en": "Ah, yes! A double room for three nights. Did you come by taxi or by bus?",
+      "bg": "А, да! Двойна стая за три нощувки. С такси ли дойдохте, или с автобус?",
+      "de": "Ah ja! Ein Doppelzimmer für drei Nächte. Sind Sie mit dem Taxi oder mit dem Bus gekommen?",
+      "fr": "Ah oui ! Une chambre double pour trois nuits. Vous êtes venu en taxi ou en bus ?"
+     }
+    },
+    {
+     "speaker": "you",
+     "text": "",
+     "translations": {},
+     "choices": [
+      {
+       "text": "En taxi, desde el aeropuerto.",
+       "correct": true,
+       "translations": {
+        "en": "By taxi, from the airport.",
+        "bg": "С такси, от летището.",
+        "de": "Mit dem Taxi, vom Flughafen.",
+        "fr": "En taxi, depuis l'aéroport."
+       }
+      },
+      {
+       "text": "De ida y vuelta.",
+       "correct": false,
+       "translations": {
+        "en": "Return.",
+        "bg": "Двупосочен.",
+        "de": "Hin und zurück.",
+        "fr": "Aller-retour."
+       },
+       "feedback": {
+        "en": "That's a kind of ticket. She's asking how you got here – “la guagua” is the bus in Cuba.",
+        "bg": "Това е вид билет. Тя пита как си дошъл – „la guagua“ в Куба е автобусът.",
+        "de": "Das ist eine Fahrkartenart. Sie fragt, wie du hergekommen bist – „la guagua“ ist auf Kuba der Bus.",
+        "fr": "Ça, c'est un type de billet. Elle demande comment tu es venu – « la guagua », c'est le bus à Cuba."
+       }
+      },
+      {
+       "text": "Tengo que comprar un billete.",
+       "correct": false,
+       "translations": {
+        "en": "I have to buy a ticket.",
+        "bg": "Трябва да си купя билет.",
+        "de": "Ich muss eine Fahrkarte kaufen.",
+        "fr": "Je dois acheter un billet."
+       },
+       "feedback": {
+        "en": "You're already here – no ticket needed! Just say how you came.",
+        "bg": "Вече си тук – не ти трябва билет! Просто кажи как дойде.",
+        "de": "Du bist schon da – keine Fahrkarte nötig! Sag einfach, wie du gekommen bist.",
+        "fr": "Tu es déjà là – pas besoin de billet ! Dis juste comment tu es venu."
+       }
+      }
+     ]
+    },
+    {
+     "speaker": "yamile",
+     "text": "Muy bien. Aquí tiene la llave. El desayuno está incluido: fruta, pan y café cubano.",
+     "translations": {
+      "en": "Very good. Here's your key. Breakfast is included: fruit, bread and Cuban coffee.",
+      "bg": "Много добре. Ето ви ключа. Закуската е включена: плодове, хляб и кубинско кафе.",
+      "de": "Sehr gut. Hier ist Ihr Schlüssel. Das Frühstück ist inklusive: Obst, Brot und kubanischer Kaffee.",
+      "fr": "Très bien. Voici votre clé. Le petit-déjeuner est compris : fruits, pain et café cubain."
+     }
+    },
+    {
+     "speaker": "you",
+     "text": "",
+     "translations": {},
+     "choices": [
+      {
+       "text": "¡Qué bien! ¿A qué hora es el desayuno?",
+       "correct": true,
+       "translations": {
+        "en": "Great! What time is breakfast?",
+        "bg": "Чудесно! В колко часа е закуската?",
+        "de": "Super! Um wie viel Uhr gibt es Frühstück?",
+        "fr": "Super ! Le petit-déjeuner est à quelle heure ?"
+       }
+      },
+      {
+       "text": "No funciona la llave.",
+       "correct": false,
+       "translations": {
+        "en": "The key doesn't work.",
+        "bg": "Ключът не работи.",
+        "de": "Der Schlüssel funktioniert nicht.",
+        "fr": "La clé ne marche pas."
+       },
+       "feedback": {
+        "en": "You haven't even tried it yet! Say something about the breakfast.",
+        "bg": "Още не си го пробвал! Кажи нещо за закуската.",
+        "de": "Du hast ihn noch gar nicht ausprobiert! Sag etwas zum Frühstück.",
+        "fr": "Tu ne l'as même pas encore essayée ! Dis quelque chose sur le petit-déjeuner."
+       }
+      },
+      {
+       "text": "Solo estoy mirando, gracias.",
+       "correct": false,
+       "translations": {
+        "en": "I'm just looking, thanks.",
+        "bg": "Само разглеждам, благодаря.",
+        "de": "Ich schaue nur, danke.",
+        "fr": "Je regarde seulement, merci."
+       },
+       "feedback": {
+        "en": "That's for shops – here you're a guest in her home.",
+        "bg": "Това се казва в магазин – тук си гост в дома ѝ.",
+        "de": "Das sagt man im Laden – hier bist du Gast bei ihr zu Hause.",
+        "fr": "Ça se dit dans un magasin – ici, tu es invité chez elle."
+       }
+      }
+     ]
+    },
+    {
+     "speaker": "yamile",
+     "text": "De ocho a diez, en la terraza. ¿Necesita algo más?",
+     "translations": {
+      "en": "From eight to ten, on the terrace. Do you need anything else?",
+      "bg": "От осем до десет, на терасата. Трябва ли ви още нещо?",
+      "de": "Von acht bis zehn, auf der Terrasse. Brauchen Sie noch etwas?",
+      "fr": "De huit à dix heures, sur la terrasse. Vous avez besoin d'autre chose ?"
+     }
+    },
+    {
+     "speaker": "you",
+     "text": "",
+     "translations": {},
+     "choices": [
+      {
+       "text": "Sí, ¿puedo dejar la maleta aquí? Quiero ir al Malecón.",
+       "correct": true,
+       "translations": {
+        "en": "Yes, can I leave my suitcase here? I want to go to the Malecón.",
+        "bg": "Да, може ли да оставя куфара тук? Искам да отида до Малекона.",
+        "de": "Ja, kann ich den Koffer hier lassen? Ich möchte zum Malecón.",
+        "fr": "Oui, je peux laisser ma valise ici ? Je veux aller au Malecón."
+       }
+      },
+      {
+       "text": "Me acuesto a las ocho.",
+       "correct": false,
+       "translations": {
+        "en": "I go to bed at eight.",
+        "bg": "Лягам си в осем.",
+        "de": "Ich gehe um acht ins Bett.",
+        "fr": "Je me couche à huit heures."
+       },
+       "feedback": {
+        "en": "Eight is breakfast time! She's asking whether you need anything else.",
+        "bg": "В осем е закуската! Тя пита дали ти трябва още нещо.",
+        "de": "Um acht gibt's Frühstück! Sie fragt, ob du noch etwas brauchst.",
+        "fr": "Huit heures, c'est le petit-déjeuner ! Elle demande si tu as besoin d'autre chose."
+       }
+      },
+      {
+       "text": "¿Me lo puedo probar?",
+       "correct": false,
+       "translations": {
+        "en": "Can I try it on?",
+        "bg": "Може ли да го пробвам?",
+        "de": "Kann ich es anprobieren?",
+        "fr": "Je peux l'essayer ?"
+       },
+       "feedback": {
+        "en": "That's what you ask about clothes in a shop!",
+        "bg": "Това се пита за дрехи в магазин!",
+        "de": "Das fragt man im Laden bei Kleidung!",
+        "fr": "Ça, on le demande pour des vêtements dans un magasin !"
+       }
+      }
+     ]
+    },
+    {
+     "speaker": "yamile",
+     "text": "¡Claro que sí! El Malecón está cerca, a diez minutos caminando. Cualquier cosa, me avisa.",
+     "translations": {
+      "en": "Of course! The Malecón is close, ten minutes on foot. If you need anything, just let me know.",
+      "bg": "Разбира се! Малеконът е наблизо, на десет минути пеша. Ако имате нужда от нещо, кажете ми.",
+      "de": "Aber sicher! Der Malecón ist nah, zehn Minuten zu Fuß. Wenn was ist, sagen Sie Bescheid.",
+      "fr": "Bien sûr ! Le Malecón est tout près, à dix minutes à pied. S'il y a quoi que ce soit, prévenez-moi."
+     }
+    },
+    {
+     "speaker": "you",
+     "text": "",
+     "translations": {},
+     "choices": [
+      {
+       "text": "¡Muchas gracias, Yamilé! Hasta luego.",
+       "correct": true,
+       "translations": {
+        "en": "Thank you very much, Yamilé! See you later.",
+        "bg": "Много благодаря, Ямиле! До после.",
+        "de": "Vielen Dank, Yamilé! Bis später.",
+        "fr": "Merci beaucoup, Yamilé ! À tout à l'heure."
+       }
+      },
+      {
+       "text": "A mí tampoco.",
+       "correct": false,
+       "translations": {
+        "en": "Me neither.",
+        "bg": "И на мен не.",
+        "de": "Ich auch nicht.",
+        "fr": "Moi non plus."
+       },
+       "feedback": {
+        "en": "“Tampoco” answers a negative sentence. She was being kind – just say thank you!",
+        "bg": "„Tampoco“ е отговор на отрицателно изречение. Тя беше любезна – просто благодари!",
+        "de": "„Tampoco“ antwortet auf einen verneinten Satz. Sie war nett – sag einfach danke!",
+        "fr": "« Tampoco » répond à une phrase négative. Elle était gentille – dis simplement merci !"
+       }
+      }
+     ]
+    },
+    {
+     "speaker": "yamile",
+     "text": "¡De nada, mi vida! Disfrute La Habana.",
+     "translations": {
+      "en": "You're welcome, dear! Enjoy Havana.",
+      "bg": "Няма защо, миличък! Приятно прекарване в Хавана.",
+      "de": "Gern geschehen, mein Lieber! Genießen Sie Havanna.",
+      "fr": "De rien, mon chou ! Profitez bien de La Havane."
      }
     }
    ]
@@ -7049,6 +8258,27 @@
    ],
    "cultureNote": "es-c-chile",
    "reading": "es-r-santiago"
+  },
+  {
+   "id": "es-p-habana",
+   "section": "core",
+   "name": "La Habana",
+   "country": "Cuba",
+   "lat": 23.1136,
+   "lng": -82.3666,
+   "unlockAfterLesson": "es-a1-16",
+   "description": {
+    "en": "Colourful old streets, classic cars and the Malecón by the sea – Caribbean Spanish full of rhythm and “asere”.",
+    "bg": "Цветни стари улици, ретро автомобили и Малеконът край морето – карибски испански, пълен с ритъм и „asere“.",
+    "de": "Bunte Altstadtgassen, Oldtimer und der Malecón am Meer – karibisches Spanisch voller Rhythmus und „asere“.",
+    "fr": "Vieilles rues colorées, voitures d'époque et le Malecón face à la mer – un espagnol des Caraïbes plein de rythme et d'« asere »."
+   },
+   "localItems": [
+    "es-que-bola",
+    "es-la-guagua",
+    "es-asere"
+   ],
+   "cultureNote": "es-c-cuba"
   }
  ]
 }

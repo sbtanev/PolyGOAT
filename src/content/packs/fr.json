@@ -1,5 +1,5 @@
 {
- "version": "1.4.0",
+ "version": "1.5.0",
  "language": {
   "code": "fr",
   "name": {
@@ -3172,6 +3172,543 @@
     "de": "Ein Schweizer Ausdruck über den Genfersee, den man inzwischen überall im französischsprachigen Raum hört.",
     "es": "Una expresión suiza sobre el lago Lemán que ya se oye en todo el mundo francófono."
    }
+  },
+  {
+   "id": "fr-un-billet",
+   "text": "un billet",
+   "kind": "word",
+   "translations": {
+    "en": "a ticket",
+    "bg": "билет",
+    "de": "eine Fahrkarte",
+    "es": "un billete"
+   },
+   "translationStatus": {
+    "en": "auto",
+    "bg": "auto",
+    "de": "auto",
+    "es": "auto"
+   },
+   "pos": "noun",
+   "gender": "m",
+   "notes": {
+    "en": "Train: un billet. Metro and bus in Paris: un ticket – or just your phone or a pass.",
+    "bg": "За влак: un billet. За метро и автобус в Париж: un ticket – или просто телефона или карта.",
+    "de": "Zug: un billet. Metro und Bus in Paris: un ticket – oder einfach Handy oder Monatskarte.",
+    "es": "Tren: un billet. Metro y autobús en París: un ticket – o simplemente el móvil o un abono."
+   }
+  },
+  {
+   "id": "fr-un-aller-retour",
+   "text": "un aller-retour",
+   "kind": "phrase",
+   "translations": {
+    "en": "a return ticket / round trip",
+    "bg": "двупосочен билет",
+    "de": "eine Hin- und Rückfahrkarte",
+    "es": "un billete de ida y vuelta"
+   },
+   "translationStatus": {
+    "en": "auto",
+    "bg": "auto",
+    "de": "auto",
+    "es": "auto"
+   },
+   "notes": {
+    "en": "One way = un aller simple. Un aller-retour pour Lyon, s'il vous plaît.",
+    "bg": "Еднопосочен = un aller simple. Un aller-retour pour Lyon, s'il vous plaît. = Двупосочен билет за Лион, моля.",
+    "de": "Einfach = un aller simple. Un aller-retour pour Lyon, s'il vous plaît.",
+    "es": "Solo de ida = un aller simple. Un aller-retour pour Lyon, s'il vous plaît."
+   }
+  },
+  {
+   "id": "fr-le-quai",
+   "text": "le quai",
+   "kind": "word",
+   "translations": {
+    "en": "the platform",
+    "bg": "перонът",
+    "de": "der Bahnsteig",
+    "es": "el andén"
+   },
+   "translationStatus": {
+    "en": "auto",
+    "bg": "auto",
+    "de": "auto",
+    "es": "auto"
+   },
+   "pos": "noun",
+   "gender": "m",
+   "notes": {
+    "en": "Le train part du quai 5 / de la voie 5. (The train leaves from platform 5.)",
+    "bg": "Le train part du quai 5 / de la voie 5. (Влакът тръгва от перон 5.)",
+    "de": "Le train part du quai 5 / de la voie 5. (Der Zug fährt von Gleis 5.)",
+    "es": "Le train part du quai 5 / de la voie 5. (El tren sale del andén 5.)"
+   }
+  },
+  {
+   "id": "fr-le-train-a-du-retard",
+   "text": "le train a du retard",
+   "kind": "sentence",
+   "translations": {
+    "en": "the train is delayed",
+    "bg": "влакът закъснява",
+    "de": "der Zug hat Verspätung",
+    "es": "el tren lleva retraso"
+   },
+   "translationStatus": {
+    "en": "auto",
+    "bg": "auto",
+    "de": "auto",
+    "es": "auto"
+   },
+   "native": "mon train a vingt minutes de retard, je vais être en retard",
+   "notes": {
+    "en": "Useful at work: Désolé, mon train a du retard, je serai là vers 9 h 30.",
+    "bg": "Полезно в работата: Désolé, mon train a du retard, je serai là vers 9 h 30. (Съжалявам, влакът ми закъснява, ще бъда там около 9:30.)",
+    "de": "Nützlich im Job: Désolé, mon train a du retard, je serai là vers 9 h 30.",
+    "es": "Útil en el trabajo: Désolé, mon train a du retard, je serai là vers 9 h 30."
+   }
+  },
+  {
+   "id": "fr-la-correspondance",
+   "text": "la correspondance",
+   "kind": "word",
+   "translations": {
+    "en": "the connection (change of train or line)",
+    "bg": "връзката, прекачването",
+    "de": "der Anschluss / das Umsteigen",
+    "es": "el transbordo / la conexión"
+   },
+   "translationStatus": {
+    "en": "auto",
+    "bg": "auto",
+    "de": "auto",
+    "es": "auto"
+   },
+   "pos": "noun",
+   "gender": "f",
+   "notes": {
+    "en": "J'ai une correspondance à Dijon. = I have to change trains in Dijon.",
+    "bg": "J'ai une correspondance à Dijon. = Прекачвам се в Дижон.",
+    "de": "J'ai une correspondance à Dijon. = Ich muss in Dijon umsteigen.",
+    "es": "J'ai une correspondance à Dijon. = Tengo que hacer transbordo en Dijon."
+   }
+  },
+  {
+   "id": "fr-il-faut",
+   "text": "il faut…",
+   "kind": "phrase",
+   "translations": {
+    "en": "you have to… / one must… (in general)",
+    "bg": "трябва да… (по принцип, за всички)",
+    "de": "man muss…",
+    "es": "hay que…"
+   },
+   "translationStatus": {
+    "en": "auto",
+    "bg": "auto",
+    "de": "auto",
+    "es": "auto"
+   },
+   "notes": {
+    "en": "Impersonal: Il faut changer à Châtelet. In speech people often drop “il”: Faut changer !",
+    "bg": "Безлично: Il faut changer à Châtelet. = Трябва да се прекачиш на Шатле. В разговорна реч често изпускат „il“: Faut changer !",
+    "de": "Unpersönlich: Il faut changer à Châtelet. Mündlich fällt das „il“ oft weg: Faut changer !",
+    "es": "Impersonal: Il faut changer à Châtelet. Al hablar se omite a menudo el «il»: Faut changer !"
+   }
+  },
+  {
+   "id": "fr-je-dois",
+   "text": "je dois…",
+   "kind": "phrase",
+   "translations": {
+    "en": "I have to… / I must…",
+    "bg": "трябва да… (аз)",
+    "de": "ich muss…",
+    "es": "tengo que… / debo…"
+   },
+   "translationStatus": {
+    "en": "auto",
+    "bg": "auto",
+    "de": "auto",
+    "es": "auto"
+   },
+   "notes": {
+    "en": "Je dois partir à huit heures. = I have to leave at eight.",
+    "bg": "Je dois partir à huit heures. = Трябва да тръгна в осем.",
+    "de": "Je dois partir à huit heures. = Ich muss um acht los.",
+    "es": "Je dois partir à huit heures. = Tengo que salir a las ocho."
+   }
+  },
+  {
+   "id": "fr-un-deplacement-professionnel",
+   "text": "un déplacement professionnel",
+   "kind": "phrase",
+   "translations": {
+    "en": "a business trip",
+    "bg": "командировка",
+    "de": "eine Dienstreise",
+    "es": "un viaje de negocios"
+   },
+   "translationStatus": {
+    "en": "auto",
+    "bg": "auto",
+    "de": "auto",
+    "es": "auto"
+   },
+   "native": "je suis en déplacement",
+   "notes": {
+    "en": "Je suis en déplacement cette semaine. = I'm away on business this week.",
+    "bg": "Je suis en déplacement cette semaine. = Тази седмица съм в командировка.",
+    "de": "Je suis en déplacement cette semaine. = Ich bin diese Woche auf Dienstreise.",
+    "es": "Je suis en déplacement cette semaine. = Esta semana estoy de viaje de trabajo."
+   }
+  },
+  {
+   "id": "fr-ca-prend-combien-de-temps",
+   "text": "ça prend combien de temps ?",
+   "kind": "phrase",
+   "translations": {
+    "en": "how long does it take?",
+    "bg": "колко време отнема?",
+    "de": "wie lange dauert das?",
+    "es": "¿cuánto se tarda?"
+   },
+   "translationStatus": {
+    "en": "auto",
+    "bg": "auto",
+    "de": "auto",
+    "es": "auto"
+   },
+   "notes": {
+    "en": "Answer: Ça prend une heure. / Il faut compter une heure. (Allow an hour.)",
+    "bg": "Отговор: Ça prend une heure. (Отнема един час.) / Il faut compter une heure. (Трябва да се предвиди час.)",
+    "de": "Antwort: Ça prend une heure. / Il faut compter une heure. (Rechne mit einer Stunde.)",
+    "es": "Respuesta: Ça prend une heure. / Il faut compter une heure. (Cuenta con una hora.)"
+   }
+  },
+  {
+   "id": "fr-le-bus",
+   "text": "le bus",
+   "kind": "word",
+   "translations": {
+    "en": "the bus",
+    "bg": "автобусът",
+    "de": "der Bus",
+    "es": "el autobús"
+   },
+   "translationStatus": {
+    "en": "auto",
+    "bg": "auto",
+    "de": "auto",
+    "es": "auto"
+   },
+   "pos": "noun",
+   "gender": "m",
+   "slang": {
+    "fr-CA": "l'autobus",
+    "fr-CH": "le bus / le car postal"
+   },
+   "notes": {
+    "en": "In Québec people say “l'autobus”. Un car = a coach between towns.",
+    "bg": "В Квебек казват „l'autobus“. Un car = междуградски автобус.",
+    "de": "In Québec sagt man „l'autobus“. Un car = ein Reisebus zwischen Städten.",
+    "es": "En Quebec se dice «l'autobus». Un car = un autocar entre ciudades."
+   }
+  },
+  {
+   "id": "fr-jai-une-reservation",
+   "text": "j'ai une réservation au nom de…",
+   "kind": "sentence",
+   "translations": {
+    "en": "I have a reservation under the name…",
+    "bg": "имам резервация на името на…",
+    "de": "ich habe eine Reservierung auf den Namen…",
+    "es": "tengo una reserva a nombre de…"
+   },
+   "translationStatus": {
+    "en": "auto",
+    "bg": "auto",
+    "de": "auto",
+    "es": "auto"
+   }
+  },
+  {
+   "id": "fr-une-chambre-double",
+   "text": "une chambre double",
+   "kind": "phrase",
+   "translations": {
+    "en": "a double room",
+    "bg": "двойна стая",
+    "de": "ein Doppelzimmer",
+    "es": "una habitación doble"
+   },
+   "translationStatus": {
+    "en": "auto",
+    "bg": "auto",
+    "de": "auto",
+    "es": "auto"
+   },
+   "notes": {
+    "en": "A single room = une chambre simple / individuelle.",
+    "bg": "Единична стая = une chambre simple / individuelle.",
+    "de": "Ein Einzelzimmer = une chambre simple / individuelle.",
+    "es": "Una habitación individual = une chambre simple / individuelle."
+   }
+  },
+  {
+   "id": "fr-la-cle",
+   "text": "la clé",
+   "kind": "word",
+   "translations": {
+    "en": "the key",
+    "bg": "ключът",
+    "de": "der Schlüssel",
+    "es": "la llave"
+   },
+   "translationStatus": {
+    "en": "auto",
+    "bg": "auto",
+    "de": "auto",
+    "es": "auto"
+   },
+   "pos": "noun",
+   "gender": "f",
+   "notes": {
+    "en": "Often it's a card: la carte (de la chambre). Also spelled “la clef”.",
+    "bg": "Често е карта: la carte (de la chambre). Пише се и „la clef“.",
+    "de": "Oft ist es eine Karte: la carte (de la chambre). Auch „la clef“ geschrieben.",
+    "es": "A menudo es una tarjeta: la carte (de la chambre). También se escribe «la clef»."
+   }
+  },
+  {
+   "id": "fr-le-petit-dejeuner-est-compris",
+   "text": "le petit-déjeuner est compris ?",
+   "kind": "sentence",
+   "translations": {
+    "en": "is breakfast included?",
+    "bg": "закуската включена ли е?",
+    "de": "ist das Frühstück inklusive?",
+    "es": "¿está incluido el desayuno?"
+   },
+   "translationStatus": {
+    "en": "auto",
+    "bg": "auto",
+    "de": "auto",
+    "es": "auto"
+   },
+   "native": "c'est avec le petit-déj ?",
+   "notes": {
+    "en": "Compris here means “included”, not “understood”.",
+    "bg": "Тук „compris“ значи „включен“, а не „разбран“.",
+    "de": "„Compris“ heißt hier „inbegriffen“, nicht „verstanden“.",
+    "es": "Aquí «compris» significa «incluido», no «entendido»."
+   }
+  },
+  {
+   "id": "fr-quel-est-le-code-wifi",
+   "text": "quel est le code wifi ?",
+   "kind": "sentence",
+   "translations": {
+    "en": "what's the wifi password?",
+    "bg": "каква е паролата за wifi-то?",
+    "de": "wie lautet das WLAN-Passwort?",
+    "es": "¿cuál es la clave del wifi?"
+   },
+   "translationStatus": {
+    "en": "auto",
+    "bg": "auto",
+    "de": "auto",
+    "es": "auto"
+   },
+   "notes": {
+    "en": "The French say “le wifi” as “wee-fee”. Also: le mot de passe.",
+    "bg": "Французите произнасят „le wifi“ като „уифи“. Казва се и le mot de passe (паролата).",
+    "de": "Franzosen sprechen „le wifi“ wie „wi-fi“ aus. Auch: le mot de passe.",
+    "es": "Los franceses pronuncian «le wifi» como «uifi». También: le mot de passe."
+   }
+  },
+  {
+   "id": "fr-est-ce-que-je-peux",
+   "text": "est-ce que je peux… ?",
+   "kind": "phrase",
+   "translations": {
+    "en": "can I… ? / may I… ?",
+    "bg": "може ли да… ?",
+    "de": "kann ich… ? / darf ich… ?",
+    "es": "¿puedo… ?"
+   },
+   "translationStatus": {
+    "en": "auto",
+    "bg": "auto",
+    "de": "auto",
+    "es": "auto"
+   },
+   "notes": {
+    "en": "Est-ce que je peux laisser ma valise ici ? = Can I leave my suitcase here?",
+    "bg": "Est-ce que je peux laisser ma valise ici ? = Може ли да оставя куфара си тук?",
+    "de": "Est-ce que je peux laisser ma valise ici ? = Kann ich meinen Koffer hier lassen?",
+    "es": "Est-ce que je peux laisser ma valise ici ? = ¿Puedo dejar la maleta aquí?"
+   }
+  },
+  {
+   "id": "fr-ne-marche-pas",
+   "text": "… ne marche pas",
+   "kind": "phrase",
+   "translations": {
+    "en": "… doesn't work",
+    "bg": "… не работи",
+    "de": "… funktioniert nicht",
+    "es": "… no funciona"
+   },
+   "translationStatus": {
+    "en": "auto",
+    "bg": "auto",
+    "de": "auto",
+    "es": "auto"
+   },
+   "native": "la clim ne marche pas",
+   "notes": {
+    "en": "Le chauffage ne marche pas. = The heating doesn't work. More formal: ne fonctionne pas.",
+    "bg": "Le chauffage ne marche pas. = Отоплението не работи. По-официално: ne fonctionne pas.",
+    "de": "Le chauffage ne marche pas. = Die Heizung geht nicht. Formeller: ne fonctionne pas.",
+    "es": "Le chauffage ne marche pas. = La calefacción no funciona. Más formal: ne fonctionne pas."
+   }
+  },
+  {
+   "id": "fr-la-facture",
+   "text": "la facture",
+   "kind": "word",
+   "translations": {
+    "en": "the invoice / the bill",
+    "bg": "фактурата",
+    "de": "die Rechnung",
+    "es": "la factura"
+   },
+   "translationStatus": {
+    "en": "auto",
+    "bg": "auto",
+    "de": "auto",
+    "es": "auto"
+   },
+   "pos": "noun",
+   "gender": "f",
+   "notes": {
+    "en": "For your expense report: Je peux avoir une facture au nom de ma société ?",
+    "bg": "За отчета за разходите: Je peux avoir une facture au nom de ma société ? (Може ли фактура на името на фирмата ми?)",
+    "de": "Für die Spesenabrechnung: Je peux avoir une facture au nom de ma société ?",
+    "es": "Para la nota de gastos: Je peux avoir une facture au nom de ma société ?"
+   }
+  },
+  {
+   "id": "fr-liberer-la-chambre",
+   "text": "à quelle heure faut-il libérer la chambre ?",
+   "kind": "sentence",
+   "translations": {
+    "en": "what time is check-out?",
+    "bg": "до колко часа трябва да освободя стаята?",
+    "de": "bis wann muss ich das Zimmer räumen?",
+    "es": "¿a qué hora hay que dejar la habitación?"
+   },
+   "translationStatus": {
+    "en": "auto",
+    "bg": "auto",
+    "de": "auto",
+    "es": "auto"
+   }
+  },
+  {
+   "id": "fr-lascenseur",
+   "text": "l'ascenseur",
+   "kind": "word",
+   "translations": {
+    "en": "the lift / elevator",
+    "bg": "асансьорът",
+    "de": "der Aufzug",
+    "es": "el ascensor"
+   },
+   "translationStatus": {
+    "en": "auto",
+    "bg": "auto",
+    "de": "auto",
+    "es": "auto"
+   },
+   "pos": "noun",
+   "gender": "m"
+  },
+  {
+   "id": "fr-un-depanneur",
+   "text": "un dépanneur",
+   "kind": "word",
+   "translations": {
+    "en": "a corner shop / convenience store (Québec)",
+    "bg": "денонощен магазин, кварталното магазинче (Квебек)",
+    "de": "ein Späti / Tante-Emma-Laden (Québec)",
+    "es": "una tienda de barrio (Quebec)"
+   },
+   "translationStatus": {
+    "en": "auto",
+    "bg": "auto",
+    "de": "auto",
+    "es": "auto"
+   },
+   "pos": "noun",
+   "gender": "m",
+   "notes": {
+    "en": "Québécois call it “le dep”. In France “un dépanneur” is a breakdown mechanic!",
+    "bg": "Квебекчани му казват „le dep“. Във Франция „un dépanneur“ е техник от пътна помощ!",
+    "de": "In Québec sagt man kurz „le dep“. In Frankreich ist „un dépanneur“ ein Pannenhelfer!",
+    "es": "En Quebec se dice «le dep». ¡En Francia «un dépanneur» es un mecánico de grúa!"
+   }
+  },
+  {
+   "id": "fr-cest-correct",
+   "text": "c'est correct",
+   "kind": "phrase",
+   "translations": {
+    "en": "it's fine / it's OK (Québec)",
+    "bg": "няма проблем, окей е (Квебек)",
+    "de": "passt schon / ist okay (Québec)",
+    "es": "está bien / vale (Quebec)"
+   },
+   "translationStatus": {
+    "en": "auto",
+    "bg": "auto",
+    "de": "auto",
+    "es": "auto"
+   },
+   "notes": {
+    "en": "In Québec “c'est correct” is the everyday “OK, no problem”, where people in France say “ça va” or “pas de souci”.",
+    "bg": "В Квебек „c'est correct“ е ежедневното „окей, няма проблем“, докато във Франция казват „ça va“ или „pas de souci“.",
+    "de": "In Québec ist „c'est correct“ das alltägliche „okay, kein Problem“; in Frankreich sagt man „ça va“ oder „pas de souci“.",
+    "es": "En Quebec «c'est correct» es el «vale, no pasa nada» de cada día; en Francia se dice «ça va» o «pas de souci»."
+   }
+  },
+  {
+   "id": "fr-une-tuque",
+   "text": "une tuque",
+   "kind": "word",
+   "translations": {
+    "en": "a winter hat / beanie (Québec)",
+    "bg": "зимна шапка (Квебек)",
+    "de": "eine Wintermütze (Québec)",
+    "es": "un gorro de invierno (Quebec)"
+   },
+   "translationStatus": {
+    "en": "auto",
+    "bg": "auto",
+    "de": "auto",
+    "es": "auto"
+   },
+   "pos": "noun",
+   "gender": "f",
+   "notes": {
+    "en": "Essential at −20 °C! In France: un bonnet.",
+    "bg": "Задължителна при −20 °C! Във Франция: un bonnet.",
+    "de": "Unverzichtbar bei −20 °C! In Frankreich: un bonnet.",
+    "es": "¡Imprescindible a −20 °C! En Francia: un bonnet."
+   }
   }
  ],
  "grammarNotes": [
@@ -3350,6 +3887,38 @@
     "de": "- **en** 1914 = 1914 / im Jahr 1914 · **de** 1914 **à** 1918 = von 1914 bis 1918 · **le** 11 novembre 1918 = am 11. November 1918\n- Jahrhunderte mit römischen Zahlen: **le XIXe siècle** (dix-neuvième) = das 19. Jahrhundert · **au** XXe siècle = im 20. Jahrhundert · **à la fin du** XIXe siècle = Ende des 19. Jahrhunderts\n- Kriege: **la Première / Seconde Guerre mondiale** · **l'avant-guerre** (Vorkriegszeit) · **l'entre-deux-guerres** (Zwischenkriegszeit, 1918–1939) · **l'après-guerre** (Nachkriegszeit)\n- Passiv im passé simple: l'armistice **fut signé** = wurde unterzeichnet; la tour **fut construite** = wurde gebaut.",
     "es": "- **en** 1914 = en 1914 · **de** 1914 **à** 1918 = de 1914 a 1918 · **le** 11 novembre 1918 = el 11 de noviembre de 1918\n- Los siglos se escriben con números romanos: **le XIXe siècle** (dix-neuvième) = el siglo XIX · **au** XXe siècle = en el siglo XX · **à la fin du** XIXe siècle = a finales del siglo XIX\n- Guerras: **la Première / Seconde Guerre mondiale** · **l'avant-guerre** (preguerra) · **l'entre-deux-guerres** (entreguerras, 1918–1939) · **l'après-guerre** (posguerra)\n- Pasiva en passé simple: l'armistice **fut signé** = fue firmado; la tour **fut construite** = fue construida."
    }
+  },
+  {
+   "id": "fr-g-il-faut",
+   "level": "A1",
+   "title": {
+    "en": "Il faut / devoir – saying what you have to do",
+    "bg": "Il faut / devoir – как казваме, че трябва да направим нещо",
+    "de": "Il faut / devoir – sagen, was man tun muss",
+    "es": "Il faut / devoir – decir lo que hay que hacer"
+   },
+   "body": {
+    "en": "**il faut + infinitive** = you have to / one must (general, no person):\n\n- **Il faut** changer à Dijon.\n- **Il faut** réserver ? – Oui, pour le TGV.\n- With a noun: **il faut** un billet (you need a ticket).\n\n**devoir + infinitive** = someone has to:\n\n- **je dois** · **tu dois** · **il / elle doit**\n- **nous devons** · **vous devez** · **ils / elles doivent**\n\nJe **dois** partir à huit heures. · Vous **devez** changer à Lyon.",
+    "bg": "**il faut + инфинитив** = трябва (изобщо, без конкретно лице):\n\n- **Il faut** changer à Dijon. = Трябва да се прекачиш в Дижон.\n- **Il faut** réserver ? – Oui, pour le TGV. = Трябва ли резервация? – Да, за TGV.\n- Със съществително: **il faut** un billet (трябва билет).\n\n**devoir + инфинитив** = някой трябва да:\n\n- **je dois** · **tu dois** · **il / elle doit**\n- **nous devons** · **vous devez** · **ils / elles doivent**\n\nJe **dois** partir à huit heures. = Трябва да тръгна в осем. · Vous **devez** changer à Lyon. = Трябва да се прекачите в Лион.",
+    "de": "**il faut + Infinitiv** = man muss (allgemein, ohne Person):\n\n- **Il faut** changer à Dijon.\n- **Il faut** réserver ? – Oui, pour le TGV. (Muss man reservieren? – Ja, für den TGV.)\n- Mit Nomen: **il faut** un billet (man braucht eine Fahrkarte).\n\n**devoir + Infinitiv** = jemand muss:\n\n- **je dois** · **tu dois** · **il / elle doit**\n- **nous devons** · **vous devez** · **ils / elles doivent**\n\nJe **dois** partir à huit heures. · Vous **devez** changer à Lyon.",
+    "es": "**il faut + infinitivo** = hay que (en general, sin persona):\n\n- **Il faut** changer à Dijon.\n- **Il faut** réserver ? – Oui, pour le TGV. (¿Hay que reservar? – Sí, para el TGV.)\n- Con sustantivo: **il faut** un billet (hace falta un billete).\n\n**devoir + infinitivo** = alguien tiene que:\n\n- **je dois** · **tu dois** · **il / elle doit**\n- **nous devons** · **vous devez** · **ils / elles doivent**\n\nJe **dois** partir à huit heures. · Vous **devez** changer à Lyon."
+   }
+  },
+  {
+   "id": "fr-g-pouvoir",
+   "level": "A1",
+   "title": {
+    "en": "Pouvoir – asking politely",
+    "bg": "Pouvoir – как молим учтиво",
+    "de": "Pouvoir – höflich fragen",
+    "es": "Pouvoir – pedir con cortesía"
+   },
+   "body": {
+    "en": "**pouvoir** + infinitive = can / may:\n\n- **je peux** · **tu peux** · **il / elle peut**\n- **nous pouvons** · **vous pouvez** · **ils / elles peuvent**\n\nFrom casual to very polite:\n\n- **Je peux** laisser ma valise ? (casual)\n- **Est-ce que je peux** avoir une facture ? (neutral)\n- **Vous pouvez** m'aider ? (asking someone)\n- **Pourriez-vous** m'appeler un taxi ? (very polite, at work)\n\nJe ne peux pas = I can't.",
+    "bg": "**pouvoir** + инфинитив = мога:\n\n- **je peux** (мога) · **tu peux** (можеш) · **il / elle peut** (може)\n- **nous pouvons** (можем) · **vous pouvez** (можете) · **ils / elles peuvent** (могат)\n\nОт разговорно към много учтиво:\n\n- **Je peux** laisser ma valise ? (разговорно: Може ли да си оставя куфара?)\n- **Est-ce que je peux** avoir une facture ? (неутрално: Може ли да получа фактура?)\n- **Vous pouvez** m'aider ? (молба към някого: Можете ли да ми помогнете?)\n- **Pourriez-vous** m'appeler un taxi ? (много учтиво, в работна среда: Бихте ли ми повикали такси?)\n\nJe ne peux pas = не мога.",
+    "de": "**pouvoir** + Infinitiv = können / dürfen:\n\n- **je peux** · **tu peux** · **il / elle peut**\n- **nous pouvons** · **vous pouvez** · **ils / elles peuvent**\n\nVon locker bis sehr höflich:\n\n- **Je peux** laisser ma valise ? (locker)\n- **Est-ce que je peux** avoir une facture ? (neutral)\n- **Vous pouvez** m'aider ? (jemanden bitten)\n- **Pourriez-vous** m'appeler un taxi ? (sehr höflich, beruflich)\n\nJe ne peux pas = ich kann nicht.",
+    "es": "**pouvoir** + infinitivo = poder:\n\n- **je peux** · **tu peux** · **il / elle peut**\n- **nous pouvons** · **vous pouvez** · **ils / elles peuvent**\n\nDe informal a muy cortés:\n\n- **Je peux** laisser ma valise ? (informal)\n- **Est-ce que je peux** avoir une facture ? (neutro)\n- **Vous pouvez** m'aider ? (pedir a alguien)\n- **Pourriez-vous** m'appeler un taxi ? (muy cortés, en el trabajo)\n\nJe ne peux pas = no puedo."
+   }
   }
  ],
  "cultureNotes": [
@@ -3426,6 +3995,21 @@
     "bg": "Швейцария има четири официални езика, а Женева е във френскоговорящата част (la Suisse romande). Тук казват septante (70) и nonante (90), наричат мобилния си телефон „natel“, а „le dîner“ е обядът, докато вечерята е „le souper“. В Женева се намира Червеният кръст, основан тук през 1863 г., както и европейското седалище на ООН – затова по улиците се чуват десетки езици. Швейцарците държат на точността: на среща се идва пет минути по-рано. А когато някой каже „Il n'y a pas le feu au lac“, отпусни се – няма за къде да бързаш.",
     "de": "Die Schweiz hat vier Landessprachen, und Genf liegt im französischsprachigen Teil (la Suisse romande). Man sagt septante (70) und nonante (90), nennt das Handy „Natel“ und isst mittags „le dîner“ und abends „le souper“. In Genf hat das Rote Kreuz seinen Sitz, das hier 1863 gegründet wurde, ebenso wie der europäische Sitz der UNO – auf der Straße hört man Dutzende Sprachen. Die Schweizer sind stolz auf ihre Pünktlichkeit: Zu einem Termin kommt man fünf Minuten früher. Und wenn jemand sagt „Il n'y a pas le feu au lac“, entspann dich – es eilt nicht.",
     "es": "Suiza tiene cuatro lenguas nacionales y Ginebra está en la parte francófona (la Suisse romande). Allí se dice septante (70) y nonante (90), el móvil es el «natel», «le dîner» es la comida del mediodía y «le souper» la cena. En Ginebra tiene su sede la Cruz Roja, fundada aquí en 1863, y la sede europea de la ONU, así que por la calle se oyen decenas de idiomas. Los suizos presumen de puntualidad: a una reunión se llega cinco minutos antes. Y si alguien te dice «Il n'y a pas le feu au lac», tranquilo: no hay prisa."
+   }
+  },
+  {
+   "id": "fr-c-vieux-quebec",
+   "title": {
+    "en": "Québec City – walls, winter and “bienvenue”",
+    "bg": "Град Квебек – крепостни стени, зима и „bienvenue“",
+    "de": "Québec-Stadt – Mauern, Winter und „bienvenue“",
+    "es": "La ciudad de Quebec – murallas, invierno y «bienvenue»"
+   },
+   "body": {
+    "en": "Founded by Samuel de Champlain in 1608, Québec City is one of the oldest cities in North America, and its old town is still surrounded by stone walls – it's a UNESCO World Heritage site. Winters are long and temperatures of −20 °C are normal, so everyone owns a good tuque. Every winter the city holds its Carnaval, with ice sculptures and a snowman mascot, Bonhomme. Language tips: when you say “merci”, people answer “bienvenue!”; “c'est correct” means “it's fine”; and for milk or bread at night you go to the dep (dépanneur).",
+    "bg": "Основан от Самюел дьо Шамплен през 1608 г., град Квебек е един от най-старите градове в Северна Америка, а старият му град и до днес е обграден с каменни крепостни стени – обект на световното наследство на ЮНЕСКО. Зимите са дълги и −20 °C е нещо нормално, затова всеки има хубава „tuque“. Всяка зима градът устройва своя Карнавал с ледени скулптури и талисман снежен човек – Бономм. Езикови съвети: когато кажеш „merci“, отговарят ти „bienvenue!“; „c'est correct“ значи „няма проблем“; а за мляко или хляб късно вечер отиваш в „le dep“ (dépanneur).",
+    "de": "Québec-Stadt wurde 1608 von Samuel de Champlain gegründet und ist eine der ältesten Städte Nordamerikas; die Altstadt ist noch heute von Steinmauern umgeben und UNESCO-Welterbe. Die Winter sind lang, −20 °C sind normal – deshalb hat jeder eine gute Tuque. Jeden Winter feiert die Stadt ihren Carnaval mit Eisskulpturen und dem Schneemann-Maskottchen Bonhomme. Sprachtipps: Auf „merci“ antwortet man „bienvenue!“; „c'est correct“ heißt „passt schon“; und Milch oder Brot holt man abends im „dep“ (dépanneur).",
+    "es": "Fundada por Samuel de Champlain en 1608, la ciudad de Quebec es una de las más antiguas de Norteamérica, y su casco antiguo sigue rodeado de murallas de piedra: es Patrimonio de la Humanidad de la UNESCO. Los inviernos son largos y −20 °C es lo normal, así que todo el mundo tiene una buena tuque. Cada invierno la ciudad celebra su Carnaval, con esculturas de hielo y un muñeco de nieve como mascota, Bonhomme. Consejos de idioma: cuando dices «merci», te responden «bienvenue!»; «c'est correct» significa «está bien»; y para comprar leche o pan por la noche vas al dep (dépanneur)."
    }
   }
  ],
@@ -5251,6 +5835,313 @@
      }
     }
    ]
+  },
+  {
+   "id": "fr-a1-14",
+   "level": "A1",
+   "section": "core",
+   "title": {
+    "en": "Prendre le train – Getting around",
+    "bg": "Prendre le train – Придвижване с влак и градски транспорт",
+    "de": "Prendre le train – Unterwegs mit Bahn und Bus",
+    "es": "Prendre le train – Moverse en tren y autobús"
+   },
+   "description": {
+    "en": "Buy a ticket, find your platform, catch your connection – and tell your colleagues your train is late",
+    "bg": "Купи билет, намери перона, хвани връзката си – и кажи на колегите, че влакът ти закъснява",
+    "de": "Fahrkarte kaufen, Bahnsteig finden, Anschluss erwischen – und den Kollegen sagen, dass dein Zug Verspätung hat",
+    "es": "Comprar un billete, encontrar el andén, no perder el transbordo – y avisar a los compañeros de que tu tren va con retraso"
+   },
+   "items": [
+    "fr-un-billet",
+    "fr-un-aller-retour",
+    "fr-le-quai",
+    "fr-le-train-a-du-retard",
+    "fr-la-correspondance",
+    "fr-il-faut",
+    "fr-je-dois",
+    "fr-un-deplacement-professionnel",
+    "fr-ca-prend-combien-de-temps",
+    "fr-le-bus"
+   ],
+   "grammar": [
+    "fr-g-il-faut"
+   ],
+   "exercises": [
+    {
+     "type": "fill_blank",
+     "prompt": "Pour aller à Lyon, il ___ changer à Dijon.",
+     "answer": "faut",
+     "options": [
+      "faut",
+      "fait",
+      "est"
+     ],
+     "itemId": "fr-il-faut",
+     "explanation": {
+      "en": "Il faut + infinitive = you have to (general). Don't mix it up with “il fait” (weather).",
+      "bg": "Il faut + инфинитив = трябва (по принцип). Не го бъркай с „il fait“ (за времето).",
+      "de": "Il faut + Infinitiv = man muss. Nicht mit „il fait“ (Wetter) verwechseln.",
+      "es": "Il faut + infinitivo = hay que. No lo confundas con «il fait» (el tiempo)."
+     }
+    },
+    {
+     "type": "fill_blank",
+     "prompt": "Je ___ partir à huit heures demain.",
+     "answer": "dois",
+     "options": [
+      "dois",
+      "doit",
+      "faut"
+     ],
+     "itemId": "fr-je-dois",
+     "explanation": {
+      "en": "devoir: je dois, tu dois, il doit.",
+      "bg": "devoir: je dois, tu dois, il doit.",
+      "de": "devoir: je dois, tu dois, il doit.",
+      "es": "devoir: je dois, tu dois, il doit."
+     }
+    },
+    {
+     "type": "fill_blank",
+     "prompt": "Un aller-___ pour Bordeaux, s'il vous plaît.",
+     "answer": "retour",
+     "options": [
+      "retour",
+      "simple",
+      "quai"
+     ],
+     "itemId": "fr-un-aller-retour"
+    },
+    {
+     "type": "choose",
+     "prompt": {
+      "en": "The announcement says: “Le train pour Nantes partira du quai 7.” What is “le quai”?",
+      "bg": "Съобщението казва: „Le train pour Nantes partira du quai 7.“ Какво е „le quai“?",
+      "de": "Die Durchsage lautet: „Le train pour Nantes partira du quai 7.“ Was ist „le quai“?",
+      "es": "El anuncio dice: «Le train pour Nantes partira du quai 7.» ¿Qué es «le quai»?"
+     },
+     "options": [
+      {
+       "en": "The platform",
+       "bg": "Перонът",
+       "de": "Der Bahnsteig",
+       "es": "El andén"
+      },
+      {
+       "en": "The ticket office",
+       "bg": "Билетната каса",
+       "de": "Der Fahrkartenschalter",
+       "es": "La taquilla"
+      },
+      {
+       "en": "The carriage",
+       "bg": "Вагонът",
+       "de": "Der Wagen",
+       "es": "El vagón"
+      }
+     ],
+     "answer": {
+      "en": "The platform",
+      "bg": "Перонът",
+      "de": "Der Bahnsteig",
+      "es": "El andén"
+     },
+     "itemId": "fr-le-quai"
+    },
+    {
+     "type": "choose",
+     "prompt": {
+      "en": "A colleague from Montréal writes: “Je prends l'autobus, j'arrive.” How is she coming?",
+      "bg": "Колежка от Монреал пише: „Je prends l'autobus, j'arrive.“ С какво идва?",
+      "de": "Eine Kollegin aus Montréal schreibt: „Je prends l'autobus, j'arrive.“ Wie kommt sie?",
+      "es": "Una compañera de Montreal escribe: «Je prends l'autobus, j'arrive.» ¿Cómo viene?"
+     },
+     "options": [
+      {
+       "en": "By bus",
+       "bg": "С автобус",
+       "de": "Mit dem Bus",
+       "es": "En autobús"
+      },
+      {
+       "en": "By car",
+       "bg": "С кола",
+       "de": "Mit dem Auto",
+       "es": "En coche"
+      },
+      {
+       "en": "By plane",
+       "bg": "Със самолет",
+       "de": "Mit dem Flugzeug",
+       "es": "En avión"
+      }
+     ],
+     "answer": {
+      "en": "By bus",
+      "bg": "С автобус",
+      "de": "Mit dem Bus",
+      "es": "En autobús"
+     },
+     "itemId": "fr-le-bus",
+     "explanation": {
+      "en": "In Québec the city bus is “l'autobus”; in France people mostly say “le bus”.",
+      "bg": "В Квебек градският автобус е „l'autobus“, а във Франция казват най-вече „le bus“.",
+      "de": "In Québec heißt der Stadtbus „l'autobus“, in Frankreich meist „le bus“.",
+      "es": "En Quebec el autobús urbano es «l'autobus»; en Francia se dice sobre todo «le bus»."
+     }
+    },
+    {
+     "type": "order_words",
+     "sentence": "mon train a vingt minutes de retard",
+     "itemId": "fr-le-train-a-du-retard",
+     "translation": {
+      "en": "my train is twenty minutes late",
+      "bg": "влакът ми закъснява с двайсет минути",
+      "de": "mein Zug hat zwanzig Minuten Verspätung",
+      "es": "mi tren lleva veinte minutos de retraso"
+     }
+    }
+   ]
+  },
+  {
+   "id": "fr-a1-15",
+   "level": "A1",
+   "section": "core",
+   "title": {
+    "en": "À l'hôtel – Checking in",
+    "bg": "À l'hôtel – Настаняване в хотел",
+    "de": "À l'hôtel – Einchecken",
+    "es": "À l'hôtel – En la recepción"
+   },
+   "description": {
+    "en": "Check in, ask about breakfast and wifi, report a problem and get an invoice for your business trip",
+    "bg": "Настани се, попитай за закуската и wifi-то, съобщи за проблем и вземи фактура за командировката",
+    "de": "Einchecken, nach Frühstück und WLAN fragen, ein Problem melden und eine Rechnung für die Dienstreise bekommen",
+    "es": "Hacer el check-in, preguntar por el desayuno y el wifi, avisar de un problema y pedir factura para el viaje de trabajo"
+   },
+   "items": [
+    "fr-jai-une-reservation",
+    "fr-une-chambre-double",
+    "fr-la-cle",
+    "fr-le-petit-dejeuner-est-compris",
+    "fr-quel-est-le-code-wifi",
+    "fr-est-ce-que-je-peux",
+    "fr-ne-marche-pas",
+    "fr-la-facture",
+    "fr-liberer-la-chambre",
+    "fr-lascenseur"
+   ],
+   "grammar": [
+    "fr-g-pouvoir"
+   ],
+   "exercises": [
+    {
+     "type": "fill_blank",
+     "prompt": "Est-ce que je ___ laisser ma valise ici ?",
+     "answer": "peux",
+     "options": [
+      "peux",
+      "peut",
+      "pouvons"
+     ],
+     "itemId": "fr-est-ce-que-je-peux",
+     "explanation": {
+      "en": "pouvoir: je peux, tu peux, il peut.",
+      "bg": "pouvoir: je peux, tu peux, il peut.",
+      "de": "pouvoir: je peux, tu peux, il peut.",
+      "es": "pouvoir: je peux, tu peux, il peut."
+     }
+    },
+    {
+     "type": "fill_blank",
+     "prompt": "J'ai une réservation au ___ de Petrova.",
+     "answer": "nom",
+     "options": [
+      "nom",
+      "clé",
+      "quai"
+     ],
+     "itemId": "fr-jai-une-reservation"
+    },
+    {
+     "type": "fill_blank",
+     "prompt": "Excusez-moi, le chauffage ne ___ pas.",
+     "answer": "marche",
+     "alternatives": [
+      "fonctionne"
+     ],
+     "options": [
+      "marche",
+      "fait",
+      "va"
+     ],
+     "itemId": "fr-ne-marche-pas"
+    },
+    {
+     "type": "choose",
+     "prompt": {
+      "en": "You need a document for your expense report. What do you ask for at reception?",
+      "bg": "Трябва ти документ за отчета за разходите. Какво искаш на рецепцията?",
+      "de": "Du brauchst einen Beleg für die Spesenabrechnung. Worum bittest du an der Rezeption?",
+      "es": "Necesitas un justificante para la nota de gastos. ¿Qué pides en recepción?"
+     },
+     "options": [
+      "une facture",
+      "une clé",
+      "un ascenseur"
+     ],
+     "answer": "une facture",
+     "itemId": "fr-la-facture"
+    },
+    {
+     "type": "choose",
+     "prompt": {
+      "en": "The receptionist says: “Le petit-déjeuner est compris.” What does she mean?",
+      "bg": "Рецепционистката казва: „Le petit-déjeuner est compris.“ Какво има предвид?",
+      "de": "Die Rezeptionistin sagt: „Le petit-déjeuner est compris.“ Was meint sie?",
+      "es": "La recepcionista dice: «Le petit-déjeuner est compris.» ¿Qué quiere decir?"
+     },
+     "options": [
+      {
+       "en": "Breakfast is included.",
+       "bg": "Закуската е включена.",
+       "de": "Das Frühstück ist inklusive.",
+       "es": "El desayuno está incluido."
+      },
+      {
+       "en": "Breakfast is over.",
+       "bg": "Закуската свърши.",
+       "de": "Das Frühstück ist vorbei.",
+       "es": "El desayuno ya terminó."
+      },
+      {
+       "en": "Breakfast is understood.",
+       "bg": "Закуската е разбрана.",
+       "de": "Das Frühstück ist verstanden.",
+       "es": "El desayuno está entendido."
+      }
+     ],
+     "answer": {
+      "en": "Breakfast is included.",
+      "bg": "Закуската е включена.",
+      "de": "Das Frühstück ist inklusive.",
+      "es": "El desayuno está incluido."
+     },
+     "itemId": "fr-le-petit-dejeuner-est-compris"
+    },
+    {
+     "type": "order_words",
+     "sentence": "est-ce que je peux avoir une facture",
+     "itemId": "fr-la-facture",
+     "translation": {
+      "en": "can I have an invoice?",
+      "bg": "може ли да получа фактура?",
+      "de": "kann ich eine Rechnung bekommen?",
+      "es": "¿me puede dar una factura?"
+     }
+    }
+   ]
   }
  ],
  "phrasePacks": [
@@ -6088,6 +6979,265 @@
        }
       }
      ]
+    }
+   ]
+  },
+  {
+   "id": "fr-d-hotel-quebec",
+   "level": "A1",
+   "icon": "🏨",
+   "title": {
+    "en": "A business trip to Québec City",
+    "bg": "Командировка в град Квебек",
+    "de": "Dienstreise nach Québec",
+    "es": "Viaje de trabajo a Quebec"
+   },
+   "situation": {
+    "en": "It's a snowy January evening. You've arrived in Québec City for a meeting tomorrow and walk up to the hotel reception.",
+    "bg": "Снежна януарска вечер е. Пристигнал си в град Квебек за среща утре и отиваш до рецепцията на хотела.",
+    "de": "Es ist ein verschneiter Januarabend. Du bist für ein Meeting morgen in Québec angekommen und gehst zur Hotelrezeption.",
+    "es": "Es una tarde nevada de enero. Has llegado a Quebec para una reunión mañana y te acercas a la recepción del hotel."
+   },
+   "speakers": {
+    "marie": {
+     "name": "Marie-Ève",
+     "accessory": "beanie"
+    },
+    "you": {
+     "name": "Toi",
+     "accessory": "beret"
+    }
+   },
+   "lines": [
+    {
+     "speaker": "marie",
+     "text": "Bonsoir et bienvenue ! Vous avez une réservation ?",
+     "translations": {
+      "en": "Good evening and welcome! Do you have a reservation?",
+      "bg": "Добър вечер и добре дошли! Имате ли резервация?",
+      "de": "Guten Abend und willkommen! Haben Sie eine Reservierung?",
+      "es": "¡Buenas noches y bienvenido! ¿Tiene una reserva?"
+     }
+    },
+    {
+     "speaker": "you",
+     "text": "",
+     "translations": {},
+     "choices": [
+      {
+       "text": "Bonsoir ! Oui, j'ai une réservation au nom de Petrov.",
+       "correct": true,
+       "translations": {
+        "en": "Good evening! Yes, I have a reservation under the name Petrov.",
+        "bg": "Добър вечер! Да, имам резервация на името на Петров.",
+        "de": "Guten Abend! Ja, ich habe eine Reservierung auf den Namen Petrov.",
+        "es": "¡Buenas noches! Sí, tengo una reserva a nombre de Petrov."
+       }
+      },
+      {
+       "text": "Un aller-retour, s'il vous plaît.",
+       "correct": false,
+       "translations": {
+        "en": "A return ticket, please.",
+        "bg": "Двупосочен билет, моля.",
+        "de": "Eine Hin- und Rückfahrkarte, bitte.",
+        "es": "Un billete de ida y vuelta, por favor."
+       },
+       "feedback": {
+        "en": "That's for the train station! Here, give your name for the booking.",
+        "bg": "Това е за гарата! Тук кажи името си за резервацията.",
+        "de": "Das ist für den Bahnhof! Hier nennst du deinen Namen für die Reservierung.",
+        "es": "¡Eso es para la estación! Aquí di tu nombre para la reserva."
+       }
+      },
+      {
+       "text": "Il neige.",
+       "correct": false,
+       "translations": {
+        "en": "It's snowing.",
+        "bg": "Вали сняг.",
+        "de": "Es schneit.",
+        "es": "Está nevando."
+       },
+       "feedback": {
+        "en": "Very true in Québec in January! But she's asking about your reservation.",
+        "bg": "В Квебек през януари – съвсем вярно! Но тя пита за резервацията ти.",
+        "de": "Im Januar in Québec sehr wahr! Aber sie fragt nach deiner Reservierung.",
+        "es": "¡Muy cierto en Quebec en enero! Pero te pregunta por tu reserva."
+       }
+      }
+     ]
+    },
+    {
+     "speaker": "marie",
+     "text": "Parfait. Une chambre simple pour deux nuits, c'est bien ça ?",
+     "translations": {
+      "en": "Perfect. A single room for two nights, is that right?",
+      "bg": "Чудесно. Единична стая за две нощувки, така ли е?",
+      "de": "Perfekt. Ein Einzelzimmer für zwei Nächte, richtig?",
+      "es": "Perfecto. Una habitación individual para dos noches, ¿verdad?"
+     }
+    },
+    {
+     "speaker": "you",
+     "text": "",
+     "translations": {},
+     "choices": [
+      {
+       "text": "Oui, c'est ça. Le petit-déjeuner est compris ?",
+       "correct": true,
+       "translations": {
+        "en": "Yes, that's right. Is breakfast included?",
+        "bg": "Да, точно така. Закуската включена ли е?",
+        "de": "Ja, genau. Ist das Frühstück inklusive?",
+        "es": "Sí, eso es. ¿Está incluido el desayuno?"
+       }
+      },
+      {
+       "text": "C'est moi qui invite !",
+       "correct": false,
+       "translations": {
+        "en": "It's my treat!",
+        "bg": "Аз черпя!",
+        "de": "Ich lade ein!",
+        "es": "¡Invito yo!"
+       },
+       "feedback": {
+        "en": "That's what you say when you pay for someone's meal – not at a hotel desk!",
+        "bg": "Това казваш, когато черпиш някого на обяд или вечеря – не на рецепцията на хотел!",
+        "de": "Das sagt man, wenn man jemanden zum Essen einlädt – nicht an der Hotelrezeption!",
+        "es": "Eso se dice cuando invitas a alguien a comer, ¡no en la recepción de un hotel!"
+       }
+      },
+      {
+       "text": "Je suis en arrêt maladie.",
+       "correct": false,
+       "translations": {
+        "en": "I'm on sick leave.",
+        "bg": "В болнични съм.",
+        "de": "Ich bin krankgeschrieben.",
+        "es": "Estoy de baja médica."
+       },
+       "feedback": {
+        "en": "Hopefully not – you're here for a meeting! Just confirm the booking.",
+        "bg": "Дано не – тук си за среща! Просто потвърди резервацията.",
+        "de": "Hoffentlich nicht – du bist für ein Meeting hier! Bestätige einfach die Reservierung.",
+        "es": "Esperemos que no: ¡estás aquí por una reunión! Solo confirma la reserva."
+       }
+      }
+     ]
+    },
+    {
+     "speaker": "marie",
+     "text": "Oui, de six heures et demie à dix heures. Voici votre clé : chambre 412. L'ascenseur est à gauche.",
+     "translations": {
+      "en": "Yes, from half past six to ten. Here's your key: room 412. The lift is on the left.",
+      "bg": "Да, от шест и половина до десет. Ето ви ключа: стая 412. Асансьорът е вляво.",
+      "de": "Ja, von halb sieben bis zehn. Hier ist Ihr Schlüssel: Zimmer 412. Der Aufzug ist links.",
+      "es": "Sí, de seis y media a diez. Aquí tiene su llave: habitación 412. El ascensor está a la izquierda."
+     }
+    },
+    {
+     "speaker": "you",
+     "text": "",
+     "translations": {},
+     "choices": [
+      {
+       "text": "Merci. Est-ce que je peux avoir une facture au nom de ma société ?",
+       "correct": true,
+       "translations": {
+        "en": "Thank you. Can I have an invoice in my company's name?",
+        "bg": "Благодаря. Може ли да получа фактура на името на фирмата ми?",
+        "de": "Danke. Kann ich eine Rechnung auf den Namen meiner Firma bekommen?",
+        "es": "Gracias. ¿Me puede dar una factura a nombre de mi empresa?"
+       }
+      },
+      {
+       "text": "Je me couche à six heures et demie.",
+       "correct": false,
+       "translations": {
+        "en": "I go to bed at half past six.",
+        "bg": "Лягам си в шест и половина.",
+        "de": "Ich gehe um halb sieben ins Bett.",
+        "es": "Me acuesto a las seis y media."
+       },
+       "feedback": {
+        "en": "Half past six is when breakfast starts! Ask something useful for your trip.",
+        "bg": "В шест и половина започва закуската! Попитай нещо полезно за командировката.",
+        "de": "Um halb sieben beginnt das Frühstück! Frag etwas Nützliches für deine Reise.",
+        "es": "¡A las seis y media empieza el desayuno! Pregunta algo útil para tu viaje."
+       }
+      },
+      {
+       "text": "Où est la gare ?",
+       "correct": false,
+       "translations": {
+        "en": "Where is the station?",
+        "bg": "Къде е гарата?",
+        "de": "Wo ist der Bahnhof?",
+        "es": "¿Dónde está la estación?"
+       },
+       "feedback": {
+        "en": "You've just arrived – you're not leaving yet! Think about your expense report.",
+        "bg": "Току-що пристигаш – още не си тръгваш! Помисли за отчета за разходите.",
+        "de": "Du bist gerade angekommen – du fährst noch nicht ab! Denk an deine Spesenabrechnung.",
+        "es": "Acabas de llegar, ¡todavía no te vas! Piensa en tu nota de gastos."
+       }
+      }
+     ]
+    },
+    {
+     "speaker": "marie",
+     "text": "Bien sûr, elle sera prête à votre départ. Le code wifi est sur la carte. Autre chose ?",
+     "translations": {
+      "en": "Of course, it will be ready when you check out. The wifi password is on the card. Anything else?",
+      "bg": "Разбира се, ще бъде готова при напускането ви. Паролата за wifi-то е на картата. Нещо друго?",
+      "de": "Natürlich, sie ist bei Ihrer Abreise fertig. Das WLAN-Passwort steht auf der Karte. Sonst noch etwas?",
+      "es": "Por supuesto, estará lista a su salida. La clave del wifi está en la tarjeta. ¿Algo más?"
+     }
+    },
+    {
+     "speaker": "you",
+     "text": "",
+     "translations": {},
+     "choices": [
+      {
+       "text": "Non, c'est tout. Merci beaucoup !",
+       "correct": true,
+       "translations": {
+        "en": "No, that's all. Thank you very much!",
+        "bg": "Не, това е всичко. Много благодаря!",
+        "de": "Nein, das ist alles. Vielen Dank!",
+        "es": "No, eso es todo. ¡Muchas gracias!"
+       }
+      },
+      {
+       "text": "Bof.",
+       "correct": false,
+       "translations": {
+        "en": "Meh.",
+        "bg": "Ами… горе-долу.",
+        "de": "Naja.",
+        "es": "Bah."
+       },
+       "feedback": {
+        "en": "“Bof” sounds unimpressed – a bit rude when someone is helping you. Thank her!",
+        "bg": "„Bof“ звучи незаинтересовано – малко грубо, когато някой ти помага. Благодари ѝ!",
+        "de": "„Bof“ klingt gelangweilt – etwas unhöflich, wenn dir jemand hilft. Bedank dich!",
+        "es": "«Bof» suena a desinterés, un poco maleducado cuando alguien te ayuda. ¡Dale las gracias!"
+       }
+      }
+     ]
+    },
+    {
+     "speaker": "marie",
+     "text": "Bienvenue ! Bonne soirée, et mettez votre tuque : il fait frette dehors !",
+     "translations": {
+      "en": "You're welcome! Have a nice evening, and put your hat on – it's freezing outside!",
+      "bg": "Няма защо! Приятна вечер и си сложете шапката – навън е кучешки студ!",
+      "de": "Gern geschehen! Schönen Abend, und setzen Sie Ihre Mütze auf – draußen ist es eiskalt!",
+      "es": "¡De nada! Buenas noches, y póngase el gorro: ¡hace un frío que pela!"
+     }
     }
    ]
   }
@@ -7176,6 +8326,27 @@
    ],
    "cultureNote": "fr-c-suisse",
    "reading": "fr-r-geneve"
+  },
+  {
+   "id": "fr-p-quebec",
+   "section": "core",
+   "name": "Québec",
+   "country": "Canada",
+   "lat": 46.8139,
+   "lng": -71.208,
+   "unlockAfterLesson": "fr-a1-15",
+   "description": {
+    "en": "A walled old town above the St. Lawrence River, snowy winters and the warmest “bienvenue!” in North America.",
+    "bg": "Старинен град с крепостни стени над река Свети Лаврентий, снежни зими и най-сърдечното „bienvenue!“ в Северна Америка.",
+    "de": "Eine ummauerte Altstadt über dem Sankt-Lorenz-Strom, verschneite Winter und das herzlichste „bienvenue!“ Nordamerikas.",
+    "es": "Un casco antiguo amurallado sobre el río San Lorenzo, inviernos nevados y el «bienvenue!» más cálido de Norteamérica."
+   },
+   "localItems": [
+    "fr-un-depanneur",
+    "fr-cest-correct",
+    "fr-une-tuque"
+   ],
+   "cultureNote": "fr-c-vieux-quebec"
   }
  ]
 }
