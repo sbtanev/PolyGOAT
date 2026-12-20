@@ -1,5 +1,5 @@
 {
- "version": "1.5.0",
+ "version": "1.6.0",
  "language": {
   "code": "es",
   "name": {
@@ -3739,6 +3739,523 @@
     "de": "Sehr locker, unter Freunden – wie „tío“ in Spanien oder „parce“ in Kolumbien.",
     "fr": "Très familier, entre amis – comme « tío » en Espagne ou « parce » en Colombie."
    }
+  },
+  {
+   "id": "es-donde-vives",
+   "text": "¿dónde vives?",
+   "kind": "phrase",
+   "translations": {
+    "en": "where do you live?",
+    "bg": "къде живееш?",
+    "de": "wo wohnst du?",
+    "fr": "où est-ce que tu habites ?"
+   },
+   "translationStatus": {
+    "en": "auto",
+    "bg": "auto",
+    "de": "auto",
+    "fr": "auto"
+   },
+   "slang": {
+    "es-ES": "¿dónde vives?",
+    "es-MX": "¿dónde vives?",
+    "es-AR": "¿dónde vivís?",
+    "es-CO": "¿dónde vive? (usted, very common)"
+   }
+  },
+  {
+   "id": "es-vivo-en-un-piso",
+   "text": "vivo en un piso en el centro",
+   "kind": "sentence",
+   "translations": {
+    "en": "I live in a flat in the centre",
+    "bg": "живея в апартамент в центъра",
+    "de": "ich wohne in einer Wohnung im Zentrum",
+    "fr": "j'habite dans un appartement en centre-ville"
+   },
+   "translationStatus": {
+    "en": "auto",
+    "bg": "auto",
+    "de": "auto",
+    "fr": "auto"
+   },
+   "slang": {
+    "es-ES": "vivo en un piso en el centro",
+    "es-MX": "vivo en un departamento en el centro",
+    "es-AR": "vivo en un depto en el centro",
+    "es-CO": "vivo en un apartamento en el centro"
+   },
+   "notes": {
+    "en": "In Spain el piso means both “flat” and “floor”: vivo en el tercer piso = I live on the third floor.",
+    "bg": "В Испания el piso означава и „апартамент“, и „етаж“: vivo en el tercer piso = живея на третия етаж.",
+    "de": "In Spanien heißt el piso sowohl „Wohnung“ als auch „Stockwerk“: vivo en el tercer piso = ich wohne im dritten Stock.",
+    "fr": "En Espagne, el piso veut dire « appartement » et aussi « étage » : vivo en el tercer piso = j'habite au troisième étage."
+   }
+  },
+  {
+   "id": "es-companeros-de-piso",
+   "text": "vivo con dos compañeros de piso",
+   "kind": "sentence",
+   "translations": {
+    "en": "I live with two flatmates",
+    "bg": "живея с двама съквартиранти",
+    "de": "ich wohne mit zwei Mitbewohnern zusammen",
+    "fr": "j'habite avec deux colocataires"
+   },
+   "translationStatus": {
+    "en": "auto",
+    "bg": "auto",
+    "de": "auto",
+    "fr": "auto"
+   },
+   "slang": {
+    "es-ES": "vivo con dos compis de piso",
+    "es-MX": "vivo con dos roomies",
+    "es-AR": "vivo con dos compañeros de depto",
+    "es-CO": "vivo con dos roomies"
+   }
+  },
+  {
+   "id": "es-el-alquiler",
+   "text": "el alquiler",
+   "kind": "word",
+   "translations": {
+    "en": "the rent",
+    "bg": "наемът",
+    "de": "die Miete",
+    "fr": "le loyer"
+   },
+   "translationStatus": {
+    "en": "auto",
+    "bg": "auto",
+    "de": "auto",
+    "fr": "auto"
+   },
+   "slang": {
+    "es-ES": "el alquiler",
+    "es-MX": "la renta",
+    "es-AR": "el alquiler",
+    "es-CO": "el arriendo"
+   },
+   "notes": {
+    "en": "¿Cuánto pagas de alquiler? – How much rent do you pay?",
+    "bg": "¿Cuánto pagas de alquiler? – Колко плащаш наем?",
+    "de": "¿Cuánto pagas de alquiler? – Wie viel Miete zahlst du?",
+    "fr": "¿Cuánto pagas de alquiler? – Tu paies combien de loyer ?"
+   }
+  },
+  {
+   "id": "es-la-cocina",
+   "text": "la cocina",
+   "kind": "word",
+   "translations": {
+    "en": "the kitchen",
+    "bg": "кухнята",
+    "de": "die Küche",
+    "fr": "la cuisine"
+   },
+   "translationStatus": {
+    "en": "auto",
+    "bg": "auto",
+    "de": "auto",
+    "fr": "auto"
+   },
+   "notes": {
+    "en": "Also “cooking”: la cocina mexicana = Mexican cuisine.",
+    "bg": "Означава и „кухня“ в смисъл на готвене: la cocina mexicana = мексиканската кухня.",
+    "de": "Auch „Küche“ im Sinne von Kochkunst: la cocina mexicana = die mexikanische Küche.",
+    "fr": "Veut aussi dire la cuisine au sens culinaire : la cocina mexicana = la cuisine mexicaine."
+   }
+  },
+  {
+   "id": "es-el-dormitorio",
+   "text": "el dormitorio",
+   "kind": "word",
+   "translations": {
+    "en": "the bedroom",
+    "bg": "спалнята",
+    "de": "das Schlafzimmer",
+    "fr": "la chambre"
+   },
+   "translationStatus": {
+    "en": "auto",
+    "bg": "auto",
+    "de": "auto",
+    "fr": "auto"
+   },
+   "slang": {
+    "es-ES": "el dormitorio / la habitación",
+    "es-MX": "la recámara",
+    "es-AR": "la pieza",
+    "es-CO": "la alcoba / el cuarto"
+   }
+  },
+  {
+   "id": "es-el-salon",
+   "text": "el salón",
+   "kind": "word",
+   "translations": {
+    "en": "the living room",
+    "bg": "всекидневната, холът",
+    "de": "das Wohnzimmer",
+    "fr": "le salon"
+   },
+   "translationStatus": {
+    "en": "auto",
+    "bg": "auto",
+    "de": "auto",
+    "fr": "auto"
+   },
+   "slang": {
+    "es-ES": "el salón",
+    "es-MX": "la sala",
+    "es-AR": "el living",
+    "es-CO": "la sala"
+   }
+  },
+  {
+   "id": "es-hay-un-balcon",
+   "text": "hay un balcón",
+   "kind": "phrase",
+   "translations": {
+    "en": "there's a balcony",
+    "bg": "има балкон",
+    "de": "es gibt einen Balkon",
+    "fr": "il y a un balcon"
+   },
+   "translationStatus": {
+    "en": "auto",
+    "bg": "auto",
+    "de": "auto",
+    "fr": "auto"
+   }
+  },
+  {
+   "id": "es-pequeno-pero-acogedor",
+   "text": "es pequeño pero acogedor",
+   "kind": "sentence",
+   "translations": {
+    "en": "it's small but cosy",
+    "bg": "малък е, но е уютен",
+    "de": "sie ist klein, aber gemütlich",
+    "fr": "il est petit mais accueillant"
+   },
+   "translationStatus": {
+    "en": "auto",
+    "bg": "auto",
+    "de": "auto",
+    "fr": "auto"
+   },
+   "notes": {
+    "en": "About el piso (masculine). For la casa: es pequeña pero acogedora.",
+    "bg": "За el piso (м. р.). За la casa: es pequeña pero acogedora.",
+    "de": "Bezogen auf el piso (maskulin). Für la casa: es pequeña pero acogedora.",
+    "fr": "Pour el piso (masculin). Pour la casa : es pequeña pero acogedora."
+   }
+  },
+  {
+   "id": "es-estas-en-tu-casa",
+   "text": "¡pasa, pasa! estás en tu casa",
+   "kind": "sentence",
+   "translations": {
+    "en": "come in, come in! make yourself at home",
+    "bg": "влизай, влизай! чувствай се като у дома си",
+    "de": "komm rein, komm rein! Fühl dich wie zu Hause",
+    "fr": "entre, entre ! fais comme chez toi"
+   },
+   "translationStatus": {
+    "en": "auto",
+    "bg": "auto",
+    "de": "auto",
+    "fr": "auto"
+   },
+   "native": "¡pasa, pasa! mi casa es tu casa",
+   "slang": {
+    "es-AR": "¡pasá, pasá! estás en tu casa",
+    "es-CO": "¡siga, siga! está en su casa"
+   },
+   "notes": {
+    "en": "Hosts say “pasa” twice – it sounds warmer. In Colombia you'll hear “¡siga!” (come in).",
+    "bg": "Домакините казват „pasa“ два пъти – звучи по-сърдечно. В Колумбия ще чуеш „¡siga!“ (заповядай, влез).",
+    "de": "Gastgeber sagen zweimal „pasa“ – das klingt herzlicher. In Kolumbien hörst du „¡siga!“ (komm rein).",
+    "fr": "On dit « pasa » deux fois – c'est plus chaleureux. En Colombie, on entend « ¡siga! » (entre)."
+   }
+  },
+  {
+   "id": "es-que-hiciste",
+   "text": "¿qué hiciste el fin de semana?",
+   "kind": "sentence",
+   "translations": {
+    "en": "what did you do at the weekend?",
+    "bg": "какво прави през уикенда?",
+    "de": "was hast du am Wochenende gemacht?",
+    "fr": "qu'est-ce que tu as fait ce week-end ?"
+   },
+   "translationStatus": {
+    "en": "auto",
+    "bg": "auto",
+    "de": "auto",
+    "fr": "auto"
+   },
+   "slang": {
+    "es-ES": "¿qué hiciste el finde? / ¿qué has hecho este finde?",
+    "es-MX": "¿qué hiciste el fin?",
+    "es-AR": "¿qué hiciste el finde?",
+    "es-CO": "¿qué hizo el fin de semana?"
+   },
+   "notes": {
+    "en": "On a Monday in Spain you'll often hear the perfect tense: ¿Qué has hecho este finde?",
+    "bg": "В понеделник в Испания често ще чуеш минало неопределено време: ¿Qué has hecho este finde?",
+    "de": "Montags hört man in Spanien oft das Perfekt: ¿Qué has hecho este finde?",
+    "fr": "Le lundi en Espagne, on entend souvent le passé composé : ¿Qué has hecho este finde?"
+   }
+  },
+  {
+   "id": "es-ayer",
+   "text": "ayer",
+   "kind": "word",
+   "translations": {
+    "en": "yesterday",
+    "bg": "вчера",
+    "de": "gestern",
+    "fr": "hier"
+   },
+   "translationStatus": {
+    "en": "auto",
+    "bg": "auto",
+    "de": "auto",
+    "fr": "auto"
+   }
+  },
+  {
+   "id": "es-anoche",
+   "text": "anoche",
+   "kind": "word",
+   "translations": {
+    "en": "last night",
+    "bg": "снощи",
+    "de": "gestern Abend, letzte Nacht",
+    "fr": "hier soir"
+   },
+   "translationStatus": {
+    "en": "auto",
+    "bg": "auto",
+    "de": "auto",
+    "fr": "auto"
+   }
+  },
+  {
+   "id": "es-el-sabado-pasado",
+   "text": "el sábado pasado",
+   "kind": "phrase",
+   "translations": {
+    "en": "last Saturday",
+    "bg": "миналата събота",
+    "de": "letzten Samstag",
+    "fr": "samedi dernier"
+   },
+   "translationStatus": {
+    "en": "auto",
+    "bg": "auto",
+    "de": "auto",
+    "fr": "auto"
+   }
+  },
+  {
+   "id": "es-fui-a",
+   "text": "fui a…",
+   "kind": "phrase",
+   "translations": {
+    "en": "I went to…",
+    "bg": "отидох до… / ходих на…",
+    "de": "ich bin nach / zu … gegangen",
+    "fr": "je suis allé(e) à…"
+   },
+   "translationStatus": {
+    "en": "auto",
+    "bg": "auto",
+    "de": "auto",
+    "fr": "auto"
+   },
+   "notes": {
+    "en": "fui is the past of ir (to go) and also of ser (to be): fui al cine = I went to the cinema; fue genial = it was great.",
+    "bg": "fui е минало време и на ir (отивам), и на ser (съм): fui al cine = ходих на кино; fue genial = беше страхотно.",
+    "de": "fui ist die Vergangenheit von ir (gehen) und auch von ser (sein): fui al cine = ich war im Kino; fue genial = es war toll.",
+    "fr": "fui est le passé de ir (aller) et aussi de ser (être) : fui al cine = je suis allé au cinéma ; fue genial = c'était génial."
+   }
+  },
+  {
+   "id": "es-comi-con-amigos",
+   "text": "comí con unos amigos",
+   "kind": "sentence",
+   "translations": {
+    "en": "I had lunch with some friends",
+    "bg": "обядвах с приятели",
+    "de": "ich habe mit ein paar Freunden gegessen",
+    "fr": "j'ai déjeuné avec des amis"
+   },
+   "translationStatus": {
+    "en": "auto",
+    "bg": "auto",
+    "de": "auto",
+    "fr": "auto"
+   }
+  },
+  {
+   "id": "es-vi-una-peli",
+   "text": "vi una peli",
+   "kind": "phrase",
+   "translations": {
+    "en": "I watched a film",
+    "bg": "гледах филм",
+    "de": "ich habe einen Film gesehen",
+    "fr": "j'ai vu un film"
+   },
+   "translationStatus": {
+    "en": "auto",
+    "bg": "auto",
+    "de": "auto",
+    "fr": "auto"
+   },
+   "native": "vi una peli",
+   "notes": {
+    "en": "la peli = la película – everybody says peli in casual speech.",
+    "bg": "la peli = la película – в разговорната реч всички казват peli.",
+    "de": "la peli = la película – umgangssprachlich sagen alle peli.",
+    "fr": "la peli = la película – à l'oral, tout le monde dit peli."
+   }
+  },
+  {
+   "id": "es-lo-pase-genial",
+   "text": "¡lo pasé genial!",
+   "kind": "phrase",
+   "translations": {
+    "en": "I had a great time!",
+    "bg": "прекарах страхотно!",
+    "de": "es war super! / ich hatte eine tolle Zeit!",
+    "fr": "je me suis super bien amusé(e) !"
+   },
+   "translationStatus": {
+    "en": "auto",
+    "bg": "auto",
+    "de": "auto",
+    "fr": "auto"
+   },
+   "slang": {
+    "es-ES": "¡lo pasé genial! / ¡lo pasé bomba!",
+    "es-MX": "¡me la pasé súper bien!",
+    "es-AR": "¡la pasé bárbaro!",
+    "es-CO": "¡la pasé muy bien, estuvo bacano!"
+   }
+  },
+  {
+   "id": "es-no-hice-nada",
+   "text": "no hice nada especial",
+   "kind": "sentence",
+   "translations": {
+    "en": "I didn't do anything special",
+    "bg": "не правих нищо специално",
+    "de": "ich habe nichts Besonderes gemacht",
+    "fr": "je n'ai rien fait de spécial"
+   },
+   "translationStatus": {
+    "en": "auto",
+    "bg": "auto",
+    "de": "auto",
+    "fr": "auto"
+   }
+  },
+  {
+   "id": "es-que-tal-fue",
+   "text": "¿qué tal fue?",
+   "kind": "phrase",
+   "translations": {
+    "en": "how was it?",
+    "bg": "как мина?",
+    "de": "wie war's?",
+    "fr": "c'était comment ?"
+   },
+   "translationStatus": {
+    "en": "auto",
+    "bg": "auto",
+    "de": "auto",
+    "fr": "auto"
+   },
+   "slang": {
+    "es-ES": "¿qué tal fue? / ¿qué tal?",
+    "es-MX": "¿qué tal estuvo?",
+    "es-AR": "¿cómo estuvo?",
+    "es-CO": "¿cómo le fue?"
+   }
+  },
+  {
+   "id": "es-la-malafolla",
+   "text": "la malafollá",
+   "kind": "word",
+   "translations": {
+    "en": "Granada's famous grumpy, deadpan manner",
+    "bg": "прочутата гранадска намусеност и сух хумор",
+    "de": "Granadas berühmte Grantigkeit mit trockenem Humor",
+    "fr": "la fameuse mauvaise humeur pince-sans-rire de Grenade"
+   },
+   "translationStatus": {
+    "en": "auto",
+    "bg": "auto",
+    "de": "auto",
+    "fr": "auto"
+   },
+   "notes": {
+    "en": "Colloquial and a bit cheeky. Locals joke about it themselves: a waiter who answers in two words isn't rude – that's la malafollá granaína.",
+    "bg": "Разговорно и леко дръзко. Самите местни се шегуват с това: сервитьор, който отговаря с две думи, не е груб – това е la malafollá granaína.",
+    "de": "Umgangssprachlich und etwas frech. Die Einheimischen machen selbst Witze darüber: Ein Kellner, der mit zwei Worten antwortet, ist nicht unhöflich – das ist la malafollá granaína.",
+    "fr": "Familier et un peu osé. Les Grenadins en plaisantent eux-mêmes : un serveur qui répond en deux mots n'est pas impoli – c'est la malafollá granaína."
+   }
+  },
+  {
+   "id": "es-un-carmen",
+   "text": "un carmen",
+   "kind": "word",
+   "translations": {
+    "en": "a carmen – a traditional Granada house with a walled garden",
+    "bg": "„кармен“ – традиционна гранадска къща с градина, оградена със стени",
+    "de": "ein Carmen – traditionelles Haus mit ummauertem Garten in Granada",
+    "fr": "un carmen – maison traditionnelle de Grenade avec un jardin clos"
+   },
+   "translationStatus": {
+    "en": "auto",
+    "bg": "auto",
+    "de": "auto",
+    "fr": "auto"
+   },
+   "notes": {
+    "en": "Typical of the Albaicín. Many carmenes are now restaurants with a view of the Alhambra.",
+    "bg": "Типични са за квартал Албайсин. Днес много кармени са ресторанти с изглед към Алхамбра.",
+    "de": "Typisch für den Albaicín. Viele Cármenes sind heute Restaurants mit Blick auf die Alhambra.",
+    "fr": "Typiques de l'Albaicín. Beaucoup de carmenes sont aujourd'hui des restaurants avec vue sur l'Alhambra."
+   }
+  },
+  {
+   "id": "es-oju",
+   "text": "¡ojú!",
+   "kind": "word",
+   "translations": {
+    "en": "wow! / goodness! (Andalusia)",
+    "bg": "леле! / боже! (Андалусия)",
+    "de": "Mensch! / Wahnsinn! (Andalusien)",
+    "fr": "oh là là ! (Andalousie)"
+   },
+   "translationStatus": {
+    "en": "auto",
+    "bg": "auto",
+    "de": "auto",
+    "fr": "auto"
+   },
+   "notes": {
+    "en": "Short for ¡Jesús! Used for surprise, heat or tiredness: ¡Ojú, qué calor!",
+    "bg": "Съкратено от ¡Jesús! Изразява изненада, жега или умора: ¡Ojú, qué calor! (Леле, каква жега!)",
+    "de": "Kurz für ¡Jesús! Für Überraschung, Hitze oder Müdigkeit: ¡Ojú, qué calor! (Mensch, ist das heiß!)",
+    "fr": "Abréviation de ¡Jesús! Pour la surprise, la chaleur ou la fatigue : ¡Ojú, qué calor! (Oh là là, quelle chaleur !)"
+   }
   }
  ],
  "grammarNotes": [
@@ -3945,6 +4462,38 @@
     "de": "**poder** (o → ue) + Infinitiv = können / dürfen:\n\n- **puedo** · **puedes** · **puede**\n- **podemos** · **podéis** · **pueden**\n\nDrei höfliche Fragen:\n\n- **¿Puedo** dejar la maleta aquí? – Darf ich…? (Erlaubnis für dich)\n- **¿Me puede** ayudar, por favor? – Können Sie mir helfen? (usted)\n- **¿Se puede** pagar con tarjeta? – Kann man…? (allgemein)\n\nNo puedo = ich kann nicht: Lo siento, no puedo.",
     "fr": "**poder** (o → ue) + infinitif = pouvoir :\n\n- **puedo** · **puedes** · **puede**\n- **podemos** · **podéis** · **pueden**\n\nTrois façons polies de demander :\n\n- **¿Puedo** dejar la maleta aquí? – Je peux… ? (permission pour toi)\n- **¿Me puede** ayudar, por favor? – Vous pouvez m'aider ? (usted)\n- **¿Se puede** pagar con tarjeta? – On peut… ? (en général)\n\nNo puedo = je ne peux pas : Lo siento, no puedo."
    }
+  },
+  {
+   "id": "es-g-hay",
+   "level": "A1",
+   "title": {
+    "en": "Hay or está? – there is vs. where it is",
+    "bg": "Hay или está? – „има“ и „намира се“",
+    "de": "Hay oder está? – „es gibt“ und „befindet sich“",
+    "fr": "Hay ou está ? – « il y a » et « se trouve »"
+   },
+   "body": {
+    "en": "**hay** = there is / there are. It never changes and goes with **un / una / unos**, **numbers** or **no article**:\n\n- En mi piso **hay** un balcón.\n- **Hay** dos dormitorios.\n- ¿**Hay** wifi? – No, no **hay**.\n\n**está / están** = is / are (located). Use it with **el / la / los / las** or a name – things you already know exist:\n\n- La cocina **está** al lado del salón.\n- Los dormitorios **están** arriba.\n\nWhere exactly: **al lado de** (next to) · **enfrente de** (opposite) · **arriba** (upstairs) · **abajo** (downstairs).\n\nde + el → **del**: al lado **del** salón.",
+    "bg": "**hay** = има (в смисъл „съществува“). Не се променя и стои пред **un / una / unos**, **числа** или **дума без член**:\n\n- En mi piso **hay** un balcón. – В апартамента ми има балкон.\n- **Hay** dos dormitorios. – Има две спални.\n- ¿**Hay** wifi? – No, no **hay**. – Има ли wifi? – Не, няма.\n\n**está / están** = намира се / намират се. Използва се с **el / la / los / las** или име – неща, за които вече знаем, че ги има:\n\n- La cocina **está** al lado del salón. – Кухнята е до хола.\n- Los dormitorios **están** arriba. – Спалните са горе.\n\nКъде точно: **al lado de** (до) · **enfrente de** (срещу) · **arriba** (горе) · **abajo** (долу).\n\nde + el → **del**: al lado **del** salón.",
+    "de": "**hay** = es gibt. Es ändert sich nie und steht mit **un / una / unos**, **Zahlen** oder **ohne Artikel**:\n\n- En mi piso **hay** un balcón.\n- **Hay** dos dormitorios.\n- ¿**Hay** wifi? – No, no **hay**.\n\n**está / están** = ist / sind (befindet sich). Mit **el / la / los / las** oder einem Namen – Dinge, von denen man schon weiß, dass es sie gibt:\n\n- La cocina **está** al lado del salón.\n- Los dormitorios **están** arriba.\n\nWo genau: **al lado de** (neben) · **enfrente de** (gegenüber) · **arriba** (oben) · **abajo** (unten).\n\nde + el → **del**: al lado **del** salón.",
+    "fr": "**hay** = il y a. Il ne change jamais et s'emploie avec **un / una / unos**, des **nombres** ou **sans article** :\n\n- En mi piso **hay** un balcón.\n- **Hay** dos dormitorios.\n- ¿**Hay** wifi? – No, no **hay**.\n\n**está / están** = est / sont (se trouve). Avec **el / la / los / las** ou un nom – des choses dont on sait déjà qu'elles existent :\n\n- La cocina **está** al lado del salón.\n- Los dormitorios **están** arriba.\n\nOù exactement : **al lado de** (à côté de) · **enfrente de** (en face de) · **arriba** (en haut) · **abajo** (en bas).\n\nde + el → **del** : al lado **del** salón."
+   }
+  },
+  {
+   "id": "es-g-preterito",
+   "level": "A2",
+   "title": {
+    "en": "The pretérito indefinido – what you did",
+    "bg": "Pretérito indefinido – какво направи",
+    "de": "Das Pretérito indefinido – was du gemacht hast",
+    "fr": "Le pretérito indefinido – ce que tu as fait"
+   },
+   "body": {
+    "en": "To talk about a finished moment in the past (**ayer**, **anoche**, **el sábado pasado**), Spanish uses the **pretérito indefinido**.\n\n**-ar** (hablar): habl**é** · habl**aste** · habl**ó** · habl**amos** · habl**asteis** · habl**aron**\n\n**-er / -ir** (comer, salir): com**í** · com**iste** · com**ió** · com**imos** · com**isteis** · com**ieron**\n\nThe accent matters: **hablo** = I speak, **habló** = he / she spoke.\n\nThree irregulars you need every day:\n\n- **ir** and **ser** (the same forms!): fui · fuiste · fue · fuimos · fuisteis · fueron\n- **hacer**: hice · hiciste · hizo · hicimos · hicisteis · hicieron\n- **ver**: vi · viste · vio · vimos · visteis · vieron\n\nIn Spain, for **today** or **this week** people often use the perfect instead: **he comido**, ¿qué **has hecho** hoy? In Latin America the indefinido is used almost always.",
+    "bg": "За приключено действие в миналото (**ayer** – вчера, **anoche** – снощи, **el sábado pasado** – миналата събота) испанският използва **pretérito indefinido** (минало свършено време).\n\n**-ar** (hablar): habl**é** · habl**aste** · habl**ó** · habl**amos** · habl**asteis** · habl**aron**\n\n**-er / -ir** (comer, salir): com**í** · com**iste** · com**ió** · com**imos** · com**isteis** · com**ieron**\n\nУдарението е важно: **hablo** = говоря, **habló** = той / тя говори (вчера).\n\nТри неправилни глагола, които ти трябват всеки ден:\n\n- **ir** и **ser** (едни и същи форми!): fui · fuiste · fue · fuimos · fuisteis · fueron\n- **hacer** (правя): hice · hiciste · hizo · hicimos · hicisteis · hicieron\n- **ver** (виждам): vi · viste · vio · vimos · visteis · vieron\n\nВ Испания за **днес** или **тази седмица** често се използва минало неопределено време: **he comido**, ¿qué **has hecho** hoy? В Латинска Америка почти винаги се казва indefinido.",
+    "de": "Für einen abgeschlossenen Moment in der Vergangenheit (**ayer**, **anoche**, **el sábado pasado**) verwendet man das **Pretérito indefinido**.\n\n**-ar** (hablar): habl**é** · habl**aste** · habl**ó** · habl**amos** · habl**asteis** · habl**aron**\n\n**-er / -ir** (comer, salir): com**í** · com**iste** · com**ió** · com**imos** · com**isteis** · com**ieron**\n\nDer Akzent ist wichtig: **hablo** = ich spreche, **habló** = er / sie sprach.\n\nDrei unregelmäßige Verben für jeden Tag:\n\n- **ir** und **ser** (die gleichen Formen!): fui · fuiste · fue · fuimos · fuisteis · fueron\n- **hacer**: hice · hiciste · hizo · hicimos · hicisteis · hicieron\n- **ver**: vi · viste · vio · vimos · visteis · vieron\n\nIn Spanien sagt man für **heute** oder **diese Woche** oft das Perfekt: **he comido**, ¿qué **has hecho** hoy? In Lateinamerika fast immer das Indefinido.",
+    "fr": "Pour un moment terminé du passé (**ayer**, **anoche**, **el sábado pasado**), l'espagnol emploie le **pretérito indefinido** (proche du passé simple, mais utilisé à l'oral).\n\n**-ar** (hablar) : habl**é** · habl**aste** · habl**ó** · habl**amos** · habl**asteis** · habl**aron**\n\n**-er / -ir** (comer, salir) : com**í** · com**iste** · com**ió** · com**imos** · com**isteis** · com**ieron**\n\nL'accent compte : **hablo** = je parle, **habló** = il / elle a parlé.\n\nTrois irréguliers à connaître :\n\n- **ir** et **ser** (les mêmes formes !) : fui · fuiste · fue · fuimos · fuisteis · fueron\n- **hacer** : hice · hiciste · hizo · hicimos · hicisteis · hicieron\n- **ver** : vi · viste · vio · vimos · visteis · vieron\n\nEn Espagne, pour **aujourd'hui** ou **cette semaine**, on utilise souvent le passé composé : **he comido**, ¿qué **has hecho** hoy ? En Amérique latine, presque toujours l'indefinido."
+   }
   }
  ],
  "cultureNotes": [
@@ -4077,6 +4626,21 @@
     "bg": "Кубинците говорят бързо и напевно: крайното „s“ често изчезва, а „para“ става „pa'“. Приятелите се поздравяват с „¿Qué bolá, asere?“. Автобусът е „la guagua“, а когато се нареждаш на опашка, питаш „¿El último?“ – кой е последен? – за да знаеш след кого си. Много туристи отсядат в casa particular: стая в семеен дом с разрешение да приема гости, със закуска на семейната маса – най-добрият начин да упражняваш испанския си. Вечер хората се събират на Малекона, дългата крайбрежна стена на Хавана, за да си говорят, да ловят риба и да гледат залеза.",
     "de": "Kubaner sprechen schnell und melodisch: Das End-„s“ verschwindet oft, und aus „para“ wird „pa'“. Freunde begrüßen sich mit „¿Qué bolá, asere?“. Der Bus heißt „la guagua“, und wenn du dich in eine Schlange stellst, fragst du „¿El último?“ – wer ist der Letzte? –, damit du weißt, hinter wem du bist. Viele Reisende wohnen in einer Casa particular: ein Zimmer bei einer Familie mit Lizenz für Gäste, Frühstück am Familientisch inklusive – die beste Spanischübung. Abends trifft man sich am Malecón, Havannas langer Uferpromenade, um zu reden, zu angeln und den Sonnenuntergang zu sehen.",
     "fr": "Les Cubains parlent vite et en chantant : le « s » final disparaît souvent et « para » devient « pa' ». Entre amis, on se salue avec « ¿Qué bolá, asere? ». Le bus, c'est « la guagua », et quand tu rejoins une file d'attente, tu demandes « ¿El último? » – qui est le dernier ? – pour savoir derrière qui tu es. Beaucoup de voyageurs logent dans une casa particular : une chambre chez une famille autorisée à recevoir des hôtes, avec le petit-déjeuner à la table familiale – le meilleur moyen de pratiquer ton espagnol. Le soir, on se retrouve sur le Malecón, la longue digue du front de mer de La Havane, pour parler, pêcher et regarder le coucher du soleil."
+   }
+  },
+  {
+   "id": "es-c-granada",
+   "title": {
+    "en": "Free tapas and la malafollá – Granada",
+    "bg": "Безплатни тапас и la malafollá – Гранада",
+    "de": "Gratis-Tapas und la malafollá – Granada",
+    "fr": "Tapas gratuites et la malafollá – Grenade"
+   },
+   "body": {
+    "en": "In Granada, every drink you order at the bar comes with a free tapa – and the next drink brings a different one, so an evening of tapeo can easily replace dinner. Above the city rises the Alhambra, the red palace of the Nasrid kings; book your tickets weeks ahead. Across the valley, the white lanes of the Albaicín climb to the Mirador de San Nicolás, the classic sunset spot. Granadinos are famous for la malafollá – a dry, grumpy-looking manner that is really deadpan humour. Don't take it personally: laugh along and you'll fit right in.",
+    "bg": "В Гранада към всяко питие на бара получаваш безплатна тапа – а със следващото идва различна, така че една вечер с „тапео“ спокойно може да замести вечерята. Над града се издига Алхамбра – червеният дворец на насридските владетели; билетите се купуват седмици предварително. От другата страна на долината белите улички на Албайсин се изкачват до Мирадор де Сан Николас – класическото място за залез. Гранадците са известни с la malafollá – сухо, привидно намусено държане, което всъщност е хумор с каменно лице. Не го приемай лично: посмей се и веднага ще станеш свой.",
+    "de": "In Granada bekommst du an der Bar zu jedem Getränk eine Tapa gratis – und zum nächsten Getränk eine andere, sodass ein Abend „tapeo“ locker das Abendessen ersetzt. Über der Stadt thront die Alhambra, der rote Palast der Nasriden; Tickets bucht man Wochen im Voraus. Auf der anderen Seite des Tals steigen die weißen Gassen des Albaicín zum Mirador de San Nicolás hinauf, dem klassischen Ort für den Sonnenuntergang. Die Granadiner sind berühmt für la malafollá – eine trockene, scheinbar mürrische Art, die in Wahrheit trockener Humor ist. Nimm es nicht persönlich: Lach mit, und du gehörst dazu.",
+    "fr": "À Grenade, chaque boisson commandée au bar est servie avec une tapa gratuite – et la suivante en apporte une autre, si bien qu'une soirée de tapeo remplace facilement le dîner. Au-dessus de la ville se dresse l'Alhambra, le palais rouge des rois nasrides ; réserve tes billets des semaines à l'avance. De l'autre côté de la vallée, les ruelles blanches de l'Albaicín montent jusqu'au Mirador de San Nicolás, le point de vue classique au coucher du soleil. Les Grenadins sont célèbres pour la malafollá – un air sec et bougon qui cache en fait un humour pince-sans-rire. Ne le prends pas mal : ris avec eux et tu seras vite adopté."
    }
   }
  ],
@@ -6004,6 +6568,306 @@
       "bg": "закуската е включена",
       "de": "das Frühstück ist inklusive",
       "fr": "le petit-déjeuner est compris"
+     }
+    }
+   ]
+  },
+  {
+   "id": "es-a1-17",
+   "level": "A1",
+   "section": "core",
+   "title": {
+    "en": "Mi casa – Where I live",
+    "bg": "Mi casa – Къде живея",
+    "de": "Mi casa – Wo ich wohne",
+    "fr": "Mi casa – Chez moi"
+   },
+   "description": {
+    "en": "Talk about your flat, the rooms and the rent – and welcome a guest like a native",
+    "bg": "Разкажи за апартамента си, стаите и наема – и посрещни гост като местен",
+    "de": "Über deine Wohnung, die Zimmer und die Miete sprechen – und Gäste wie Einheimische empfangen",
+    "fr": "Parler de ton appartement, des pièces et du loyer – et accueillir un invité comme un natif"
+   },
+   "items": [
+    "es-donde-vives",
+    "es-vivo-en-un-piso",
+    "es-companeros-de-piso",
+    "es-el-alquiler",
+    "es-la-cocina",
+    "es-el-dormitorio",
+    "es-el-salon",
+    "es-hay-un-balcon",
+    "es-pequeno-pero-acogedor",
+    "es-estas-en-tu-casa"
+   ],
+   "grammar": [
+    "es-g-hay"
+   ],
+   "exercises": [
+    {
+     "type": "fill_blank",
+     "prompt": "En mi piso ___ dos dormitorios y un balcón.",
+     "answer": "hay",
+     "options": [
+      "hay",
+      "está",
+      "es"
+     ],
+     "itemId": "es-hay-un-balcon",
+     "explanation": {
+      "en": "With numbers and un / una → hay (there are).",
+      "bg": "С числа и un / una → hay (има).",
+      "de": "Mit Zahlen und un / una → hay (es gibt).",
+      "fr": "Avec un nombre ou un / una → hay (il y a)."
+     }
+    },
+    {
+     "type": "fill_blank",
+     "prompt": "La cocina ___ al lado del salón.",
+     "answer": "está",
+     "options": [
+      "está",
+      "hay",
+      "es"
+     ],
+     "itemId": "es-la-cocina",
+     "explanation": {
+      "en": "With la / el + where it is → está.",
+      "bg": "С la / el + къде се намира → está.",
+      "de": "Mit la / el + wo es ist → está.",
+      "fr": "Avec la / el + où ça se trouve → está."
+     }
+    },
+    {
+     "type": "fill_blank",
+     "prompt": "Este mes tengo que pagar el ___ antes del día cinco.",
+     "answer": "alquiler",
+     "alternatives": [
+      "arriendo"
+     ],
+     "options": [
+      "alquiler",
+      "salón",
+      "balcón"
+     ],
+     "itemId": "es-el-alquiler"
+    },
+    {
+     "type": "choose",
+     "prompt": {
+      "en": "Your Argentine friend says: “Dejá la valija en mi pieza.” Where should you put the suitcase?",
+      "bg": "Приятелят ти от Аржентина казва: „Dejá la valija en mi pieza.“ Къде да оставиш куфара?",
+      "de": "Dein argentinischer Freund sagt: „Dejá la valija en mi pieza.“ Wohin sollst du den Koffer stellen?",
+      "fr": "Ton ami argentin dit : « Dejá la valija en mi pieza. » Où dois-tu poser la valise ?"
+     },
+     "options": [
+      {
+       "en": "In the bedroom",
+       "bg": "В спалнята",
+       "de": "Ins Schlafzimmer",
+       "fr": "Dans la chambre"
+      },
+      {
+       "en": "In the kitchen",
+       "bg": "В кухнята",
+       "de": "In die Küche",
+       "fr": "Dans la cuisine"
+      },
+      {
+       "en": "On the balcony",
+       "bg": "На балкона",
+       "de": "Auf den Balkon",
+       "fr": "Sur le balcon"
+      }
+     ],
+     "answer": {
+      "en": "In the bedroom",
+      "bg": "В спалнята",
+      "de": "Ins Schlafzimmer",
+      "fr": "Dans la chambre"
+     },
+     "itemId": "es-el-dormitorio",
+     "explanation": {
+      "en": "Bedroom: el dormitorio / la habitación (Spain), la recámara (Mexico), la pieza (Argentina), la alcoba (Colombia).",
+      "bg": "Спалня: el dormitorio / la habitación (Испания), la recámara (Мексико), la pieza (Аржентина), la alcoba (Колумбия).",
+      "de": "Schlafzimmer: el dormitorio / la habitación (Spanien), la recámara (Mexiko), la pieza (Argentinien), la alcoba (Kolumbien).",
+      "fr": "Chambre : el dormitorio / la habitación (Espagne), la recámara (Mexique), la pieza (Argentine), la alcoba (Colombie)."
+     }
+    },
+    {
+     "type": "choose",
+     "prompt": {
+      "en": "A friend rings your doorbell for the first time. What do you say?",
+      "bg": "Приятел звъни на вратата ти за първи път. Какво казваш?",
+      "de": "Ein Freund klingelt zum ersten Mal bei dir. Was sagst du?",
+      "fr": "Un ami sonne chez toi pour la première fois. Que dis-tu ?"
+     },
+     "options": [
+      "¡Pasa, pasa! Estás en tu casa.",
+      "¡Hay un balcón!",
+      "¿Dónde vives?"
+     ],
+     "answer": "¡Pasa, pasa! Estás en tu casa.",
+     "itemId": "es-estas-en-tu-casa"
+    },
+    {
+     "type": "order_words",
+     "sentence": "vivo con dos compañeros de piso",
+     "itemId": "es-companeros-de-piso",
+     "translation": {
+      "en": "I live with two flatmates",
+      "bg": "живея с двама съквартиранти",
+      "de": "ich wohne mit zwei Mitbewohnern zusammen",
+      "fr": "j'habite avec deux colocataires"
+     }
+    }
+   ]
+  },
+  {
+   "id": "es-a2-01",
+   "level": "A2",
+   "section": "core",
+   "title": {
+    "en": "¿Qué tal el finde? – Talking about the weekend",
+    "bg": "¿Qué tal el finde? – Как мина уикендът?",
+    "de": "¿Qué tal el finde? – Wie war das Wochenende?",
+    "fr": "¿Qué tal el finde? – Raconter son week-end"
+   },
+   "description": {
+    "en": "Your first past tense: say what you did yesterday and at the weekend, and ask how it went",
+    "bg": "Първото ти минало време: разкажи какво прави вчера и през уикенда и попитай как е минало",
+    "de": "Deine erste Vergangenheitsform: erzählen, was du gestern und am Wochenende gemacht hast, und fragen, wie es war",
+    "fr": "Ton premier temps du passé : raconter ce que tu as fait hier et le week-end, et demander comment ça s'est passé"
+   },
+   "items": [
+    "es-que-hiciste",
+    "es-ayer",
+    "es-anoche",
+    "es-el-sabado-pasado",
+    "es-fui-a",
+    "es-comi-con-amigos",
+    "es-vi-una-peli",
+    "es-lo-pase-genial",
+    "es-no-hice-nada",
+    "es-que-tal-fue"
+   ],
+   "grammar": [
+    "es-g-preterito"
+   ],
+   "exercises": [
+    {
+     "type": "fill_blank",
+     "prompt": "Ayer ___ al cine con Marta.",
+     "answer": "fui",
+     "options": [
+      "fui",
+      "voy",
+      "fue"
+     ],
+     "itemId": "es-fui-a",
+     "explanation": {
+      "en": "ir in the past: yo fui, tú fuiste, él fue.",
+      "bg": "ir в минало време: yo fui, tú fuiste, él fue.",
+      "de": "ir in der Vergangenheit: yo fui, tú fuiste, él fue.",
+      "fr": "ir au passé : yo fui, tú fuiste, él fue."
+     }
+    },
+    {
+     "type": "fill_blank",
+     "prompt": "Anoche ___ una peli en casa.",
+     "answer": "vi",
+     "options": [
+      "vi",
+      "veo",
+      "vio"
+     ],
+     "itemId": "es-vi-una-peli"
+    },
+    {
+     "type": "fill_blank",
+     "prompt": "El sábado pasado ___ con unos amigos en un restaurante.",
+     "answer": "comí",
+     "options": [
+      "comí",
+      "como",
+      "comió"
+     ],
+     "itemId": "es-comi-con-amigos",
+     "explanation": {
+      "en": "-er verbs, yo: com**í** (with an accent).",
+      "bg": "Глаголи на -er, yo: com**í** (с ударение).",
+      "de": "Verben auf -er, yo: com**í** (mit Akzent).",
+      "fr": "Verbes en -er, yo : com**í** (avec accent)."
+     }
+    },
+    {
+     "type": "fill_blank",
+     "prompt": "Oye, ¿qué ___ el fin de semana?",
+     "answer": "hiciste",
+     "options": [
+      "hiciste",
+      "hice",
+      "haces"
+     ],
+     "itemId": "es-que-hiciste",
+     "explanation": {
+      "en": "hacer, tú: hiciste. (yo: hice)",
+      "bg": "hacer, tú: hiciste. (yo: hice)",
+      "de": "hacer, tú: hiciste. (yo: hice)",
+      "fr": "hacer, tú : hiciste. (yo : hice)"
+     }
+    },
+    {
+     "type": "choose",
+     "prompt": {
+      "en": "Your friend from Buenos Aires says: “¡La pasé bárbaro!” How was her weekend?",
+      "bg": "Приятелката ти от Буенос Айрес казва: „¡La pasé bárbaro!“ Как е минал уикендът ѝ?",
+      "de": "Deine Freundin aus Buenos Aires sagt: „¡La pasé bárbaro!“ Wie war ihr Wochenende?",
+      "fr": "Ton amie de Buenos Aires dit : « ¡La pasé bárbaro! » Comment était son week-end ?"
+     },
+     "options": [
+      {
+       "en": "Great",
+       "bg": "Страхотно",
+       "de": "Super",
+       "fr": "Génial"
+      },
+      {
+       "en": "Terrible",
+       "bg": "Ужасно",
+       "de": "Furchtbar",
+       "fr": "Horrible"
+      },
+      {
+       "en": "Boring",
+       "bg": "Скучно",
+       "de": "Langweilig",
+       "fr": "Ennuyeux"
+      }
+     ],
+     "answer": {
+      "en": "Great",
+      "bg": "Страхотно",
+      "de": "Super",
+      "fr": "Génial"
+     },
+     "itemId": "es-lo-pase-genial",
+     "explanation": {
+      "en": "Argentina: ¡la pasé bárbaro! · Spain: ¡lo pasé genial! · Mexico: ¡me la pasé súper bien!",
+      "bg": "Аржентина: ¡la pasé bárbaro! · Испания: ¡lo pasé genial! · Мексико: ¡me la pasé súper bien!",
+      "de": "Argentinien: ¡la pasé bárbaro! · Spanien: ¡lo pasé genial! · Mexiko: ¡me la pasé súper bien!",
+      "fr": "Argentine : ¡la pasé bárbaro! · Espagne : ¡lo pasé genial! · Mexique : ¡me la pasé súper bien!"
+     }
+    },
+    {
+     "type": "order_words",
+     "sentence": "el sábado pasado fui a la playa",
+     "itemId": "es-el-sabado-pasado",
+     "translation": {
+      "en": "last Saturday I went to the beach",
+      "bg": "миналата събота ходих на плаж",
+      "de": "letzten Samstag war ich am Strand",
+      "fr": "samedi dernier, je suis allé(e) à la plage"
      }
     }
    ]
@@ -8068,6 +8932,340 @@
      "item": "es-al-tiro"
     }
    }
+  },
+  {
+   "id": "es-r-granada",
+   "section": "core",
+   "level": "A2",
+   "title": {
+    "en": "A weekend in Granada",
+    "bg": "Уикенд в Гранада",
+    "de": "Ein Wochenende in Granada",
+    "fr": "Un week-end à Grenade"
+   },
+   "sentences": [
+    {
+     "text": "El fin de semana pasado fui a Granada con mi amiga Lucía.",
+     "translations": {
+      "en": "Last weekend I went to Granada with my friend Lucía.",
+      "bg": "Миналия уикенд ходих в Гранада с приятелката си Лусия.",
+      "de": "Letztes Wochenende bin ich mit meiner Freundin Lucía nach Granada gefahren.",
+      "fr": "Le week-end dernier, je suis allé à Grenade avec mon amie Lucía."
+     }
+    },
+    {
+     "text": "Llegamos el viernes por la noche y dejamos las maletas en un hotel pequeño del Albaicín.",
+     "translations": {
+      "en": "We arrived on Friday night and left our suitcases at a small hotel in the Albaicín.",
+      "bg": "Пристигнахме в петък вечерта и оставихме куфарите в малък хотел в Албайсин.",
+      "de": "Wir kamen am Freitagabend an und ließen die Koffer in einem kleinen Hotel im Albaicín.",
+      "fr": "Nous sommes arrivés vendredi soir et nous avons laissé les valises dans un petit hôtel de l'Albaicín."
+     }
+    },
+    {
+     "text": "El sábado por la mañana visitamos la Alhambra. ¡Es preciosa!",
+     "translations": {
+      "en": "On Saturday morning we visited the Alhambra. It's beautiful!",
+      "bg": "В събота сутринта разгледахме Алхамбра. Невероятно красива е!",
+      "de": "Am Samstagmorgen besuchten wir die Alhambra. Sie ist wunderschön!",
+      "fr": "Samedi matin, nous avons visité l'Alhambra. Elle est magnifique !"
+     }
+    },
+    {
+     "text": "Por la tarde tomamos unas cañas y con cada bebida nos pusieron una tapa gratis.",
+     "translations": {
+      "en": "In the afternoon we had a few beers, and with every drink they gave us a free tapa.",
+      "bg": "Следобед пихме по няколко бири и към всяко питие ни сервираха безплатна тапа.",
+      "de": "Am Nachmittag tranken wir ein paar Bier, und zu jedem Getränk bekamen wir eine Tapa gratis.",
+      "fr": "L'après-midi, nous avons bu quelques bières, et avec chaque boisson on nous a servi une tapa gratuite."
+     }
+    },
+    {
+     "text": "Un camarero fue un poco seco con nosotras, pero Lucía se rio: «Es la malafollá granaína».",
+     "translations": {
+      "en": "One waiter was a bit curt with us, but Lucía laughed: “That's the famous Granada grumpiness.”",
+      "bg": "Един сервитьор беше малко сух с нас, но Лусия се засмя: „Това е прочутата гранадска намусеност.“",
+      "de": "Ein Kellner war etwas kurz angebunden, aber Lucía lachte: „Das ist die typische Granada-Grantigkeit.“",
+      "fr": "Un serveur a été un peu sec avec nous, mais Lucía a ri : « C'est la fameuse mauvaise humeur de Grenade. »"
+     }
+    },
+    {
+     "text": "Por la noche subimos al mirador de San Nicolás y vimos la Alhambra iluminada.",
+     "translations": {
+      "en": "In the evening we went up to the San Nicolás viewpoint and saw the Alhambra lit up.",
+      "bg": "Вечерта се качихме до панорамната площадка Сан Николас и видяхме осветената Алхамбра.",
+      "de": "Am Abend gingen wir zum Aussichtspunkt San Nicolás hinauf und sahen die beleuchtete Alhambra.",
+      "fr": "Le soir, nous sommes montés au belvédère de San Nicolás et nous avons vu l'Alhambra illuminée."
+     }
+    },
+    {
+     "text": "El domingo comimos en un carmen con un jardín lleno de flores.",
+     "translations": {
+      "en": "On Sunday we had lunch in a carmen with a garden full of flowers.",
+      "bg": "В неделя обядвахме в една „кармен“ с градина, пълна с цветя.",
+      "de": "Am Sonntag aßen wir in einem Carmen mit einem Garten voller Blumen zu Mittag.",
+      "fr": "Dimanche, nous avons déjeuné dans un carmen avec un jardin plein de fleurs."
+     }
+    },
+    {
+     "text": "—¿Qué tal fue el viaje? —me preguntó mi madre. —¡Ojú, lo pasé genial!",
+     "translations": {
+      "en": "“How was the trip?” my mother asked me. “Wow, I had a great time!”",
+      "bg": "– Как мина пътуването? – попита ме майка ми. – Леле, прекарах страхотно!",
+      "de": "„Wie war die Reise?“, fragte mich meine Mutter. „Mensch, es war super!“",
+      "fr": "« Le voyage, c'était comment ? » m'a demandé ma mère. « Oh là là, je me suis super bien amusé ! »"
+     }
+    }
+   ],
+   "glossary": {
+    "pasado": {
+     "item": "es-el-sabado-pasado"
+    },
+    "fui": {
+     "item": "es-fui-a"
+    },
+    "amiga": {
+     "translations": {
+      "en": "friend (female)",
+      "bg": "приятелка",
+      "de": "Freundin",
+      "fr": "amie"
+     }
+    },
+    "llegamos": {
+     "translations": {
+      "en": "we arrived",
+      "bg": "пристигнахме",
+      "de": "wir kamen an",
+      "fr": "nous sommes arrivés"
+     }
+    },
+    "viernes": {
+     "translations": {
+      "en": "Friday",
+      "bg": "петък",
+      "de": "Freitag",
+      "fr": "vendredi"
+     }
+    },
+    "noche": {
+     "translations": {
+      "en": "night (por la noche = in the evening, at night)",
+      "bg": "нощ (por la noche = вечерта, през нощта)",
+      "de": "Nacht (por la noche = abends, nachts)",
+      "fr": "nuit (por la noche = le soir, la nuit)"
+     }
+    },
+    "dejamos": {
+     "translations": {
+      "en": "we left (something somewhere)",
+      "bg": "оставихме",
+      "de": "wir ließen (zurück)",
+      "fr": "nous avons laissé"
+     }
+    },
+    "maletas": {
+     "item": "es-la-maleta"
+    },
+    "hotel": {
+     "item": "es-el-hotel"
+    },
+    "pequeño": {
+     "translations": {
+      "en": "small",
+      "bg": "малък",
+      "de": "klein",
+      "fr": "petit"
+     }
+    },
+    "sábado": {
+     "translations": {
+      "en": "Saturday",
+      "bg": "събота",
+      "de": "Samstag",
+      "fr": "samedi"
+     }
+    },
+    "visitamos": {
+     "translations": {
+      "en": "we visited",
+      "bg": "разгледахме, посетихме",
+      "de": "wir besuchten",
+      "fr": "nous avons visité"
+     }
+    },
+    "preciosa": {
+     "translations": {
+      "en": "beautiful, lovely",
+      "bg": "прекрасна, много красива",
+      "de": "wunderschön",
+      "fr": "magnifique"
+     }
+    },
+    "tarde": {
+     "translations": {
+      "en": "afternoon",
+      "bg": "следобед",
+      "de": "Nachmittag",
+      "fr": "après-midi"
+     }
+    },
+    "tomamos": {
+     "translations": {
+      "en": "we had (a drink)",
+      "bg": "пихме",
+      "de": "wir tranken",
+      "fr": "nous avons bu"
+     }
+    },
+    "cañas": {
+     "item": "es-una-cerveza"
+    },
+    "bebida": {
+     "translations": {
+      "en": "drink",
+      "bg": "питие",
+      "de": "Getränk",
+      "fr": "boisson"
+     }
+    },
+    "pusieron": {
+     "translations": {
+      "en": "they served (lit. they put)",
+      "bg": "сервираха ни (букв. сложиха)",
+      "de": "sie servierten (wörtl. sie stellten)",
+      "fr": "ils ont servi (litt. ils ont mis)"
+     }
+    },
+    "tapa": {
+     "item": "es-una-tapa"
+    },
+    "gratis": {
+     "translations": {
+      "en": "free (of charge)",
+      "bg": "безплатно",
+      "de": "gratis, umsonst",
+      "fr": "gratuit"
+     }
+    },
+    "camarero": {
+     "translations": {
+      "en": "waiter",
+      "bg": "сервитьор",
+      "de": "Kellner",
+      "fr": "serveur"
+     }
+    },
+    "seco": {
+     "translations": {
+      "en": "curt, dry",
+      "bg": "сух, рязък",
+      "de": "kurz angebunden, trocken",
+      "fr": "sec"
+     }
+    },
+    "rio": {
+     "translations": {
+      "en": "laughed (se rio = she laughed)",
+      "bg": "засмя се (se rio)",
+      "de": "lachte (se rio)",
+      "fr": "a ri (se rio)"
+     }
+    },
+    "malafollá": {
+     "item": "es-la-malafolla"
+    },
+    "subimos": {
+     "translations": {
+      "en": "we went up",
+      "bg": "качихме се",
+      "de": "wir gingen hinauf",
+      "fr": "nous sommes montés"
+     }
+    },
+    "mirador": {
+     "translations": {
+      "en": "viewpoint",
+      "bg": "панорамна площадка",
+      "de": "Aussichtspunkt",
+      "fr": "belvédère"
+     }
+    },
+    "vimos": {
+     "translations": {
+      "en": "we saw",
+      "bg": "видяхме",
+      "de": "wir sahen",
+      "fr": "nous avons vu"
+     }
+    },
+    "iluminada": {
+     "translations": {
+      "en": "lit up",
+      "bg": "осветена",
+      "de": "beleuchtet",
+      "fr": "illuminée"
+     }
+    },
+    "domingo": {
+     "translations": {
+      "en": "Sunday",
+      "bg": "неделя",
+      "de": "Sonntag",
+      "fr": "dimanche"
+     }
+    },
+    "comimos": {
+     "item": "es-comi-con-amigos"
+    },
+    "carmen": {
+     "item": "es-un-carmen"
+    },
+    "jardín": {
+     "translations": {
+      "en": "garden",
+      "bg": "градина",
+      "de": "Garten",
+      "fr": "jardin"
+     }
+    },
+    "flores": {
+     "translations": {
+      "en": "flowers",
+      "bg": "цветя",
+      "de": "Blumen",
+      "fr": "fleurs"
+     }
+    },
+    "fue": {
+     "item": "es-que-tal-fue"
+    },
+    "viaje": {
+     "translations": {
+      "en": "trip, journey",
+      "bg": "пътуване",
+      "de": "Reise",
+      "fr": "voyage"
+     }
+    },
+    "preguntó": {
+     "translations": {
+      "en": "asked",
+      "bg": "попита",
+      "de": "fragte",
+      "fr": "a demandé"
+     }
+    },
+    "madre": {
+     "item": "es-la-madre"
+    },
+    "ojú": {
+     "item": "es-oju"
+    },
+    "genial": {
+     "item": "es-lo-pase-genial"
+    }
+   }
   }
  ],
  "places": [
@@ -8279,6 +9477,28 @@
     "es-asere"
    ],
    "cultureNote": "es-c-cuba"
+  },
+  {
+   "id": "es-p-granada",
+   "section": "core",
+   "name": "Granada",
+   "country": "Spain",
+   "lat": 37.1773,
+   "lng": -3.5986,
+   "unlockAfterLesson": "es-a2-01",
+   "description": {
+    "en": "The Alhambra above the white Albaicín, a free tapa with every drink and the famous local grumpiness – Andalusian Spanish with a wink.",
+    "bg": "Алхамбра над белия Албайсин, безплатна тапа към всяко питие и прочутата местна намусеност – андалуски испански с намигване.",
+    "de": "Die Alhambra über dem weißen Albaicín, eine Gratis-Tapa zu jedem Getränk und die berühmte lokale Grantigkeit – andalusisches Spanisch mit Augenzwinkern.",
+    "fr": "L'Alhambra au-dessus de l'Albaicín tout blanc, une tapa offerte avec chaque boisson et la fameuse mauvaise humeur locale – un espagnol andalou plein de malice."
+   },
+   "localItems": [
+    "es-la-malafolla",
+    "es-un-carmen",
+    "es-oju"
+   ],
+   "cultureNote": "es-c-granada",
+   "reading": "es-r-granada"
   }
  ]
 }

@@ -1,5 +1,5 @@
 {
- "version": "1.5.0",
+ "version": "1.6.0",
  "language": {
   "code": "fr",
   "name": {
@@ -3709,6 +3709,521 @@
     "de": "Unverzichtbar bei −20 °C! In Frankreich: un bonnet.",
     "es": "¡Imprescindible a −20 °C! En Francia: un bonnet."
    }
+  },
+  {
+   "id": "fr-un-kilo-de-tomates",
+   "text": "un kilo de tomates",
+   "kind": "phrase",
+   "translations": {
+    "en": "a kilo of tomatoes",
+    "bg": "един килограм домати",
+    "de": "ein Kilo Tomaten",
+    "es": "un kilo de tomates"
+   },
+   "translationStatus": {
+    "en": "auto",
+    "bg": "auto",
+    "de": "auto",
+    "es": "auto"
+   }
+  },
+  {
+   "id": "fr-quatre-tranches-de-jambon",
+   "text": "quatre tranches de jambon",
+   "kind": "phrase",
+   "translations": {
+    "en": "four slices of ham",
+    "bg": "четири резена шунка",
+    "de": "vier Scheiben Schinken",
+    "es": "cuatro lonchas de jamón"
+   },
+   "translationStatus": {
+    "en": "auto",
+    "bg": "auto",
+    "de": "auto",
+    "es": "auto"
+   }
+  },
+  {
+   "id": "fr-et-avec-ceci",
+   "text": "et avec ceci ?",
+   "kind": "phrase",
+   "translations": {
+    "en": "anything else? (lit. and with this?)",
+    "bg": "нещо друго? (букв. и към това?)",
+    "de": "sonst noch etwas? (wörtl. und dazu?)",
+    "es": "¿algo más? (lit. ¿y con esto?)"
+   },
+   "translationStatus": {
+    "en": "auto",
+    "bg": "auto",
+    "de": "auto",
+    "es": "auto"
+   },
+   "slang": {
+    "fr-FR": "et avec ceci ? / et avec ça ?",
+    "fr-BE": "et avec ça ?",
+    "fr-CH": "et avec ça ?",
+    "fr-CA": "autre chose avec ça ?"
+   },
+   "notes": {
+    "en": "What every stallholder and shop assistant asks. Answer: Ce sera tout / C'est tout, merci.",
+    "bg": "Това пита всеки продавач на пазара и в магазина. Отговор: Ce sera tout / C'est tout, merci.",
+    "de": "Das fragt jeder Marktverkäufer. Antwort: Ce sera tout / C'est tout, merci.",
+    "es": "Lo pregunta cualquier vendedor del mercado o de una tienda. Respuesta: Ce sera tout / C'est tout, merci."
+   }
+  },
+  {
+   "id": "fr-cest-tout-merci",
+   "text": "c'est tout, merci",
+   "kind": "phrase",
+   "translations": {
+    "en": "that's all, thanks",
+    "bg": "това е всичко, благодаря",
+    "de": "das ist alles, danke",
+    "es": "eso es todo, gracias"
+   },
+   "translationStatus": {
+    "en": "auto",
+    "bg": "auto",
+    "de": "auto",
+    "es": "auto"
+   },
+   "native": "ce sera tout, merci"
+  },
+  {
+   "id": "fr-je-peux-gouter",
+   "text": "je peux goûter ?",
+   "kind": "phrase",
+   "translations": {
+    "en": "can I taste it?",
+    "bg": "може ли да опитам?",
+    "de": "darf ich probieren?",
+    "es": "¿puedo probar?"
+   },
+   "translationStatus": {
+    "en": "auto",
+    "bg": "auto",
+    "de": "auto",
+    "es": "auto"
+   },
+   "notes": {
+    "en": "At markets, cheese and olive sellers are usually happy to let you taste: Vous voulez goûter ?",
+    "bg": "На пазара продавачите на сирена и маслини обикновено с радост дават да опиташ: Vous voulez goûter ?",
+    "de": "Auf dem Markt lassen Käse- und Olivenhändler dich meist gern probieren: Vous voulez goûter ?",
+    "es": "En el mercado, los vendedores de queso y aceitunas suelen dejarte probar encantados: Vous voulez goûter ?"
+   }
+  },
+  {
+   "id": "fr-vous-en-voulez-combien",
+   "text": "vous en voulez combien ?",
+   "kind": "sentence",
+   "translations": {
+    "en": "how many / how much would you like?",
+    "bg": "колко искате?",
+    "de": "wie viel / wie viele möchten Sie?",
+    "es": "¿cuántos quiere? / ¿cuánto quiere?"
+   },
+   "translationStatus": {
+    "en": "auto",
+    "bg": "auto",
+    "de": "auto",
+    "es": "auto"
+   },
+   "notes": {
+    "en": "en = of it / of them, so you don't repeat the product: Des pommes ? Vous en voulez combien ?",
+    "bg": "en = от него / от тях, за да не се повтаря продуктът: Des pommes ? Vous en voulez combien ? (Ябълки? Колко искате?)",
+    "de": "en = davon, damit man das Produkt nicht wiederholt: Des pommes ? Vous en voulez combien ?",
+    "es": "en = de eso / de ellos, para no repetir el producto: Des pommes ? Vous en voulez combien ?"
+   }
+  },
+  {
+   "id": "fr-jen-voudrais-deux",
+   "text": "j'en voudrais deux",
+   "kind": "sentence",
+   "translations": {
+    "en": "I'd like two (of them)",
+    "bg": "бих искал(а) две",
+    "de": "ich hätte gern zwei (davon)",
+    "es": "querría dos"
+   },
+   "translationStatus": {
+    "en": "auto",
+    "bg": "auto",
+    "de": "auto",
+    "es": "auto"
+   }
+  },
+  {
+   "id": "fr-faire-les-courses",
+   "text": "faire les courses",
+   "kind": "phrase",
+   "translations": {
+    "en": "to do the (food) shopping",
+    "bg": "пазарувам (храна)",
+    "de": "einkaufen (Lebensmittel)",
+    "es": "hacer la compra"
+   },
+   "translationStatus": {
+    "en": "auto",
+    "bg": "auto",
+    "de": "auto",
+    "es": "auto"
+   },
+   "slang": {
+    "fr-FR": "faire les courses",
+    "fr-BE": "faire les courses / faire ses commissions",
+    "fr-CH": "faire les commissions",
+    "fr-CA": "faire l'épicerie"
+   }
+  },
+  {
+   "id": "fr-un-sac",
+   "text": "un sac",
+   "kind": "word",
+   "translations": {
+    "en": "a bag",
+    "bg": "торба, торбичка",
+    "de": "eine Tüte, eine Tasche",
+    "es": "una bolsa"
+   },
+   "translationStatus": {
+    "en": "auto",
+    "bg": "auto",
+    "de": "auto",
+    "es": "auto"
+   },
+   "slang": {
+    "fr-FR": "un sac",
+    "fr-BE": "un sachet",
+    "fr-CH": "un cornet",
+    "fr-CA": "un sac"
+   },
+   "notes": {
+    "en": "Vous avez un sac ? – Non, j'ai mon cabas. (No, I've got my shopping bag.)",
+    "bg": "Vous avez un sac ? – Non, j'ai mon cabas. (Не, имам си чанта за пазаруване.)",
+    "de": "Vous avez un sac ? – Non, j'ai mon cabas. (Nein, ich habe meine Einkaufstasche dabei.)",
+    "es": "Vous avez un sac ? – Non, j'ai mon cabas. (No, llevo mi bolsa de la compra.)"
+   }
+  },
+  {
+   "id": "fr-le-ticket-de-caisse",
+   "text": "le ticket de caisse",
+   "kind": "phrase",
+   "translations": {
+    "en": "the receipt",
+    "bg": "касовата бележка",
+    "de": "der Kassenbon",
+    "es": "el tique de compra"
+   },
+   "translationStatus": {
+    "en": "auto",
+    "bg": "auto",
+    "de": "auto",
+    "es": "auto"
+   },
+   "slang": {
+    "fr-FR": "le ticket (de caisse)",
+    "fr-BE": "le ticket",
+    "fr-CH": "la quittance / le ticket",
+    "fr-CA": "le reçu / la facture"
+   },
+   "notes": {
+    "en": "Keep it for your expense report (la note de frais) after a business trip.",
+    "bg": "Пази я за отчета за разходи (la note de frais) след командировка.",
+    "de": "Aufbewahren für die Spesenabrechnung (la note de frais) nach einer Dienstreise.",
+    "es": "Guárdalo para la nota de gastos (la note de frais) después de un viaje de trabajo."
+   }
+  },
+  {
+   "id": "fr-jhabite-dans-un-appartement",
+   "text": "j'habite dans un appartement",
+   "kind": "sentence",
+   "translations": {
+    "en": "I live in a flat",
+    "bg": "живея в апартамент",
+    "de": "ich wohne in einer Wohnung",
+    "es": "vivo en un piso"
+   },
+   "translationStatus": {
+    "en": "auto",
+    "bg": "auto",
+    "de": "auto",
+    "es": "auto"
+   },
+   "slang": {
+    "fr-FR": "j'habite dans un appart",
+    "fr-BE": "j'habite dans un appartement / un appart",
+    "fr-CH": "j'habite dans un appartement",
+    "fr-CA": "j'habite dans un 4 et demie"
+   },
+   "notes": {
+    "en": "In Québec, flats are counted in rooms: un 4 et demie = 4 rooms + a bathroom (the “half”).",
+    "bg": "В Квебек апартаментите се броят по стаи: un 4 et demie = 4 стаи + баня („половинката“).",
+    "de": "In Québec zählt man Wohnungen nach Zimmern: un 4 et demie = 4 Zimmer + Bad (das „halbe“).",
+    "es": "En Quebec los pisos se cuentan por habitaciones: un 4 et demie = 4 habitaciones + baño (la «media»)."
+   }
+  },
+  {
+   "id": "fr-le-loyer",
+   "text": "le loyer",
+   "kind": "word",
+   "translations": {
+    "en": "the rent",
+    "bg": "наемът",
+    "de": "die Miete",
+    "es": "el alquiler"
+   },
+   "translationStatus": {
+    "en": "auto",
+    "bg": "auto",
+    "de": "auto",
+    "es": "auto"
+   },
+   "notes": {
+    "en": "Le loyer est de 800 euros, charges comprises. (… including utilities)",
+    "bg": "Le loyer est de 800 euros, charges comprises. (Наемът е 800 евро, с включени общи разходи.)",
+    "de": "Le loyer est de 800 euros, charges comprises. (… inklusive Nebenkosten)",
+    "es": "Le loyer est de 800 euros, charges comprises. (… con gastos incluidos)"
+   }
+  },
+  {
+   "id": "fr-la-coloc",
+   "text": "la coloc",
+   "kind": "word",
+   "translations": {
+    "en": "the flatshare",
+    "bg": "споделеното жилище, съквартирантството",
+    "de": "die WG",
+    "es": "el piso compartido"
+   },
+   "translationStatus": {
+    "en": "auto",
+    "bg": "auto",
+    "de": "auto",
+    "es": "auto"
+   },
+   "notes": {
+    "en": "Short for la colocation. Your flatmate is ton / ta coloc: Je vis en coloc avec deux amis.",
+    "bg": "Съкратено от la colocation. Съквартирантът ти е ton / ta coloc: Je vis en coloc avec deux amis. (Живея с двама приятели под наем.)",
+    "de": "Kurz für la colocation. Dein Mitbewohner ist ton / ta coloc: Je vis en coloc avec deux amis.",
+    "es": "Abreviatura de la colocation. Tu compañero de piso es ton / ta coloc: Je vis en coloc avec deux amis."
+   }
+  },
+  {
+   "id": "fr-la-cuisine",
+   "text": "la cuisine",
+   "kind": "word",
+   "translations": {
+    "en": "the kitchen",
+    "bg": "кухнята",
+    "de": "die Küche",
+    "es": "la cocina"
+   },
+   "translationStatus": {
+    "en": "auto",
+    "bg": "auto",
+    "de": "auto",
+    "es": "auto"
+   }
+  },
+  {
+   "id": "fr-la-chambre",
+   "text": "la chambre",
+   "kind": "word",
+   "translations": {
+    "en": "the bedroom",
+    "bg": "спалнята, стаята",
+    "de": "das Schlafzimmer",
+    "es": "el dormitorio, la habitación"
+   },
+   "translationStatus": {
+    "en": "auto",
+    "bg": "auto",
+    "de": "auto",
+    "es": "auto"
+   },
+   "notes": {
+    "en": "Careful: la chambre = bedroom; la pièce = any room. Un trois-pièces = a flat with three rooms (not counting kitchen and bathroom).",
+    "bg": "Внимание: la chambre = спалня; la pièce = стая изобщо. Un trois-pièces = тристаен апартамент (без кухнята и банята). Подобно на българското „тристаен“.",
+    "de": "Achtung: la chambre = Schlafzimmer; la pièce = Zimmer allgemein. Un trois-pièces = Dreizimmerwohnung (ohne Küche und Bad).",
+    "es": "Cuidado: la chambre = dormitorio; la pièce = cualquier habitación. Un trois-pièces = piso de tres habitaciones (sin contar cocina ni baño)."
+   }
+  },
+  {
+   "id": "fr-le-salon",
+   "text": "le salon",
+   "kind": "word",
+   "translations": {
+    "en": "the living room",
+    "bg": "всекидневната, холът",
+    "de": "das Wohnzimmer",
+    "es": "el salón"
+   },
+   "translationStatus": {
+    "en": "auto",
+    "bg": "auto",
+    "de": "auto",
+    "es": "auto"
+   },
+   "slang": {
+    "fr-FR": "le salon / le séjour",
+    "fr-BE": "le salon / la salle de séjour",
+    "fr-CH": "le salon",
+    "fr-CA": "le salon"
+   }
+  },
+  {
+   "id": "fr-il-y-a-un-balcon",
+   "text": "il y a un balcon",
+   "kind": "phrase",
+   "translations": {
+    "en": "there's a balcony",
+    "bg": "има балкон",
+    "de": "es gibt einen Balkon",
+    "es": "hay un balcón"
+   },
+   "translationStatus": {
+    "en": "auto",
+    "bg": "auto",
+    "de": "auto",
+    "es": "auto"
+   }
+  },
+  {
+   "id": "fr-au-troisieme-etage",
+   "text": "j'habite au troisième étage",
+   "kind": "sentence",
+   "translations": {
+    "en": "I live on the third floor",
+    "bg": "живея на третия етаж (над партера)",
+    "de": "ich wohne im dritten Stock",
+    "es": "vivo en el tercer piso"
+   },
+   "translationStatus": {
+    "en": "auto",
+    "bg": "auto",
+    "de": "auto",
+    "es": "auto"
+   },
+   "notes": {
+    "en": "The ground floor is le rez-de-chaussée, so the French troisième étage is three floors above the street (US: fourth floor).",
+    "bg": "Партерът е le rez-de-chaussée, а броенето започва над него: le troisième étage във Франция е нашият четвърти етаж!",
+    "de": "Das Erdgeschoss ist le rez-de-chaussée – wie im Deutschen zählt man erst darüber: troisième étage = dritter Stock.",
+    "es": "La planta baja es le rez-de-chaussée, igual que en España: troisième étage = tercer piso."
+   }
+  },
+  {
+   "id": "fr-fais-comme-chez-toi",
+   "text": "entre, fais comme chez toi !",
+   "kind": "sentence",
+   "translations": {
+    "en": "come in, make yourself at home!",
+    "bg": "влизай, чувствай се като у дома си!",
+    "de": "komm rein, fühl dich wie zu Hause!",
+    "es": "¡pasa, estás en tu casa!"
+   },
+   "translationStatus": {
+    "en": "auto",
+    "bg": "auto",
+    "de": "auto",
+    "es": "auto"
+   },
+   "slang": {
+    "fr-CA": "entre, fais comme chez vous ! (vous is used warmly even with friends' parents)"
+   }
+  },
+  {
+   "id": "fr-un-coin-bureau",
+   "text": "un coin bureau",
+   "kind": "phrase",
+   "translations": {
+    "en": "a home-office corner, a work nook",
+    "bg": "кът за работа",
+    "de": "eine Arbeitsecke",
+    "es": "un rincón de trabajo"
+   },
+   "translationStatus": {
+    "en": "auto",
+    "bg": "auto",
+    "de": "auto",
+    "es": "auto"
+   },
+   "notes": {
+    "en": "Handy for remote work: J'ai un coin bureau dans le salon pour le télétravail.",
+    "bg": "Удобно за работа от вкъщи: J'ai un coin bureau dans le salon pour le télétravail. (Имам кът за работа във всекидневната.)",
+    "de": "Praktisch fürs Homeoffice: J'ai un coin bureau dans le salon pour le télétravail.",
+    "es": "Práctico para el teletrabajo: J'ai un coin bureau dans le salon pour le télétravail."
+   }
+  },
+  {
+   "id": "fr-la-socca",
+   "text": "la socca",
+   "kind": "word",
+   "translations": {
+    "en": "socca – a thin chickpea-flour pancake (Nice)",
+    "bg": "сока – тънка питка от нахутово брашно (Ница)",
+    "de": "Socca – dünner Fladen aus Kichererbsenmehl (Nizza)",
+    "es": "la socca – torta fina de harina de garbanzo (Niza)"
+   },
+   "translationStatus": {
+    "en": "auto",
+    "bg": "auto",
+    "de": "auto",
+    "es": "auto"
+   },
+   "notes": {
+    "en": "Baked in a huge round pan in a wood oven and eaten hot with your fingers and lots of black pepper.",
+    "bg": "Пече се в огромна кръгла тава в пещ на дърва и се яде гореща с ръце и много черен пипер.",
+    "de": "Wird in einer riesigen runden Pfanne im Holzofen gebacken und heiß mit den Fingern und viel schwarzem Pfeffer gegessen.",
+    "es": "Se hornea en una enorme bandeja redonda en horno de leña y se come caliente, con los dedos y mucha pimienta negra."
+   }
+  },
+  {
+   "id": "fr-le-pan-bagnat",
+   "text": "le pan bagnat",
+   "kind": "word",
+   "translations": {
+    "en": "pan bagnat – a round sandwich with tuna, egg, vegetables and olive oil (Nice)",
+    "bg": "пан баня – кръгъл сандвич с риба тон, яйце, зеленчуци и зехтин (Ница)",
+    "de": "Pan bagnat – rundes Sandwich mit Thunfisch, Ei, Gemüse und Olivenöl (Nizza)",
+    "es": "el pan bagnat – bocadillo redondo con atún, huevo, verduras y aceite de oliva (Niza)"
+   },
+   "translationStatus": {
+    "en": "auto",
+    "bg": "auto",
+    "de": "auto",
+    "es": "auto"
+   },
+   "notes": {
+    "en": "The name is Niçois for “bathed bread” – the bread soaks up the olive oil. Perfect for the beach.",
+    "bg": "Името на нисарски означава „окъпан хляб“ – хлябът попива зехтина. Идеален за плажа.",
+    "de": "Der Name bedeutet auf Nizzardisch „gebadetes Brot“ – das Brot saugt das Olivenöl auf. Perfekt für den Strand.",
+    "es": "El nombre significa «pan bañado» en nizardo: el pan se empapa de aceite. Perfecto para la playa."
+   }
+  },
+  {
+   "id": "fr-adieu-nice",
+   "text": "adieu !",
+   "kind": "word",
+   "translations": {
+    "en": "hi! / bye! (Nice and Provence)",
+    "bg": "здрасти! / чао! (Ница и Прованс)",
+    "de": "hallo! / tschüss! (Nizza und Provence)",
+    "es": "¡hola! / ¡adiós! (Niza y Provenza)"
+   },
+   "translationStatus": {
+    "en": "auto",
+    "bg": "auto",
+    "de": "auto",
+    "es": "auto"
+   },
+   "notes": {
+    "en": "In standard French adieu is a solemn “farewell forever”. In Nice and Provence (adiéu) it's a friendly hello or goodbye.",
+    "bg": "В стандартния френски adieu е тържествено „сбогом завинаги“. В Ница и Прованс (adiéu) е приятелско „здрасти“ или „чао“.",
+    "de": "Im Standardfranzösisch ist adieu ein feierliches „Lebewohl für immer“. In Nizza und der Provence (adiéu) ist es ein freundliches Hallo oder Tschüss.",
+    "es": "En francés estándar adieu es un solemne «adiós para siempre». En Niza y Provenza (adiéu) es un «hola» o «adiós» amistoso."
+   }
   }
  ],
  "grammarNotes": [
@@ -3919,6 +4434,38 @@
     "de": "**pouvoir** + Infinitiv = können / dürfen:\n\n- **je peux** · **tu peux** · **il / elle peut**\n- **nous pouvons** · **vous pouvez** · **ils / elles peuvent**\n\nVon locker bis sehr höflich:\n\n- **Je peux** laisser ma valise ? (locker)\n- **Est-ce que je peux** avoir une facture ? (neutral)\n- **Vous pouvez** m'aider ? (jemanden bitten)\n- **Pourriez-vous** m'appeler un taxi ? (sehr höflich, beruflich)\n\nJe ne peux pas = ich kann nicht.",
     "es": "**pouvoir** + infinitivo = poder:\n\n- **je peux** · **tu peux** · **il / elle peut**\n- **nous pouvons** · **vous pouvez** · **ils / elles peuvent**\n\nDe informal a muy cortés:\n\n- **Je peux** laisser ma valise ? (informal)\n- **Est-ce que je peux** avoir une facture ? (neutro)\n- **Vous pouvez** m'aider ? (pedir a alguien)\n- **Pourriez-vous** m'appeler un taxi ? (muy cortés, en el trabajo)\n\nJe ne peux pas = no puedo."
    }
+  },
+  {
+   "id": "fr-g-quantites-en",
+   "level": "A1",
+   "title": {
+    "en": "Quantities and “en”",
+    "bg": "Количества и „en“",
+    "de": "Mengenangaben und „en“",
+    "es": "Cantidades y «en»"
+   },
+   "body": {
+    "en": "After a quantity, French uses only **de / d'** – no du, de la or des:\n\n- un kilo **de** tomates · un litre **de** lait · quatre tranches **de** jambon\n- un peu **de** sucre · beaucoup **d'**olives · une bouteille **d'**eau\n\nTo avoid repeating the product, put **en** (= of it / of them) before the verb:\n\n- Des tomates ? – Oui, j'**en** voudrais un kilo.\n- Vous **en** voulez combien ? – J'**en** voudrais deux.\n- Il vous reste du fromage ? – Non, je n'**en** ai plus.\n\nThe number or quantity goes at the end: J'en prends **trois**.",
+    "bg": "След количество във френския стои само **de / d'** – без du, de la или des:\n\n- un kilo **de** tomates (килограм домати) · un litre **de** lait (литър мляко) · quatre tranches **de** jambon (четири резена шунка)\n- un peu **de** sucre (малко захар) · beaucoup **d'**olives (много маслини) · une bouteille **d'**eau (бутилка вода)\n\nЗа да не повтаряш продукта, сложи **en** (= от него / от тях) пред глагола:\n\n- Des tomates ? – Oui, j'**en** voudrais un kilo. – Домати? – Да, бих искал един килограм.\n- Vous **en** voulez combien ? – J'**en** voudrais deux. – Колко искате? – Бих искал две.\n- Il vous reste du fromage ? – Non, je n'**en** ai plus. – Остана ли ви сирене? – Не, нямам повече.\n\nЧислото или количеството отива накрая: J'en prends **trois**. (Вземам три.)",
+    "de": "Nach einer Mengenangabe steht im Französischen nur **de / d'** – kein du, de la oder des:\n\n- un kilo **de** tomates · un litre **de** lait · quatre tranches **de** jambon\n- un peu **de** sucre · beaucoup **d'**olives · une bouteille **d'**eau\n\nUm das Produkt nicht zu wiederholen, steht **en** (= davon) vor dem Verb:\n\n- Des tomates ? – Oui, j'**en** voudrais un kilo.\n- Vous **en** voulez combien ? – J'**en** voudrais deux.\n- Il vous reste du fromage ? – Non, je n'**en** ai plus.\n\nDie Zahl oder Menge kommt ans Ende: J'en prends **trois**.",
+    "es": "Después de una cantidad, el francés usa solo **de / d'** – sin du, de la ni des:\n\n- un kilo **de** tomates · un litre **de** lait · quatre tranches **de** jambon\n- un peu **de** sucre · beaucoup **d'**olives · une bouteille **d'**eau\n\nPara no repetir el producto, pon **en** (= de eso / de ellos) delante del verbo:\n\n- Des tomates ? – Oui, j'**en** voudrais un kilo.\n- Vous **en** voulez combien ? – J'**en** voudrais deux.\n- Il vous reste du fromage ? – Non, je n'**en** ai plus.\n\nEl número o la cantidad va al final: J'en prends **trois**."
+   }
+  },
+  {
+   "id": "fr-g-chez",
+   "level": "A1",
+   "title": {
+    "en": "Chez, dans, à côté de – where things are",
+    "bg": "Chez, dans, à côté de – къде се намира",
+    "de": "Chez, dans, à côté de – wo etwas ist",
+    "es": "Chez, dans, à côté de – dónde está"
+   },
+   "body": {
+    "en": "**chez** + person = at / to someone's home:\n\n- **chez moi** · **chez toi** · **chez nous** · **chez Paul** · **chez le médecin**\n- Viens dîner **chez moi** samedi ! = Come for dinner at my place on Saturday!\n\n**dans** + room = in: **dans** la cuisine, **dans** ma chambre.\n\n**il y a** = there is / there are: **Il y a** deux chambres et un balcon. Negative: Il n'y a **pas de** balcon.\n\nWhere exactly: **à côté de** (next to) · **en face de** (opposite) · **en haut** (upstairs) · **en bas** (downstairs). de + le → **du**: à côté **du** salon.\n\nFloors: **le rez-de-chaussée** (ground floor) · **au premier étage** · **au troisième étage**.",
+    "bg": "**chez** + човек = у / при някого (вкъщи):\n\n- **chez moi** (у дома) · **chez toi** (у вас, у теб) · **chez nous** (у нас) · **chez Paul** (у Пол) · **chez le médecin** (при лекаря)\n- Viens dîner **chez moi** samedi ! = Ела на вечеря у нас в събота!\n\n**dans** + стая = в: **dans** la cuisine (в кухнята), **dans** ma chambre (в стаята ми).\n\n**il y a** = има: **Il y a** deux chambres et un balcon. (Има две спални и балкон.) Отрицание: Il n'y a **pas de** balcon. (Няма балкон.)\n\nКъде точно: **à côté de** (до) · **en face de** (срещу) · **en haut** (горе) · **en bas** (долу). de + le → **du**: à côté **du** salon (до хола).\n\nЕтажи: **le rez-de-chaussée** (партер) · **au premier étage** (на първия етаж = нашия втори) · **au troisième étage** (на третия етаж = нашия четвърти).",
+    "de": "**chez** + Person = bei / zu jemandem (nach Hause):\n\n- **chez moi** · **chez toi** · **chez nous** · **chez Paul** · **chez le médecin** (beim Arzt)\n- Viens dîner **chez moi** samedi ! = Komm am Samstag zu mir zum Abendessen!\n\n**dans** + Raum = in: **dans** la cuisine, **dans** ma chambre.\n\n**il y a** = es gibt: **Il y a** deux chambres et un balcon. Verneint: Il n'y a **pas de** balcon.\n\nWo genau: **à côté de** (neben) · **en face de** (gegenüber) · **en haut** (oben) · **en bas** (unten). de + le → **du**: à côté **du** salon.\n\nStockwerke: **le rez-de-chaussée** (Erdgeschoss) · **au premier étage** (im ersten Stock) · **au troisième étage**.",
+    "es": "**chez** + persona = en / a casa de alguien:\n\n- **chez moi** (en mi casa) · **chez toi** · **chez nous** · **chez Paul** · **chez le médecin** (en el médico)\n- Viens dîner **chez moi** samedi ! = ¡Ven a cenar a mi casa el sábado!\n\n**dans** + habitación = en: **dans** la cuisine, **dans** ma chambre.\n\n**il y a** = hay: **Il y a** deux chambres et un balcon. Negación: Il n'y a **pas de** balcon.\n\nDónde exactamente: **à côté de** (al lado de) · **en face de** (enfrente de) · **en haut** (arriba) · **en bas** (abajo). de + le → **du**: à côté **du** salon.\n\nPisos: **le rez-de-chaussée** (planta baja) · **au premier étage** (en el primer piso) · **au troisième étage**."
+   }
   }
  ],
  "cultureNotes": [
@@ -4010,6 +4557,21 @@
     "bg": "Основан от Самюел дьо Шамплен през 1608 г., град Квебек е един от най-старите градове в Северна Америка, а старият му град и до днес е обграден с каменни крепостни стени – обект на световното наследство на ЮНЕСКО. Зимите са дълги и −20 °C е нещо нормално, затова всеки има хубава „tuque“. Всяка зима градът устройва своя Карнавал с ледени скулптури и талисман снежен човек – Бономм. Езикови съвети: когато кажеш „merci“, отговарят ти „bienvenue!“; „c'est correct“ значи „няма проблем“; а за мляко или хляб късно вечер отиваш в „le dep“ (dépanneur).",
     "de": "Québec-Stadt wurde 1608 von Samuel de Champlain gegründet und ist eine der ältesten Städte Nordamerikas; die Altstadt ist noch heute von Steinmauern umgeben und UNESCO-Welterbe. Die Winter sind lang, −20 °C sind normal – deshalb hat jeder eine gute Tuque. Jeden Winter feiert die Stadt ihren Carnaval mit Eisskulpturen und dem Schneemann-Maskottchen Bonhomme. Sprachtipps: Auf „merci“ antwortet man „bienvenue!“; „c'est correct“ heißt „passt schon“; und Milch oder Brot holt man abends im „dep“ (dépanneur).",
     "es": "Fundada por Samuel de Champlain en 1608, la ciudad de Quebec es una de las más antiguas de Norteamérica, y su casco antiguo sigue rodeado de murallas de piedra: es Patrimonio de la Humanidad de la UNESCO. Los inviernos son largos y −20 °C es lo normal, así que todo el mundo tiene una buena tuque. Cada invierno la ciudad celebra su Carnaval, con esculturas de hielo y un muñeco de nieve como mascota, Bonhomme. Consejos de idioma: cuando dices «merci», te responden «bienvenue!»; «c'est correct» significa «está bien»; y para comprar leche o pan por la noche vas al dep (dépanneur)."
+   }
+  },
+  {
+   "id": "fr-c-nice",
+   "title": {
+    "en": "Nice – market mornings and the Promenade",
+    "bg": "Ница – сутрини на пазара и Promenade des Anglais",
+    "de": "Nizza – Marktmorgen und die Promenade",
+    "es": "Niza – mañanas de mercado y el paseo marítimo"
+   },
+   "body": {
+    "en": "Nice only became French in 1860 – before that it belonged to the Kingdom of Sardinia, which is why the old town looks Italian and the local language, nissart, sounds close to Italian. Every morning except Monday, the Cours Saleya fills with stalls of fruit, vegetables and flowers; on Mondays it turns into an antiques market. Locals eat socca straight from the hot pan with lots of black pepper, and take a pan bagnat to the beach. In the evening everyone strolls along the Promenade des Anglais, the seven-kilometre seafront named after the English who spent their winters here in the 19th century.",
+    "bg": "Ница става част от Франция чак през 1860 г. – дотогава принадлежи на Кралство Сардиния, затова старият град изглежда италиански, а местният език, нисар, звучи близко до италианския. Всяка сутрин без понеделник Кур Салея се изпълва със сергии с плодове, зеленчуци и цветя; в понеделник там има антикварен пазар. Местните ядат сока направо от горещата тава с много черен пипер и носят пан баня на плажа. Вечер всички се разхождат по Promenade des Anglais – седемкилометровата крайбрежна алея, кръстена на англичаните, които зимували тук през XIX век.",
+    "de": "Nizza wurde erst 1860 französisch – vorher gehörte es zum Königreich Sardinien. Deshalb sieht die Altstadt italienisch aus, und die Lokalsprache Nissart klingt nah am Italienischen. Jeden Morgen außer montags füllt sich der Cours Saleya mit Ständen voller Obst, Gemüse und Blumen; montags ist dort Antiquitätenmarkt. Die Einheimischen essen Socca direkt aus der heißen Pfanne mit viel schwarzem Pfeffer und nehmen ein Pan bagnat mit an den Strand. Abends flaniert man über die Promenade des Anglais, die sieben Kilometer lange Uferpromenade, benannt nach den Engländern, die hier im 19. Jahrhundert überwinterten.",
+    "es": "Niza no fue francesa hasta 1860: antes pertenecía al Reino de Cerdeña, por eso el casco antiguo parece italiano y la lengua local, el nizardo, suena cercana al italiano. Cada mañana, salvo los lunes, el Cours Saleya se llena de puestos de fruta, verdura y flores; los lunes se convierte en un mercado de antigüedades. Los nizardos comen la socca directamente de la bandeja caliente con mucha pimienta negra y se llevan un pan bagnat a la playa. Por la tarde, todo el mundo pasea por la Promenade des Anglais, el paseo marítimo de siete kilómetros que debe su nombre a los ingleses que pasaban aquí el invierno en el siglo XIX."
    }
   }
  ],
@@ -6142,6 +6704,342 @@
      }
     }
    ]
+  },
+  {
+   "id": "fr-a1-16",
+   "level": "A1",
+   "section": "core",
+   "title": {
+    "en": "Au marché – Food shopping",
+    "bg": "Au marché – На пазар",
+    "de": "Au marché – Einkaufen auf dem Markt",
+    "es": "Au marché – De compras en el mercado"
+   },
+   "description": {
+    "en": "Buy fruit, cheese and ham by the kilo or the slice, taste before you buy and understand what the stallholder asks",
+    "bg": "Купувай плодове, сирене и шунка на килограм или на резен, опитай преди да купиш и разбери какво те пита продавачът",
+    "de": "Obst, Käse und Schinken kiloweise oder in Scheiben kaufen, vor dem Kauf probieren und verstehen, was der Händler fragt",
+    "es": "Comprar fruta, queso y jamón por kilos o en lonchas, probar antes de comprar y entender lo que pregunta el vendedor"
+   },
+   "items": [
+    "fr-un-kilo-de-tomates",
+    "fr-quatre-tranches-de-jambon",
+    "fr-et-avec-ceci",
+    "fr-cest-tout-merci",
+    "fr-je-peux-gouter",
+    "fr-vous-en-voulez-combien",
+    "fr-jen-voudrais-deux",
+    "fr-faire-les-courses",
+    "fr-un-sac",
+    "fr-le-ticket-de-caisse"
+   ],
+   "grammar": [
+    "fr-g-quantites-en"
+   ],
+   "exercises": [
+    {
+     "type": "fill_blank",
+     "prompt": "Je voudrais un kilo ___ pommes, s'il vous plaît.",
+     "answer": "de",
+     "options": [
+      "de",
+      "des",
+      "du"
+     ],
+     "itemId": "fr-un-kilo-de-tomates",
+     "explanation": {
+      "en": "After a quantity: only de – un kilo de pommes.",
+      "bg": "След количество: само de – un kilo de pommes.",
+      "de": "Nach einer Mengenangabe nur de – un kilo de pommes.",
+      "es": "Después de una cantidad, solo de – un kilo de pommes."
+     }
+    },
+    {
+     "type": "fill_blank",
+     "prompt": "Des fraises ? Oui, j'___ voudrais deux barquettes.",
+     "answer": "en",
+     "options": [
+      "en",
+      "y",
+      "le"
+     ],
+     "itemId": "fr-jen-voudrais-deux",
+     "explanation": {
+      "en": "en replaces “des fraises” (of them).",
+      "bg": "en замества „des fraises“ (от тях).",
+      "de": "en ersetzt „des fraises“ (davon).",
+      "es": "en sustituye a «des fraises» (de ellas)."
+     }
+    },
+    {
+     "type": "choose",
+     "prompt": {
+      "en": "The stallholder asks: “Et avec ceci ?” What does she want to know?",
+      "bg": "Продавачката пита: „Et avec ceci ?“ Какво иска да разбере?",
+      "de": "Die Händlerin fragt: „Et avec ceci ?“ Was will sie wissen?",
+      "es": "La vendedora pregunta: «Et avec ceci ?» ¿Qué quiere saber?"
+     },
+     "options": [
+      {
+       "en": "Whether you want anything else",
+       "bg": "Дали искаш нещо друго",
+       "de": "Ob du noch etwas möchtest",
+       "es": "Si quieres algo más"
+      },
+      {
+       "en": "Whether you need a bag",
+       "bg": "Дали ти трябва торбичка",
+       "de": "Ob du eine Tüte brauchst",
+       "es": "Si necesitas una bolsa"
+      },
+      {
+       "en": "Whether you pay by card",
+       "bg": "Дали плащаш с карта",
+       "de": "Ob du mit Karte zahlst",
+       "es": "Si pagas con tarjeta"
+      }
+     ],
+     "answer": {
+      "en": "Whether you want anything else",
+      "bg": "Дали искаш нещо друго",
+      "de": "Ob du noch etwas möchtest",
+      "es": "Si quieres algo más"
+     },
+     "itemId": "fr-et-avec-ceci"
+    },
+    {
+     "type": "choose",
+     "prompt": {
+      "en": "In Montréal a friend says: “Je vais faire l'épicerie.” What is she going to do?",
+      "bg": "Приятелка в Монреал казва: „Je vais faire l'épicerie.“ Какво ще прави?",
+      "de": "Eine Freundin in Montréal sagt: „Je vais faire l'épicerie.“ Was hat sie vor?",
+      "es": "Una amiga en Montreal dice: «Je vais faire l'épicerie.» ¿Qué va a hacer?"
+     },
+     "options": [
+      {
+       "en": "Do the food shopping",
+       "bg": "Да напазарува храна",
+       "de": "Lebensmittel einkaufen",
+       "es": "Hacer la compra"
+      },
+      {
+       "en": "Cook dinner",
+       "bg": "Да сготви вечеря",
+       "de": "Abendessen kochen",
+       "es": "Preparar la cena"
+      },
+      {
+       "en": "Work in a shop",
+       "bg": "Да работи в магазин",
+       "de": "In einem Laden arbeiten",
+       "es": "Trabajar en una tienda"
+      }
+     ],
+     "answer": {
+      "en": "Do the food shopping",
+      "bg": "Да напазарува храна",
+      "de": "Lebensmittel einkaufen",
+      "es": "Hacer la compra"
+     },
+     "itemId": "fr-faire-les-courses",
+     "explanation": {
+      "en": "France: faire les courses · Switzerland: faire les commissions · Québec: faire l'épicerie.",
+      "bg": "Франция: faire les courses · Швейцария: faire les commissions · Квебек: faire l'épicerie.",
+      "de": "Frankreich: faire les courses · Schweiz: faire les commissions · Québec: faire l'épicerie.",
+      "es": "Francia: faire les courses · Suiza: faire les commissions · Quebec: faire l'épicerie."
+     }
+    },
+    {
+     "type": "order_words",
+     "sentence": "je voudrais quatre tranches de jambon",
+     "itemId": "fr-quatre-tranches-de-jambon",
+     "translation": {
+      "en": "I'd like four slices of ham",
+      "bg": "бих искал(а) четири резена шунка",
+      "de": "ich hätte gern vier Scheiben Schinken",
+      "es": "querría cuatro lonchas de jamón"
+     }
+    },
+    {
+     "type": "fill_blank",
+     "prompt": "Vous voulez le ticket de ___ ?",
+     "answer": "caisse",
+     "options": [
+      "caisse",
+      "courses",
+      "cornet"
+     ],
+     "itemId": "fr-le-ticket-de-caisse"
+    }
+   ]
+  },
+  {
+   "id": "fr-a1-17",
+   "level": "A1",
+   "section": "core",
+   "title": {
+    "en": "Chez moi – Where I live",
+    "bg": "Chez moi – Къде живея",
+    "de": "Chez moi – Wo ich wohne",
+    "es": "Chez moi – Dónde vivo"
+   },
+   "description": {
+    "en": "Describe your flat, its rooms and the rent, set up a corner for remote work and welcome a guest",
+    "bg": "Опиши апартамента си, стаите и наема, кътчето за работа от вкъщи и посрещни гост",
+    "de": "Deine Wohnung, die Zimmer und die Miete beschreiben, eine Ecke fürs Homeoffice einrichten und Gäste empfangen",
+    "es": "Describir tu piso, las habitaciones y el alquiler, montar un rincón para teletrabajar y recibir a un invitado"
+   },
+   "items": [
+    "fr-jhabite-dans-un-appartement",
+    "fr-le-loyer",
+    "fr-la-coloc",
+    "fr-la-cuisine",
+    "fr-la-chambre",
+    "fr-le-salon",
+    "fr-il-y-a-un-balcon",
+    "fr-au-troisieme-etage",
+    "fr-fais-comme-chez-toi",
+    "fr-un-coin-bureau"
+   ],
+   "grammar": [
+    "fr-g-chez"
+   ],
+   "exercises": [
+    {
+     "type": "fill_blank",
+     "prompt": "Viens dîner ___ moi samedi !",
+     "answer": "chez",
+     "options": [
+      "chez",
+      "dans",
+      "à"
+     ],
+     "itemId": "fr-fais-comme-chez-toi",
+     "explanation": {
+      "en": "chez + person = at someone's home.",
+      "bg": "chez + човек = у някого вкъщи.",
+      "de": "chez + Person = bei jemandem zu Hause.",
+      "es": "chez + persona = en casa de alguien."
+     }
+    },
+    {
+     "type": "fill_blank",
+     "prompt": "Dans mon appartement, il y ___ deux chambres et un balcon.",
+     "answer": "a",
+     "options": [
+      "a",
+      "est",
+      "sont"
+     ],
+     "itemId": "fr-il-y-a-un-balcon",
+     "explanation": {
+      "en": "il y a never changes, even with plural: il y a deux chambres.",
+      "bg": "il y a не се променя, дори в множествено число: il y a deux chambres.",
+      "de": "il y a bleibt immer gleich, auch im Plural: il y a deux chambres.",
+      "es": "il y a no cambia nunca, ni en plural: il y a deux chambres."
+     }
+    },
+    {
+     "type": "fill_blank",
+     "prompt": "La cuisine est à côté ___ salon.",
+     "answer": "du",
+     "options": [
+      "du",
+      "de",
+      "de la"
+     ],
+     "itemId": "fr-le-salon",
+     "explanation": {
+      "en": "de + le salon → du salon.",
+      "bg": "de + le salon → du salon.",
+      "de": "de + le salon → du salon.",
+      "es": "de + le salon → du salon."
+     }
+    },
+    {
+     "type": "choose",
+     "prompt": {
+      "en": "Your new flat in Lyon is “au rez-de-chaussée”. Where is it?",
+      "bg": "Новият ти апартамент в Лион е „au rez-de-chaussée“. Къде се намира?",
+      "de": "Deine neue Wohnung in Lyon liegt „au rez-de-chaussée“. Wo ist sie?",
+      "es": "Tu nuevo piso en Lyon está «au rez-de-chaussée». ¿Dónde está?"
+     },
+     "options": [
+      {
+       "en": "On the ground floor",
+       "bg": "На партера",
+       "de": "Im Erdgeschoss",
+       "es": "En la planta baja"
+      },
+      {
+       "en": "On the top floor",
+       "bg": "На последния етаж",
+       "de": "Im obersten Stock",
+       "es": "En el último piso"
+      },
+      {
+       "en": "In the basement",
+       "bg": "В мазето",
+       "de": "Im Keller",
+       "es": "En el sótano"
+      }
+     ],
+     "answer": {
+      "en": "On the ground floor",
+      "bg": "На партера",
+      "de": "Im Erdgeschoss",
+      "es": "En la planta baja"
+     },
+     "itemId": "fr-au-troisieme-etage"
+    },
+    {
+     "type": "choose",
+     "prompt": {
+      "en": "A friend from Montréal says: “J'habite dans un 4 et demie.” What does she live in?",
+      "bg": "Приятелка от Монреал казва: „J'habite dans un 4 et demie.“ В какво живее?",
+      "de": "Eine Freundin aus Montréal sagt: „J'habite dans un 4 et demie.“ Worin wohnt sie?",
+      "es": "Una amiga de Montreal dice: «J'habite dans un 4 et demie.» ¿Dónde vive?"
+     },
+     "options": [
+      {
+       "en": "A flat with four rooms plus a bathroom",
+       "bg": "В апартамент с четири стаи плюс баня",
+       "de": "In einer Wohnung mit vier Zimmern plus Bad",
+       "es": "En un piso de cuatro habitaciones más baño"
+      },
+      {
+       "en": "A house with four and a half floors",
+       "bg": "В къща с четири етажа и половина",
+       "de": "In einem Haus mit viereinhalb Stockwerken",
+       "es": "En una casa de cuatro plantas y media"
+      },
+      {
+       "en": "Flat number 4½",
+       "bg": "В апартамент номер 4½",
+       "de": "In Wohnung Nummer 4½",
+       "es": "En el piso número 4½"
+      }
+     ],
+     "answer": {
+      "en": "A flat with four rooms plus a bathroom",
+      "bg": "В апартамент с четири стаи плюс баня",
+      "de": "In einer Wohnung mit vier Zimmern plus Bad",
+      "es": "En un piso de cuatro habitaciones más baño"
+     },
+     "itemId": "fr-jhabite-dans-un-appartement"
+    },
+    {
+     "type": "order_words",
+     "sentence": "le loyer est de huit cents euros",
+     "itemId": "fr-le-loyer",
+     "translation": {
+      "en": "the rent is eight hundred euros",
+      "bg": "наемът е осемстотин евро",
+      "de": "die Miete beträgt achthundert Euro",
+      "es": "el alquiler es de ochocientos euros"
+     }
+    }
+   ]
   }
  ],
  "phrasePacks": [
@@ -8183,6 +9081,267 @@
      "item": "fr-ca-joue"
     }
    }
+  },
+  {
+   "id": "fr-r-nice",
+   "section": "core",
+   "level": "A1",
+   "title": {
+    "en": "Saturday at the market in Nice",
+    "bg": "Събота на пазара в Ница",
+    "de": "Samstag auf dem Markt in Nizza",
+    "es": "Un sábado en el mercado de Niza"
+   },
+   "sentences": [
+    {
+     "text": "Samedi matin, je vais au marché du cours Saleya avec mon ami Hugo.",
+     "translations": {
+      "en": "On Saturday morning I go to the Cours Saleya market with my friend Hugo.",
+      "bg": "В събота сутринта отивам на пазара на Кур Салея с приятеля си Юго.",
+      "de": "Am Samstagmorgen gehe ich mit meinem Freund Hugo auf den Markt am Cours Saleya.",
+      "es": "El sábado por la mañana voy al mercado del Cours Saleya con mi amigo Hugo."
+     }
+    },
+    {
+     "text": "Il fait beau et il y a beaucoup de monde entre les stands.",
+     "translations": {
+      "en": "The weather is nice and there are lots of people between the stalls.",
+      "bg": "Времето е хубаво и между сергиите има много хора.",
+      "de": "Das Wetter ist schön, und zwischen den Ständen sind viele Leute.",
+      "es": "Hace buen tiempo y hay mucha gente entre los puestos."
+     }
+    },
+    {
+     "text": "« Bonjour ! Je voudrais un kilo de tomates et trois courgettes, s'il vous plaît. »",
+     "translations": {
+      "en": "“Hello! I'd like a kilo of tomatoes and three courgettes, please.”",
+      "bg": "„Добър ден! Бих искал един килограм домати и три тиквички, моля.“",
+      "de": "„Guten Tag! Ich hätte gern ein Kilo Tomaten und drei Zucchini, bitte.“",
+      "es": "«¡Buenos días! Querría un kilo de tomates y tres calabacines, por favor.»"
+     }
+    },
+    {
+     "text": "La marchande pèse les légumes et demande : « Et avec ceci ? »",
+     "translations": {
+      "en": "The stallholder weighs the vegetables and asks: “Anything else?”",
+      "bg": "Продавачката претегля зеленчуците и пита: „Нещо друго?“",
+      "de": "Die Händlerin wiegt das Gemüse und fragt: „Sonst noch etwas?“",
+      "es": "La vendedora pesa las verduras y pregunta: «¿Algo más?»"
+     }
+    },
+    {
+     "text": "Hugo veut goûter les olives, et elle lui en donne trois.",
+     "translations": {
+      "en": "Hugo wants to taste the olives, and she gives him three.",
+      "bg": "Юго иска да опита маслините и тя му дава три.",
+      "de": "Hugo möchte die Oliven probieren, und sie gibt ihm drei davon.",
+      "es": "Hugo quiere probar las aceitunas, y ella le da tres."
+     }
+    },
+    {
+     "text": "Ensuite, on achète une part de socca bien chaude, avec beaucoup de poivre.",
+     "translations": {
+      "en": "Then we buy a piece of piping-hot socca with lots of pepper.",
+      "bg": "След това си купуваме парче гореща сока с много черен пипер.",
+      "de": "Dann kaufen wir ein Stück heiße Socca mit viel Pfeffer.",
+      "es": "Después compramos un trozo de socca bien caliente, con mucha pimienta."
+     }
+    },
+    {
+     "text": "On la mange sur un banc, face à la mer, sur la Promenade des Anglais.",
+     "translations": {
+      "en": "We eat it on a bench facing the sea, on the Promenade des Anglais.",
+      "bg": "Изяждаме я на една пейка с лице към морето, на Promenade des Anglais.",
+      "de": "Wir essen sie auf einer Bank mit Blick aufs Meer, auf der Promenade des Anglais.",
+      "es": "Nos la comemos en un banco frente al mar, en la Promenade des Anglais."
+     }
+    },
+    {
+     "text": "Un vieux monsieur passe et nous dit : « Adieu ! » – à Nice, ça veut dire bonjour.",
+     "translations": {
+      "en": "An old man walks by and says to us: “Adieu!” – in Nice, that means hello.",
+      "bg": "Един възрастен господин минава и ни казва: „Adieu!“ – в Ница това означава „здравейте“.",
+      "de": "Ein alter Herr geht vorbei und sagt: „Adieu!“ – in Nizza heißt das Hallo.",
+      "es": "Un señor mayor pasa y nos dice: «¡Adieu!» – en Niza, eso quiere decir hola."
+     }
+    }
+   ],
+   "glossary": {
+    "samedi": {
+     "item": "fr-samedi"
+    },
+    "matin": {
+     "translations": {
+      "en": "morning",
+      "bg": "сутрин",
+      "de": "Morgen",
+      "es": "mañana (por la mañana)"
+     }
+    },
+    "marché": {
+     "translations": {
+      "en": "market",
+      "bg": "пазар",
+      "de": "Markt",
+      "es": "mercado"
+     }
+    },
+    "ami": {
+     "translations": {
+      "en": "friend (male)",
+      "bg": "приятел",
+      "de": "Freund",
+      "es": "amigo"
+     }
+    },
+    "beau": {
+     "item": "fr-il-fait-beau"
+    },
+    "monde": {
+     "translations": {
+      "en": "people (beaucoup de monde = lots of people)",
+      "bg": "хора (beaucoup de monde = много хора)",
+      "de": "Leute (beaucoup de monde = viele Leute)",
+      "es": "gente (beaucoup de monde = mucha gente)"
+     }
+    },
+    "stands": {
+     "translations": {
+      "en": "stalls",
+      "bg": "сергии",
+      "de": "Stände",
+      "es": "puestos"
+     }
+    },
+    "bonjour": {
+     "item": "fr-bonjour"
+    },
+    "voudrais": {
+     "item": "fr-je-voudrais"
+    },
+    "kilo": {
+     "item": "fr-un-kilo-de-tomates"
+    },
+    "courgettes": {
+     "translations": {
+      "en": "courgettes, zucchini",
+      "bg": "тиквички",
+      "de": "Zucchini",
+      "es": "calabacines"
+     }
+    },
+    "marchande": {
+     "translations": {
+      "en": "stallholder, market seller (female)",
+      "bg": "продавачка (на пазара)",
+      "de": "Händlerin, Marktfrau",
+      "es": "vendedora (del mercado)"
+     }
+    },
+    "pèse": {
+     "translations": {
+      "en": "weighs",
+      "bg": "претегля",
+      "de": "wiegt",
+      "es": "pesa"
+     }
+    },
+    "légumes": {
+     "translations": {
+      "en": "vegetables",
+      "bg": "зеленчуци",
+      "de": "Gemüse",
+      "es": "verduras"
+     }
+    },
+    "ceci": {
+     "item": "fr-et-avec-ceci"
+    },
+    "goûter": {
+     "item": "fr-je-peux-gouter"
+    },
+    "olives": {
+     "translations": {
+      "en": "olives",
+      "bg": "маслини",
+      "de": "Oliven",
+      "es": "aceitunas"
+     }
+    },
+    "en": {
+     "item": "fr-jen-voudrais-deux"
+    },
+    "donne": {
+     "translations": {
+      "en": "gives",
+      "bg": "дава",
+      "de": "gibt",
+      "es": "da"
+     }
+    },
+    "achète": {
+     "translations": {
+      "en": "buy(s) (on achète = we buy)",
+      "bg": "купува (on achète = купуваме)",
+      "de": "kauft (on achète = wir kaufen)",
+      "es": "compra (on achète = compramos)"
+     }
+    },
+    "part": {
+     "translations": {
+      "en": "piece, portion",
+      "bg": "парче, порция",
+      "de": "Stück, Portion",
+      "es": "trozo, porción"
+     }
+    },
+    "socca": {
+     "item": "fr-la-socca"
+    },
+    "chaude": {
+     "translations": {
+      "en": "hot",
+      "bg": "гореща",
+      "de": "heiß",
+      "es": "caliente"
+     }
+    },
+    "poivre": {
+     "translations": {
+      "en": "pepper",
+      "bg": "черен пипер",
+      "de": "Pfeffer",
+      "es": "pimienta"
+     }
+    },
+    "banc": {
+     "translations": {
+      "en": "bench",
+      "bg": "пейка",
+      "de": "Bank",
+      "es": "banco"
+     }
+    },
+    "mer": {
+     "translations": {
+      "en": "sea",
+      "bg": "море",
+      "de": "Meer",
+      "es": "mar"
+     }
+    },
+    "vieux": {
+     "translations": {
+      "en": "old",
+      "bg": "стар, възрастен",
+      "de": "alt",
+      "es": "viejo, mayor"
+     }
+    },
+    "adieu": {
+     "item": "fr-adieu-nice"
+    }
+   }
   }
  ],
  "places": [
@@ -8347,6 +9506,28 @@
     "fr-une-tuque"
    ],
    "cultureNote": "fr-c-vieux-quebec"
+  },
+  {
+   "id": "fr-p-nice",
+   "section": "core",
+   "name": "Nice",
+   "country": "France",
+   "lat": 43.7102,
+   "lng": 7.262,
+   "unlockAfterLesson": "fr-a1-16",
+   "description": {
+    "en": "Blue sea, a flower market every morning and socca hot from the oven – the Riviera's capital, with an Italian soul.",
+    "bg": "Синьо море, цветен пазар всяка сутрин и сока, гореща от фурната – столицата на Ривиерата с италианска душа.",
+    "de": "Blaues Meer, jeden Morgen ein Blumenmarkt und Socca frisch aus dem Ofen – die Hauptstadt der Riviera mit italienischer Seele.",
+    "es": "Mar azul, mercado de flores cada mañana y socca recién salida del horno: la capital de la Riviera, con alma italiana."
+   },
+   "localItems": [
+    "fr-la-socca",
+    "fr-le-pan-bagnat",
+    "fr-adieu-nice"
+   ],
+   "cultureNote": "fr-c-nice",
+   "reading": "fr-r-nice"
   }
  ]
 }
