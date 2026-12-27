@@ -1,5 +1,5 @@
 {
- "version": "1.6.0",
+ "version": "1.7.0",
  "language": {
   "code": "es",
   "name": {
@@ -4256,6 +4256,565 @@
     "de": "Kurz für ¡Jesús! Für Überraschung, Hitze oder Müdigkeit: ¡Ojú, qué calor! (Mensch, ist das heiß!)",
     "fr": "Abréviation de ¡Jesús! Pour la surprise, la chaleur ou la fatigue : ¡Ojú, qué calor! (Oh là là, quelle chaleur !)"
    }
+  },
+  {
+   "id": "es-que-estas-haciendo",
+   "text": "¿qué estás haciendo?",
+   "kind": "sentence",
+   "translations": {
+    "en": "what are you doing (right now)?",
+    "bg": "какво правиш (в момента)?",
+    "de": "was machst du gerade?",
+    "fr": "qu'est-ce que tu es en train de faire ?"
+   },
+   "translationStatus": {
+    "en": "auto",
+    "bg": "auto",
+    "de": "auto",
+    "fr": "auto"
+   },
+   "slang": {
+    "es-ES": "¿qué haces? / ¿qué estás haciendo?",
+    "es-MX": "¿qué haces? / ¿qué andas haciendo?",
+    "es-AR": "¿qué hacés? / ¿qué estás haciendo?",
+    "es-CO": "¿qué estás haciendo? / ¿qué más, qué hace?"
+   },
+   "notes": {
+    "en": "Typical first message on WhatsApp. Mexicans love “¿qué andas haciendo?” – lit. what are you walking around doing?",
+    "bg": "Типично първо съобщение в WhatsApp. Мексиканците обичат „¿qué andas haciendo?“ – буквално „какво обикаляш да правиш?“",
+    "de": "Typische erste WhatsApp-Nachricht. In Mexiko sagt man gern „¿qué andas haciendo?“ – wörtlich: was läufst du gerade so herum und machst?",
+    "fr": "Le premier message typique sur WhatsApp. Les Mexicains adorent « ¿qué andas haciendo? » – littéralement : qu'est-ce que tu vas faisant ?"
+   }
+  },
+  {
+   "id": "es-estoy-trabajando",
+   "text": "estoy trabajando",
+   "kind": "phrase",
+   "translations": {
+    "en": "I'm working (right now)",
+    "bg": "работя (в момента)",
+    "de": "ich arbeite gerade",
+    "fr": "je suis en train de travailler"
+   },
+   "translationStatus": {
+    "en": "auto",
+    "bg": "auto",
+    "de": "auto",
+    "fr": "auto"
+   }
+  },
+  {
+   "id": "es-diga",
+   "text": "¿diga?",
+   "kind": "phrase",
+   "translations": {
+    "en": "hello? (answering the phone)",
+    "bg": "ало? (при вдигане на телефона)",
+    "de": "hallo? (am Telefon)",
+    "fr": "allô ? (en décrochant)"
+   },
+   "translationStatus": {
+    "en": "auto",
+    "bg": "auto",
+    "de": "auto",
+    "fr": "auto"
+   },
+   "slang": {
+    "es-ES": "¿diga? / ¿dígame? / ¿sí?",
+    "es-MX": "¿bueno?",
+    "es-AR": "¿hola?",
+    "es-CO": "¿aló?"
+   },
+   "notes": {
+    "en": "Every country answers differently! Mexicans say “¿bueno?”, Colombians “¿aló?”, Argentinians simply “¿hola?”.",
+    "bg": "Всяка страна вдига различно! Мексиканците казват „¿bueno?“, колумбийците – „¿aló?“, аржентинците – просто „¿hola?“.",
+    "de": "Jedes Land meldet sich anders! In Mexiko „¿bueno?“, in Kolumbien „¿aló?“, in Argentinien einfach „¿hola?“.",
+    "fr": "Chaque pays décroche à sa façon ! Les Mexicains disent « ¿bueno? », les Colombiens « ¿aló? », les Argentins simplement « ¿hola? »."
+   }
+  },
+  {
+   "id": "es-de-parte-de-quien",
+   "text": "¿de parte de quién?",
+   "kind": "phrase",
+   "translations": {
+    "en": "who's calling, please?",
+    "bg": "кой го търси?",
+    "de": "wer ist am Apparat? / wen darf ich melden?",
+    "fr": "c'est de la part de qui ?"
+   },
+   "translationStatus": {
+    "en": "auto",
+    "bg": "auto",
+    "de": "auto",
+    "fr": "auto"
+   },
+   "notes": {
+    "en": "Answer with “de parte de…” + your name: De parte de Stoyan.",
+    "bg": "Отговаряш с „de parte de…“ + името си: De parte de Stoyan. (Обажда се Стоян.)",
+    "de": "Antwort: „de parte de…“ + dein Name: De parte de Stoyan.",
+    "fr": "On répond « de parte de… » + son prénom : De parte de Stoyan."
+   }
+  },
+  {
+   "id": "es-no-te-oigo-bien",
+   "text": "no te oigo bien",
+   "kind": "sentence",
+   "translations": {
+    "en": "I can't hear you very well",
+    "bg": "не те чувам добре",
+    "de": "ich verstehe dich schlecht (akustisch)",
+    "fr": "je ne t'entends pas bien"
+   },
+   "translationStatus": {
+    "en": "auto",
+    "bg": "auto",
+    "de": "auto",
+    "fr": "auto"
+   },
+   "notes": {
+    "en": "oír = to hear (oigo, oyes, oye…). Add “se oye fatal” (Spain) or “se escucha horrible” (Latin America) = the line is terrible.",
+    "bg": "oír = чувам (oigo, oyes, oye…). Може да добавиш „se oye fatal“ (Испания) или „se escucha horrible“ (Латинска Америка) = връзката е ужасна.",
+    "de": "oír = hören (oigo, oyes, oye…). Dazu: „se oye fatal“ (Spanien) oder „se escucha horrible“ (Lateinamerika) = die Verbindung ist furchtbar.",
+    "fr": "oír = entendre (oigo, oyes, oye…). On ajoute « se oye fatal » (Espagne) ou « se escucha horrible » (Amérique latine) = ça capte très mal."
+   }
+  },
+  {
+   "id": "es-se-corto-la-llamada",
+   "text": "se cortó la llamada",
+   "kind": "sentence",
+   "translations": {
+    "en": "the call dropped / we got cut off",
+    "bg": "връзката прекъсна",
+    "de": "die Verbindung ist abgebrochen",
+    "fr": "la communication a coupé"
+   },
+   "translationStatus": {
+    "en": "auto",
+    "bg": "auto",
+    "de": "auto",
+    "fr": "auto"
+   },
+   "notes": {
+    "en": "In Spain you'll also hear “se ha cortado”. Then: “Te vuelvo a llamar” – I'll call you back.",
+    "bg": "В Испания ще чуеш и „se ha cortado“. После: „Te vuelvo a llamar“ – ще ти звънна пак.",
+    "de": "In Spanien hört man auch „se ha cortado“. Danach: „Te vuelvo a llamar“ – ich ruf dich nochmal an.",
+    "fr": "En Espagne, on entend aussi « se ha cortado ». Ensuite : « Te vuelvo a llamar » – je te rappelle."
+   }
+  },
+  {
+   "id": "es-te-llamo-luego",
+   "text": "te llamo luego",
+   "kind": "sentence",
+   "translations": {
+    "en": "I'll call you later",
+    "bg": "ще ти звънна после",
+    "de": "ich ruf dich später an",
+    "fr": "je t'appelle plus tard"
+   },
+   "translationStatus": {
+    "en": "auto",
+    "bg": "auto",
+    "de": "auto",
+    "fr": "auto"
+   },
+   "slang": {
+    "es-ES": "te llamo luego / luego te llamo",
+    "es-MX": "te marco al rato",
+    "es-AR": "te llamo después",
+    "es-CO": "te llamo más tarde / te timbro"
+   },
+   "notes": {
+    "en": "Mexico: marcar = to dial, so “te marco” = I'll call you. “Al rato” = in a while (which may be hours!).",
+    "bg": "Мексико: marcar = набирам, така че „te marco“ = ще ти звънна. „Al rato“ = след малко (което може да е и след часове!).",
+    "de": "Mexiko: marcar = wählen, also „te marco“ = ich ruf dich an. „Al rato“ = gleich (was auch Stunden dauern kann!).",
+    "fr": "Mexique : marcar = composer un numéro, donc « te marco » = je t'appelle. « Al rato » = tout à l'heure (ce qui peut vouloir dire des heures !)."
+   }
+  },
+  {
+   "id": "es-te-mando-un-audio",
+   "text": "te mando un audio",
+   "kind": "sentence",
+   "translations": {
+    "en": "I'll send you a voice message",
+    "bg": "ще ти пратя гласово съобщение",
+    "de": "ich schick dir eine Sprachnachricht",
+    "fr": "je t'envoie un vocal"
+   },
+   "translationStatus": {
+    "en": "auto",
+    "bg": "auto",
+    "de": "auto",
+    "fr": "auto"
+   },
+   "slang": {
+    "es-ES": "te mando un audio",
+    "es-MX": "te mando un audio / una nota de voz",
+    "es-AR": "te mando un audio",
+    "es-CO": "te mando un audio / una nota de voz"
+   },
+   "notes": {
+    "en": "Spanish speakers love voice messages – sometimes five minutes long! mandar = to send (also: enviar).",
+    "bg": "Испаноговорящите обожават гласовите съобщения – понякога по пет минути! mandar = пращам (също: enviar).",
+    "de": "Spanischsprachige lieben Sprachnachrichten – manchmal fünf Minuten lang! mandar = schicken (auch: enviar).",
+    "fr": "Les hispanophones adorent les messages vocaux – parfois de cinq minutes ! mandar = envoyer (aussi : enviar)."
+   }
+  },
+  {
+   "id": "es-estoy-llegando",
+   "text": "¡estoy llegando!",
+   "kind": "sentence",
+   "translations": {
+    "en": "I'm almost there! (lit. I'm arriving)",
+    "bg": "почти стигнах! (букв. „пристигам“)",
+    "de": "ich bin gleich da! (wörtl. ich komme gerade an)",
+    "fr": "j'arrive ! (presque là)"
+   },
+   "translationStatus": {
+    "en": "auto",
+    "bg": "auto",
+    "de": "auto",
+    "fr": "auto"
+   },
+   "notes": {
+    "en": "The most famous white lie in Spanish – often sent while still at home. “Ya voy” (I'm coming) is its cousin.",
+    "bg": "Най-известната невинна лъжа на испански – често изпратена, докато човекът е още вкъщи. „Ya voy“ (идвам) е братовчедът ѝ.",
+    "de": "Die berühmteste Notlüge auf Spanisch – oft noch von zu Hause geschickt. Ihr Cousin: „Ya voy“ (ich komme schon).",
+    "fr": "Le plus célèbre pieux mensonge en espagnol – souvent envoyé depuis chez soi. Son cousin : « Ya voy » (j'arrive)."
+   }
+  },
+  {
+   "id": "es-ahora-no-puedo-hablar",
+   "text": "ahora no puedo hablar",
+   "kind": "sentence",
+   "translations": {
+    "en": "I can't talk right now",
+    "bg": "сега не мога да говоря",
+    "de": "ich kann gerade nicht reden",
+    "fr": "je ne peux pas parler maintenant"
+   },
+   "translationStatus": {
+    "en": "auto",
+    "bg": "auto",
+    "de": "auto",
+    "fr": "auto"
+   },
+   "notes": {
+    "en": "Often followed by the reason with estar + -ando / -iendo: Ahora no puedo hablar, estoy conduciendo.",
+    "bg": "Често следва причината с estar + -ando / -iendo: Ahora no puedo hablar, estoy conduciendo. (… шофирам.)",
+    "de": "Oft folgt der Grund mit estar + -ando / -iendo: Ahora no puedo hablar, estoy conduciendo. (… ich fahre gerade.)",
+    "fr": "Souvent suivi de la raison avec estar + -ando / -iendo : Ahora no puedo hablar, estoy conduciendo. (… je conduis.)"
+   }
+  },
+  {
+   "id": "es-la-farmacia",
+   "text": "la farmacia",
+   "kind": "word",
+   "translations": {
+    "en": "the pharmacy, the chemist's",
+    "bg": "аптеката",
+    "de": "die Apotheke",
+    "fr": "la pharmacie"
+   },
+   "translationStatus": {
+    "en": "auto",
+    "bg": "auto",
+    "de": "auto",
+    "fr": "auto"
+   },
+   "pos": "noun",
+   "gender": "f",
+   "notes": {
+    "en": "Look for the green cross. In Spain the pharmacy on duty at night is “la farmacia de guardia”.",
+    "bg": "Търси зеления кръст. В Испания нощната дежурна аптека е „la farmacia de guardia“.",
+    "de": "Achte auf das grüne Kreuz. Die Notdienst-Apotheke heißt in Spanien „la farmacia de guardia“.",
+    "fr": "Cherche la croix verte. En Espagne, la pharmacie de garde s'appelle « la farmacia de guardia »."
+   }
+  },
+  {
+   "id": "es-me-duele-la-garganta",
+   "text": "me duele la garganta",
+   "kind": "sentence",
+   "translations": {
+    "en": "I have a sore throat",
+    "bg": "боли ме гърлото",
+    "de": "ich habe Halsschmerzen",
+    "fr": "j'ai mal à la gorge"
+   },
+   "translationStatus": {
+    "en": "auto",
+    "bg": "auto",
+    "de": "auto",
+    "fr": "auto"
+   }
+  },
+  {
+   "id": "es-tengo-fiebre",
+   "text": "tengo fiebre",
+   "kind": "sentence",
+   "translations": {
+    "en": "I have a temperature / a fever",
+    "bg": "имам температура",
+    "de": "ich habe Fieber",
+    "fr": "j'ai de la fièvre"
+   },
+   "translationStatus": {
+    "en": "auto",
+    "bg": "auto",
+    "de": "auto",
+    "fr": "auto"
+   },
+   "slang": {
+    "es-ES": "tengo fiebre / tengo unas décimas (a slight temperature)",
+    "es-MX": "tengo fiebre / tengo temperatura",
+    "es-AR": "tengo fiebre / tengo unas líneas",
+    "es-CO": "tengo fiebre"
+   }
+  },
+  {
+   "id": "es-estoy-resfriado",
+   "text": "estoy resfriado / resfriada",
+   "kind": "sentence",
+   "translations": {
+    "en": "I have a cold",
+    "bg": "настинал съм / настинала съм",
+    "de": "ich bin erkältet",
+    "fr": "je suis enrhumé / enrhumée"
+   },
+   "translationStatus": {
+    "en": "auto",
+    "bg": "auto",
+    "de": "auto",
+    "fr": "auto"
+   },
+   "slang": {
+    "es-ES": "estoy resfriado / estoy constipado",
+    "es-MX": "estoy resfriado / tengo gripa",
+    "es-AR": "estoy resfriado / estoy engripado",
+    "es-CO": "tengo gripa"
+   },
+   "notes": {
+    "en": "False friend! In Spain “estoy constipado” means I have a cold – not constipated.",
+    "bg": "Фалшив приятел! В Испания „estoy constipado“ значи „настинал съм“, а не „имам запек“.",
+    "de": "Falscher Freund! In Spanien heißt „estoy constipado“: ich bin erkältet – nicht verstopft.",
+    "fr": "Faux ami ! En Espagne, « estoy constipado » veut dire je suis enrhumé – pas constipé."
+   }
+  },
+  {
+   "id": "es-desde-hace-dos-dias",
+   "text": "desde hace dos días",
+   "kind": "phrase",
+   "translations": {
+    "en": "for two days (and still now)",
+    "bg": "от два дни (насам)",
+    "de": "seit zwei Tagen",
+    "fr": "depuis deux jours"
+   },
+   "translationStatus": {
+    "en": "auto",
+    "bg": "auto",
+    "de": "auto",
+    "fr": "auto"
+   },
+   "notes": {
+    "en": "desde hace + time = for… (until now): Me duele desde hace una semana. The question: ¿Desde cuándo…? – Since when…?",
+    "bg": "desde hace + време = от… (до сега): Me duele desde hace una semana. (Боли ме от седмица.) Въпросът е: ¿Desde cuándo…? – От кога…?",
+    "de": "desde hace + Zeitraum = seit…: Me duele desde hace una semana. Die Frage dazu: ¿Desde cuándo…? – Seit wann…?",
+    "fr": "desde hace + durée = depuis… : Me duele desde hace una semana. La question : ¿Desde cuándo…? – Depuis quand… ?"
+   }
+  },
+  {
+   "id": "es-tiene-algo-para-la-tos",
+   "text": "¿tiene algo para la tos?",
+   "kind": "sentence",
+   "translations": {
+    "en": "do you have something for a cough?",
+    "bg": "имате ли нещо за кашлица?",
+    "de": "haben Sie etwas gegen Husten?",
+    "fr": "vous avez quelque chose contre la toux ?"
+   },
+   "translationStatus": {
+    "en": "auto",
+    "bg": "auto",
+    "de": "auto",
+    "fr": "auto"
+   },
+   "notes": {
+    "en": "Spanish says “algo para…” (something for…), not “against”: algo para el dolor de cabeza, algo para dormir.",
+    "bg": "На испански се казва „algo para…“ (нещо за…): algo para el dolor de cabeza (за главоболие), algo para dormir (за сън).",
+    "de": "Auf Spanisch „algo para…“ (etwas für…), nicht „gegen“: algo para el dolor de cabeza, algo para dormir.",
+    "fr": "En espagnol on dit « algo para… » (quelque chose pour…) : algo para el dolor de cabeza, algo para dormir."
+   }
+  },
+  {
+   "id": "es-la-receta",
+   "text": "la receta",
+   "kind": "word",
+   "translations": {
+    "en": "the prescription (also: the recipe)",
+    "bg": "рецептата (от лекар, но и за готвене)",
+    "de": "das Rezept (vom Arzt und zum Kochen)",
+    "fr": "l'ordonnance (et aussi : la recette)"
+   },
+   "translationStatus": {
+    "en": "auto",
+    "bg": "auto",
+    "de": "auto",
+    "fr": "auto"
+   },
+   "pos": "noun",
+   "gender": "f",
+   "notes": {
+    "en": "¿Necesito receta? – Do I need a prescription? Like in Bulgarian and German, the same word works for cooking.",
+    "bg": "¿Necesito receta? – Трябва ли ми рецепта? Точно както на български – същата дума важи и за готвене.",
+    "de": "¿Necesito receta? – Brauche ich ein Rezept? Wie im Deutschen gilt das Wort auch fürs Kochen.",
+    "fr": "¿Necesito receta? – Il me faut une ordonnance ? Le même mot sert aussi en cuisine."
+   }
+  },
+  {
+   "id": "es-las-pastillas",
+   "text": "las pastillas",
+   "kind": "word",
+   "translations": {
+    "en": "the pills, the tablets",
+    "bg": "хапчетата",
+    "de": "die Tabletten",
+    "fr": "les cachets, les comprimés"
+   },
+   "translationStatus": {
+    "en": "auto",
+    "bg": "auto",
+    "de": "auto",
+    "fr": "auto"
+   },
+   "pos": "noun",
+   "gender": "f",
+   "notes": {
+    "en": "Una pastilla cada ocho horas = one tablet every eight hours. Also: el jarabe (syrup), las gotas (drops).",
+    "bg": "Una pastilla cada ocho horas = по едно хапче на всеки осем часа. Още: el jarabe (сироп), las gotas (капки).",
+    "de": "Una pastilla cada ocho horas = alle acht Stunden eine Tablette. Außerdem: el jarabe (Sirup), las gotas (Tropfen).",
+    "fr": "Una pastilla cada ocho horas = un comprimé toutes les huit heures. Aussi : el jarabe (le sirop), las gotas (les gouttes)."
+   }
+  },
+  {
+   "id": "es-queria-pedir-cita",
+   "text": "quería pedir cita con el médico",
+   "kind": "sentence",
+   "translations": {
+    "en": "I'd like to make an appointment with the doctor",
+    "bg": "искам да си запиша час при лекар",
+    "de": "ich möchte einen Termin beim Arzt machen",
+    "fr": "je voudrais prendre rendez-vous chez le médecin"
+   },
+   "translationStatus": {
+    "en": "auto",
+    "bg": "auto",
+    "de": "auto",
+    "fr": "auto"
+   },
+   "slang": {
+    "es-ES": "quería pedir cita con el médico",
+    "es-MX": "quería hacer una cita con el doctor",
+    "es-AR": "quería sacar turno con el médico",
+    "es-CO": "quería pedir una cita con el médico"
+   },
+   "notes": {
+    "en": "“Quería” (lit. I wanted) is the polite way to ask for something on the phone or at a counter.",
+    "bg": "„Quería“ (букв. „исках“) е учтивият начин да помолиш за нещо по телефона или на гише.",
+    "de": "„Quería“ (wörtl. ich wollte) ist die höfliche Art, am Telefon oder am Schalter um etwas zu bitten.",
+    "fr": "« Quería » (litt. je voulais) est la façon polie de demander quelque chose au téléphone ou au guichet."
+   }
+  },
+  {
+   "id": "es-que-te-mejores",
+   "text": "¡que te mejores!",
+   "kind": "sentence",
+   "translations": {
+    "en": "get well soon!",
+    "bg": "оздравявай! / бързо да се оправиш!",
+    "de": "gute Besserung!",
+    "fr": "bon rétablissement !"
+   },
+   "translationStatus": {
+    "en": "auto",
+    "bg": "auto",
+    "de": "auto",
+    "fr": "auto"
+   },
+   "notes": {
+    "en": "Formal: ¡Que se mejore! You'll hear it from the pharmacist as you leave.",
+    "bg": "Учтиво: ¡Que se mejore! Ще го чуеш от фармацевта, когато си тръгваш.",
+    "de": "Höflich: ¡Que se mejore! Das sagt dir die Apothekerin beim Gehen.",
+    "fr": "Au vouvoiement : ¡Que se mejore! Le pharmacien te le dira en partant."
+   }
+  },
+  {
+   "id": "es-que-xopa",
+   "text": "¿qué xopá?",
+   "kind": "phrase",
+   "translations": {
+    "en": "what's up? (Panama)",
+    "bg": "какво става? (Панама)",
+    "de": "was geht? (Panama)",
+    "fr": "quoi de neuf ? (Panama)"
+   },
+   "translationStatus": {
+    "en": "auto",
+    "bg": "auto",
+    "de": "auto",
+    "fr": "auto"
+   },
+   "notes": {
+    "en": "It's “¿qué pasó?” with the syllables swapped (pa-só → so-pá). Answer: “¡Todo bien, ¿y tú?”",
+    "bg": "Това е „¿qué pasó?“ с разменени срички (pa-só → so-pá). Отговор: „¡Todo bien, ¿y tú?“",
+    "de": "Das ist „¿qué pasó?“ mit vertauschten Silben (pa-só → so-pá). Antwort: „¡Todo bien, ¿y tú?“",
+    "fr": "C'est « ¿qué pasó? » avec les syllabes inversées (pa-só → so-pá). Réponse : « ¡Todo bien, ¿y tú? »"
+   }
+  },
+  {
+   "id": "es-chuleta",
+   "text": "¡chuleta!",
+   "kind": "phrase",
+   "translations": {
+    "en": "wow! / damn! (Panama – surprise or annoyance)",
+    "bg": "леле! / мамка му! (Панама – изненада или яд)",
+    "de": "Mensch! / Mist! (Panama – Überraschung oder Ärger)",
+    "fr": "punaise ! / la vache ! (Panama – surprise ou agacement)"
+   },
+   "translationStatus": {
+    "en": "auto",
+    "bg": "auto",
+    "de": "auto",
+    "fr": "auto"
+   },
+   "notes": {
+    "en": "Literally “pork chop” – a harmless way to swear. ¡Chuleta, qué calor!",
+    "bg": "Буквално „пържола“ – безобиден начин да изругаеш. ¡Chuleta, qué calor! (Леле, каква жега!)",
+    "de": "Wörtlich „Kotelett“ – ein harmloser Fluch. ¡Chuleta, qué calor!",
+    "fr": "Littéralement « côtelette » – une façon inoffensive de jurer. ¡Chuleta, qué calor!"
+   }
+  },
+  {
+   "id": "es-un-pelao",
+   "text": "un pelao / una pelada",
+   "kind": "phrase",
+   "translations": {
+    "en": "a kid, a young person (Panama)",
+    "bg": "хлапе, младеж (Панама)",
+    "de": "ein Kind, ein junger Mensch (Panama)",
+    "fr": "un gamin, un jeune (Panama)"
+   },
+   "translationStatus": {
+    "en": "auto",
+    "bg": "auto",
+    "de": "auto",
+    "fr": "auto"
+   },
+   "notes": {
+    "en": "From “pelado” – Panamanians often drop the “d”: cansao, pelao. Also heard on Colombia's Caribbean coast.",
+    "bg": "От „pelado“ – панамците често изпускат „d“: cansao, pelao. Чува се и по карибското крайбрежие на Колумбия.",
+    "de": "Von „pelado“ – in Panama fällt das „d“ oft weg: cansao, pelao. Auch an Kolumbiens Karibikküste zu hören.",
+    "fr": "De « pelado » – les Panaméens laissent souvent tomber le « d » : cansao, pelao. On l'entend aussi sur la côte caraïbe colombienne."
+   }
   }
  ],
  "grammarNotes": [
@@ -4494,6 +5053,38 @@
     "de": "Für einen abgeschlossenen Moment in der Vergangenheit (**ayer**, **anoche**, **el sábado pasado**) verwendet man das **Pretérito indefinido**.\n\n**-ar** (hablar): habl**é** · habl**aste** · habl**ó** · habl**amos** · habl**asteis** · habl**aron**\n\n**-er / -ir** (comer, salir): com**í** · com**iste** · com**ió** · com**imos** · com**isteis** · com**ieron**\n\nDer Akzent ist wichtig: **hablo** = ich spreche, **habló** = er / sie sprach.\n\nDrei unregelmäßige Verben für jeden Tag:\n\n- **ir** und **ser** (die gleichen Formen!): fui · fuiste · fue · fuimos · fuisteis · fueron\n- **hacer**: hice · hiciste · hizo · hicimos · hicisteis · hicieron\n- **ver**: vi · viste · vio · vimos · visteis · vieron\n\nIn Spanien sagt man für **heute** oder **diese Woche** oft das Perfekt: **he comido**, ¿qué **has hecho** hoy? In Lateinamerika fast immer das Indefinido.",
     "fr": "Pour un moment terminé du passé (**ayer**, **anoche**, **el sábado pasado**), l'espagnol emploie le **pretérito indefinido** (proche du passé simple, mais utilisé à l'oral).\n\n**-ar** (hablar) : habl**é** · habl**aste** · habl**ó** · habl**amos** · habl**asteis** · habl**aron**\n\n**-er / -ir** (comer, salir) : com**í** · com**iste** · com**ió** · com**imos** · com**isteis** · com**ieron**\n\nL'accent compte : **hablo** = je parle, **habló** = il / elle a parlé.\n\nTrois irréguliers à connaître :\n\n- **ir** et **ser** (les mêmes formes !) : fui · fuiste · fue · fuimos · fuisteis · fueron\n- **hacer** : hice · hiciste · hizo · hicimos · hicisteis · hicieron\n- **ver** : vi · viste · vio · vimos · visteis · vieron\n\nEn Espagne, pour **aujourd'hui** ou **cette semaine**, on utilise souvent le passé composé : **he comido**, ¿qué **has hecho** hoy ? En Amérique latine, presque toujours l'indefinido."
    }
+  },
+  {
+   "id": "es-g-estar-gerundio",
+   "level": "A2",
+   "title": {
+    "en": "Estoy trabajando – what's happening right now",
+    "bg": "Estoy trabajando – какво се случва точно сега",
+    "de": "Estoy trabajando – was gerade passiert",
+    "fr": "Estoy trabajando – ce qui se passe en ce moment"
+   },
+   "body": {
+    "en": "To say what you are doing **at this very moment**, use **estar + gerundio** (like English “I am …ing”).\n\n**-ar** → **-ando**: trabajar → trabaj**ando**, hablar → habl**ando**\n\n**-er / -ir** → **-iendo**: comer → com**iendo**, escribir → escrib**iendo**\n\nestar changes, the -ando form does not: estoy · estás · está · estamos · estáis · están + trabajando.\n\nCommon irregular ones: leer → **leyendo**, ir → **yendo**, dormir → **durmiendo**, decir → **diciendo**, oír → **oyendo**.\n\nFor general habits use the simple present: **Trabajo** en un banco (I work in a bank). **Estoy trabajando** = I'm busy working right now.\n\nOn the phone: ¿Qué estás haciendo? – Estoy cocinando, ¡te llamo luego!",
+    "bg": "За да кажеш какво правиш **точно в този момент**, използвай **estar + gerundio** (като английското „I am …ing“).\n\n**-ar** → **-ando**: trabajar → trabaj**ando**, hablar → habl**ando**\n\n**-er / -ir** → **-iendo**: comer → com**iendo**, escribir → escrib**iendo**\n\nСпряга се само estar, формата на -ando не се променя: estoy · estás · está · estamos · estáis · están + trabajando.\n\nЧести неправилни форми: leer → **leyendo**, ir → **yendo**, dormir → **durmiendo**, decir → **diciendo**, oír → **oyendo**.\n\nЗа навици използвай простото сегашно време: **Trabajo** en un banco (работя в банка). **Estoy trabajando** = зает съм, работя в момента.\n\nПо телефона: ¿Qué estás haciendo? – Estoy cocinando, ¡te llamo luego! (Готвя, ще ти звънна после!)",
+    "de": "Um zu sagen, was du **genau jetzt** machst, nimmst du **estar + Gerundium** (wie im Englischen „I am …ing“; auf Deutsch oft „gerade“).\n\n**-ar** → **-ando**: trabajar → trabaj**ando**, hablar → habl**ando**\n\n**-er / -ir** → **-iendo**: comer → com**iendo**, escribir → escrib**iendo**\n\nNur estar wird konjugiert, die -ando-Form bleibt gleich: estoy · estás · está · estamos · estáis · están + trabajando.\n\nHäufige unregelmäßige Formen: leer → **leyendo**, ir → **yendo**, dormir → **durmiendo**, decir → **diciendo**, oír → **oyendo**.\n\nFür Gewohnheiten nimmst du das einfache Präsens: **Trabajo** en un banco (ich arbeite in einer Bank). **Estoy trabajando** = ich arbeite gerade.\n\nAm Telefon: ¿Qué estás haciendo? – Estoy cocinando, ¡te llamo luego!",
+    "fr": "Pour dire ce que tu fais **en ce moment précis**, on utilise **estar + gérondif** (comme « être en train de »).\n\n**-ar** → **-ando** : trabajar → trabaj**ando**, hablar → habl**ando**\n\n**-er / -ir** → **-iendo** : comer → com**iendo**, escribir → escrib**iendo**\n\nSeul estar se conjugue, la forme en -ando ne change pas : estoy · estás · está · estamos · estáis · están + trabajando.\n\nIrréguliers courants : leer → **leyendo**, ir → **yendo**, dormir → **durmiendo**, decir → **diciendo**, oír → **oyendo**.\n\nPour les habitudes, on garde le présent simple : **Trabajo** en un banco (je travaille dans une banque). **Estoy trabajando** = je suis en train de travailler.\n\nAu téléphone : ¿Qué estás haciendo? – Estoy cocinando, ¡te llamo luego!"
+   }
+  },
+  {
+   "id": "es-g-doler",
+   "level": "A2",
+   "title": {
+    "en": "Me duele – saying what hurts, and “desde hace”",
+    "bg": "Me duele – какво те боли и „desde hace“",
+    "de": "Me duele – sagen, was wehtut, und „desde hace“",
+    "fr": "Me duele – dire où on a mal, et « desde hace »"
+   },
+   "body": {
+    "en": "**doler** (to hurt) works like **gustar**: the thing that hurts is the subject.\n\n- **Me duele** la cabeza / la garganta / la espalda (one thing)\n- **Me duelen** los pies / los oídos (several things)\n\nChange the pronoun for other people: **te** duele, **le** duele, **nos** duele… ¿Qué **te** duele? – What hurts?\n\nSpanish uses **el / la**, not “my”, with body parts: Me duele **la** cabeza (not *mi* cabeza).\n\nOther ways to say you're unwell: **tengo** fiebre / tos (cough) / gripe; **estoy** resfriado, mareado (dizzy).\n\n**How long?** desde hace + time: Tengo tos **desde hace** tres días. Question: **¿Desde cuándo** tiene fiebre?",
+    "bg": "**doler** (боля) работи като **gustar**: подлогът е това, което боли – точно като в българското „боли ме“.\n\n- **Me duele** la cabeza / la garganta / la espalda (едно нещо)\n- **Me duelen** los pies / los oídos (няколко неща)\n\nЗа други хора сменяш местоимението: **te** duele, **le** duele, **nos** duele… ¿Qué **te** duele? – Какво те боли?\n\nПри частите на тялото испанският използва **el / la**, а не „моя“: Me duele **la** cabeza (не *mi* cabeza).\n\nДруги начини да кажеш, че не си добре: **tengo** fiebre (температура) / tos (кашлица) / gripe (грип); **estoy** resfriado (настинал), mareado (замаян, вие ми се свят).\n\n**От колко време?** desde hace + време: Tengo tos **desde hace** tres días. (Кашлям от три дни.) Въпросът: **¿Desde cuándo** tiene fiebre? (От кога имате температура?)",
+    "de": "**doler** (wehtun) funktioniert wie **gustar** – genau wie im Deutschen „mir tut … weh“: Was wehtut, ist das Subjekt.\n\n- **Me duele** la cabeza / la garganta / la espalda (eine Sache)\n- **Me duelen** los pies / los oídos (mehrere Dinge)\n\nFür andere Personen wechselst du das Pronomen: **te** duele, **le** duele, **nos** duele… ¿Qué **te** duele? – Was tut dir weh?\n\nBei Körperteilen sagt man **el / la**, nicht „mein“: Me duele **la** cabeza (nicht *mi* cabeza).\n\nWeitere Beschwerden: **tengo** fiebre (Fieber) / tos (Husten) / gripe (Grippe); **estoy** resfriado (erkältet), mareado (schwindlig).\n\n**Seit wann?** desde hace + Zeitraum: Tengo tos **desde hace** tres días. Frage: **¿Desde cuándo** tiene fiebre?",
+    "fr": "**doler** (faire mal) fonctionne comme **gustar** : ce qui fait mal est le sujet.\n\n- **Me duele** la cabeza / la garganta / la espalda (une seule chose)\n- **Me duelen** los pies / los oídos (plusieurs choses)\n\nOn change le pronom pour les autres personnes : **te** duele, **le** duele, **nos** duele… ¿Qué **te** duele? – Où as-tu mal ?\n\nAvec les parties du corps, on dit **el / la**, pas « mon » : Me duele **la** cabeza (pas *mi* cabeza) – comme en français « j'ai mal à la tête ».\n\nAutres façons de dire qu'on ne va pas bien : **tengo** fiebre (de la fièvre) / tos (de la toux) / gripe (la grippe) ; **estoy** resfriado (enrhumé), mareado (j'ai la tête qui tourne).\n\n**Depuis quand ?** desde hace + durée : Tengo tos **desde hace** tres días. Question : **¿Desde cuándo** tiene fiebre?"
+   }
   }
  ],
  "cultureNotes": [
@@ -4641,6 +5232,21 @@
     "bg": "В Гранада към всяко питие на бара получаваш безплатна тапа – а със следващото идва различна, така че една вечер с „тапео“ спокойно може да замести вечерята. Над града се издига Алхамбра – червеният дворец на насридските владетели; билетите се купуват седмици предварително. От другата страна на долината белите улички на Албайсин се изкачват до Мирадор де Сан Николас – класическото място за залез. Гранадците са известни с la malafollá – сухо, привидно намусено държане, което всъщност е хумор с каменно лице. Не го приемай лично: посмей се и веднага ще станеш свой.",
     "de": "In Granada bekommst du an der Bar zu jedem Getränk eine Tapa gratis – und zum nächsten Getränk eine andere, sodass ein Abend „tapeo“ locker das Abendessen ersetzt. Über der Stadt thront die Alhambra, der rote Palast der Nasriden; Tickets bucht man Wochen im Voraus. Auf der anderen Seite des Tals steigen die weißen Gassen des Albaicín zum Mirador de San Nicolás hinauf, dem klassischen Ort für den Sonnenuntergang. Die Granadiner sind berühmt für la malafollá – eine trockene, scheinbar mürrische Art, die in Wahrheit trockener Humor ist. Nimm es nicht persönlich: Lach mit, und du gehörst dazu.",
     "fr": "À Grenade, chaque boisson commandée au bar est servie avec une tapa gratuite – et la suivante en apporte une autre, si bien qu'une soirée de tapeo remplace facilement le dîner. Au-dessus de la ville se dresse l'Alhambra, le palais rouge des rois nasrides ; réserve tes billets des semaines à l'avance. De l'autre côté de la vallée, les ruelles blanches de l'Albaicín montent jusqu'au Mirador de San Nicolás, le point de vue classique au coucher du soleil. Les Grenadins sont célèbres pour la malafollá – un air sec et bougon qui cache en fait un humour pince-sans-rire. Ne le prends pas mal : ris avec eux et tu seras vite adopté."
+   }
+  },
+  {
+   "id": "es-c-panama",
+   "title": {
+    "en": "¿Qué xopá? – Panama City, the Canal and Panamanian Spanish",
+    "bg": "¿Qué xopá? – Панама Сити, каналът и панамският испански",
+    "de": "¿Qué xopá? – Panama-Stadt, der Kanal und panamaisches Spanisch",
+    "fr": "¿Qué xopá? – Panama City, le canal et l'espagnol du Panama"
+   },
+   "body": {
+    "en": "Panama City has two faces: glass skyscrapers along the bay and the colonial Casco Viejo with its balconies and plazas. A short ride away, at the Miraflores locks, you can watch huge ships being lifted through the Panama Canal, which joins the Atlantic and the Pacific. Panama uses the US dollar (officially alongside its own balboa coins), so prices are in “dólares”. Panamanians speak fast and like to drop the “d” (cansao, pelao) and to play with words: “¿qué xopá?” is “¿qué pasó?” backwards. For lunch, try sancocho, a chicken soup with yam and coriander – people swear it cures everything, even a hangover. And a surprise: the famous “Panama hat” is actually made in Ecuador!",
+    "bg": "Панама Сити има две лица: стъклени небостъргачи покрай залива и колониалния Каско Виехо с балкони и площади. Наблизо, при шлюзовете Мирафлорес, можеш да гледаш как огромни кораби се издигат през Панамския канал, който свързва Атлантическия и Тихия океан. В Панама се плаща с щатски долари (официално наред с местните монети балбоа), затова цените са в „dólares“. Панамците говорят бързо, обичат да изпускат „d“ (cansao, pelao) и да си играят с думите: „¿qué xopá?“ е „¿qué pasó?“ отзад напред. За обяд опитай санкочо – пилешка супа с ямс и кориандър. Казват, че лекува всичко, дори махмурлук. И една изненада: прочутата „панамена шапка“ всъщност се прави в Еквадор!",
+    "de": "Panama-Stadt hat zwei Gesichter: gläserne Wolkenkratzer an der Bucht und das koloniale Casco Viejo mit Balkonen und Plätzen. Nicht weit entfernt, an den Miraflores-Schleusen, siehst du riesige Schiffe durch den Panamakanal gehoben werden, der Atlantik und Pazifik verbindet. In Panama zahlt man mit US-Dollar (offiziell neben eigenen Balboa-Münzen), Preise sind also in „dólares“. Panamaer sprechen schnell, lassen gern das „d“ weg (cansao, pelao) und spielen mit Wörtern: „¿qué xopá?“ ist „¿qué pasó?“ rückwärts. Probier mittags Sancocho, eine Hühnersuppe mit Yams und Koriander – sie soll alles heilen, sogar einen Kater. Und eine Überraschung: Der berühmte „Panamahut“ wird eigentlich in Ecuador hergestellt!",
+    "fr": "Panama City a deux visages : des gratte-ciel de verre le long de la baie et le Casco Viejo colonial, avec ses balcons et ses places. Tout près, aux écluses de Miraflores, on regarde d'énormes navires s'élever dans le canal de Panama, qui relie l'Atlantique et le Pacifique. Le Panama utilise le dollar américain (officiellement à côté de ses pièces en balboa), donc les prix sont en « dólares ». Les Panaméens parlent vite, avalent volontiers le « d » (cansao, pelao) et jouent avec les mots : « ¿qué xopá? », c'est « ¿qué pasó? » à l'envers. À midi, goûte le sancocho, une soupe de poulet à l'igname et à la coriandre – on dit qu'elle guérit tout, même la gueule de bois. Et une surprise : le célèbre « chapeau panama » est en réalité fabriqué en Équateur !"
    }
   }
  ],
@@ -6871,6 +7477,356 @@
      }
     }
    ]
+  },
+  {
+   "id": "es-a2-02",
+   "level": "A2",
+   "section": "core",
+   "title": {
+    "en": "¿Qué estás haciendo? – Calls and messages",
+    "bg": "¿Qué estás haciendo? – Обаждания и съобщения",
+    "de": "¿Qué estás haciendo? – Anrufe und Nachrichten",
+    "fr": "¿Qué estás haciendo? – Appels et messages"
+   },
+   "description": {
+    "en": "Answer the phone like a local in every country, say what you're doing right now, and survive bad lines and voice messages",
+    "bg": "Вдигай телефона като местен във всяка страна, казвай какво правиш в момента и се справяй с лоша връзка и гласови съобщения",
+    "de": "Ans Telefon gehen wie die Einheimischen in jedem Land, sagen, was du gerade machst, und schlechte Verbindungen und Sprachnachrichten meistern",
+    "fr": "Décrocher comme les gens du pays, dire ce que tu fais en ce moment, et survivre aux mauvaises lignes et aux messages vocaux"
+   },
+   "items": [
+    "es-que-estas-haciendo",
+    "es-estoy-trabajando",
+    "es-diga",
+    "es-de-parte-de-quien",
+    "es-no-te-oigo-bien",
+    "es-se-corto-la-llamada",
+    "es-te-llamo-luego",
+    "es-te-mando-un-audio",
+    "es-estoy-llegando",
+    "es-ahora-no-puedo-hablar"
+   ],
+   "grammar": [
+    "es-g-estar-gerundio"
+   ],
+   "exercises": [
+    {
+     "type": "fill_blank",
+     "prompt": "No puedo hablar, estoy ___ con un cliente.",
+     "answer": "hablando",
+     "options": [
+      "hablando",
+      "hablar",
+      "hablo"
+     ],
+     "itemId": "es-ahora-no-puedo-hablar",
+     "explanation": {
+      "en": "estar + -ando for -ar verbs: hablar → hablando.",
+      "bg": "estar + -ando при глаголите на -ar: hablar → hablando.",
+      "de": "estar + -ando bei Verben auf -ar: hablar → hablando.",
+      "fr": "estar + -ando pour les verbes en -ar : hablar → hablando."
+     }
+    },
+    {
+     "type": "fill_blank",
+     "prompt": "Espera un momento, estoy ___ un mensaje.",
+     "answer": "escribiendo",
+     "options": [
+      "escribiendo",
+      "escribando",
+      "escribo"
+     ],
+     "itemId": "es-te-mando-un-audio",
+     "explanation": {
+      "en": "-er / -ir verbs take -iendo: escribir → escribiendo.",
+      "bg": "Глаголите на -er / -ir получават -iendo: escribir → escribiendo.",
+      "de": "Verben auf -er / -ir bekommen -iendo: escribir → escribiendo.",
+      "fr": "Les verbes en -er / -ir prennent -iendo : escribir → escribiendo."
+     }
+    },
+    {
+     "type": "fill_blank",
+     "prompt": "Hola, Marta, ¿qué ___ haciendo?",
+     "answer": "estás",
+     "options": [
+      "estás",
+      "eres",
+      "tienes"
+     ],
+     "itemId": "es-que-estas-haciendo"
+    },
+    {
+     "type": "fill_blank",
+     "prompt": "Perdona, no te ___ bien. ¿Puedes repetir?",
+     "answer": "oigo",
+     "options": [
+      "oigo",
+      "oyo",
+      "escucho a"
+     ],
+     "itemId": "es-no-te-oigo-bien",
+     "explanation": {
+      "en": "oír is irregular: yo oigo, tú oyes, él oye.",
+      "bg": "oír е неправилен: yo oigo, tú oyes, él oye.",
+      "de": "oír ist unregelmäßig: yo oigo, tú oyes, él oye.",
+      "fr": "oír est irrégulier : yo oigo, tú oyes, él oye."
+     }
+    },
+    {
+     "type": "choose",
+     "prompt": {
+      "en": "You call a hotel in Mexico City and someone picks up: “¿Bueno?” What is happening?",
+      "bg": "Звъниш в хотел в Мексико Сити и някой вдига: „¿Bueno?“ Какво става?",
+      "de": "Du rufst ein Hotel in Mexiko-Stadt an und jemand meldet sich: „¿Bueno?“ Was passiert gerade?",
+      "fr": "Tu appelles un hôtel à Mexico et quelqu'un décroche : « ¿Bueno? » Que se passe-t-il ?"
+     },
+     "options": [
+      {
+       "en": "They're simply answering the phone – it's the Mexican “hello?”",
+       "bg": "Просто вдигат телефона – това е мексиканското „ало?“",
+       "de": "Man meldet sich einfach – das ist das mexikanische „Hallo?“",
+       "fr": "On décroche, tout simplement – c'est le « allô ? » mexicain"
+      },
+      {
+       "en": "They're saying everything is fine",
+       "bg": "Казват, че всичко е наред",
+       "de": "Man sagt, dass alles gut ist",
+       "fr": "On te dit que tout va bien"
+      },
+      {
+       "en": "They're asking if you are a good person",
+       "bg": "Питат дали си добър човек",
+       "de": "Man fragt, ob du ein guter Mensch bist",
+       "fr": "On te demande si tu es quelqu'un de bien"
+      }
+     ],
+     "answer": {
+      "en": "They're simply answering the phone – it's the Mexican “hello?”",
+      "bg": "Просто вдигат телефона – това е мексиканското „ало?“",
+      "de": "Man meldet sich einfach – das ist das mexikanische „Hallo?“",
+      "fr": "On décroche, tout simplement – c'est le « allô ? » mexicain"
+     },
+     "itemId": "es-diga",
+     "explanation": {
+      "en": "Spain: ¿diga? / ¿sí? · Mexico: ¿bueno? · Colombia: ¿aló? · Argentina: ¿hola?",
+      "bg": "Испания: ¿diga? / ¿sí? · Мексико: ¿bueno? · Колумбия: ¿aló? · Аржентина: ¿hola?",
+      "de": "Spanien: ¿diga? / ¿sí? · Mexiko: ¿bueno? · Kolumbien: ¿aló? · Argentinien: ¿hola?",
+      "fr": "Espagne : ¿diga? / ¿sí? · Mexique : ¿bueno? · Colombie : ¿aló? · Argentine : ¿hola?"
+     }
+    },
+    {
+     "type": "choose",
+     "prompt": {
+      "en": "Your friend is 20 minutes late and texts: “¡Estoy llegando!” What does it most likely mean?",
+      "bg": "Приятелят ти закъснява с 20 минути и пише: „¡Estoy llegando!“ Какво най-вероятно значи?",
+      "de": "Dein Freund ist 20 Minuten zu spät und schreibt: „¡Estoy llegando!“ Was heißt das wahrscheinlich?",
+      "fr": "Ton ami a 20 minutes de retard et écrit : « ¡Estoy llegando! » Qu'est-ce que ça veut sans doute dire ?"
+     },
+     "options": [
+      {
+       "en": "“I'm on my way… more or less”",
+       "bg": "„Идвам… горе-долу“",
+       "de": "„Ich bin unterwegs… so ungefähr“",
+       "fr": "« Je suis en route… plus ou moins »"
+      },
+      {
+       "en": "“I'm not coming”",
+       "bg": "„Няма да дойда“",
+       "de": "„Ich komme nicht“",
+       "fr": "« Je ne viens pas »"
+      },
+      {
+       "en": "“I've just left the party”",
+       "bg": "„Току-що си тръгнах от купона“",
+       "de": "„Ich habe die Party gerade verlassen“",
+       "fr": "« Je viens de quitter la fête »"
+      }
+     ],
+     "answer": {
+      "en": "“I'm on my way… more or less”",
+      "bg": "„Идвам… горе-долу“",
+      "de": "„Ich bin unterwegs… so ungefähr“",
+      "fr": "« Je suis en route… plus ou moins »"
+     },
+     "itemId": "es-estoy-llegando"
+    },
+    {
+     "type": "order_words",
+     "sentence": "ahora estoy en el metro te llamo luego",
+     "itemId": "es-te-llamo-luego",
+     "translation": {
+      "en": "I'm on the metro now, I'll call you later",
+      "bg": "сега съм в метрото, ще ти звънна после",
+      "de": "ich bin gerade in der U-Bahn, ich ruf dich später an",
+      "fr": "là, je suis dans le métro, je t'appelle plus tard"
+     }
+    }
+   ]
+  },
+  {
+   "id": "es-a2-03",
+   "level": "A2",
+   "section": "core",
+   "title": {
+    "en": "En la farmacia – Feeling ill",
+    "bg": "En la farmacia – Когато си болен",
+    "de": "En la farmacia – Wenn man krank ist",
+    "fr": "En la farmacia – Quand on est malade"
+   },
+   "description": {
+    "en": "Explain what hurts and since when, get something for a cold at the pharmacy and book a doctor's appointment",
+    "bg": "Обясни какво те боли и от кога, вземи нещо за настинка от аптеката и си запиши час при лекар",
+    "de": "Erklären, was wehtut und seit wann, in der Apotheke etwas gegen Erkältung holen und einen Arzttermin machen",
+    "fr": "Expliquer où tu as mal et depuis quand, acheter quelque chose contre le rhume à la pharmacie et prendre rendez-vous chez le médecin"
+   },
+   "items": [
+    "es-la-farmacia",
+    "es-me-duele-la-garganta",
+    "es-tengo-fiebre",
+    "es-estoy-resfriado",
+    "es-desde-hace-dos-dias",
+    "es-tiene-algo-para-la-tos",
+    "es-la-receta",
+    "es-las-pastillas",
+    "es-queria-pedir-cita",
+    "es-que-te-mejores"
+   ],
+   "grammar": [
+    "es-g-doler"
+   ],
+   "exercises": [
+    {
+     "type": "fill_blank",
+     "prompt": "Me ___ la espalda.",
+     "answer": "duele",
+     "options": [
+      "duele",
+      "duelen",
+      "dolor"
+     ],
+     "itemId": "es-me-duele-la-garganta",
+     "explanation": {
+      "en": "One thing hurts → duele.",
+      "bg": "Боли едно нещо → duele.",
+      "de": "Eine Sache tut weh → duele.",
+      "fr": "Une seule chose fait mal → duele."
+     }
+    },
+    {
+     "type": "fill_blank",
+     "prompt": "Después de caminar todo el día, me ___ los pies.",
+     "answer": "duelen",
+     "options": [
+      "duelen",
+      "duele",
+      "duelo"
+     ],
+     "itemId": "es-me-duele-la-garganta",
+     "explanation": {
+      "en": "los pies is plural → duelen, just like “me gustan”.",
+      "bg": "los pies е множествено число → duelen, както „me gustan“.",
+      "de": "los pies ist Plural → duelen, genau wie „me gustan“.",
+      "fr": "los pies est au pluriel → duelen, comme « me gustan »."
+     }
+    },
+    {
+     "type": "fill_blank",
+     "prompt": "Tengo tos ___ hace tres días.",
+     "answer": "desde",
+     "options": [
+      "desde",
+      "hace",
+      "para"
+     ],
+     "itemId": "es-desde-hace-dos-dias"
+    },
+    {
+     "type": "fill_blank",
+     "prompt": "¿Tiene algo ___ la fiebre?",
+     "answer": "para",
+     "options": [
+      "para",
+      "contra de",
+      "por"
+     ],
+     "itemId": "es-tiene-algo-para-la-tos"
+    },
+    {
+     "type": "choose",
+     "prompt": {
+      "en": "In Madrid a colleague says: “Hoy no vengo, estoy constipado.” What's wrong with him?",
+      "bg": "Колега в Мадрид казва: „Hoy no vengo, estoy constipado.“ Какво му е?",
+      "de": "Ein Kollege in Madrid sagt: „Hoy no vengo, estoy constipado.“ Was hat er?",
+      "fr": "À Madrid, un collègue dit : « Hoy no vengo, estoy constipado. » Qu'est-ce qu'il a ?"
+     },
+     "options": [
+      {
+       "en": "He has a cold",
+       "bg": "Настинал е",
+       "de": "Er ist erkältet",
+       "fr": "Il est enrhumé"
+      },
+      {
+       "en": "He has a stomach problem",
+       "bg": "Има проблем със стомаха",
+       "de": "Er hat Verdauungsprobleme",
+       "fr": "Il a un problème d'estomac"
+      },
+      {
+       "en": "He's stuck in traffic",
+       "bg": "Заседнал е в задръстване",
+       "de": "Er steht im Stau",
+       "fr": "Il est coincé dans les bouchons"
+      }
+     ],
+     "answer": {
+      "en": "He has a cold",
+      "bg": "Настинал е",
+      "de": "Er ist erkältet",
+      "fr": "Il est enrhumé"
+     },
+     "itemId": "es-estoy-resfriado",
+     "explanation": {
+      "en": "In Spain constipado = resfriado. A classic false friend!",
+      "bg": "В Испания constipado = resfriado (настинал). Класически фалшив приятел!",
+      "de": "In Spanien heißt constipado = resfriado (erkältet). Ein klassischer falscher Freund!",
+      "fr": "En Espagne, constipado = resfriado. Un faux ami classique !"
+     }
+    },
+    {
+     "type": "choose",
+     "prompt": {
+      "en": "In Buenos Aires you want to see a doctor. What do you say at the clinic?",
+      "bg": "В Буенос Айрес искаш да отидеш на лекар. Какво казваш в клиниката?",
+      "de": "In Buenos Aires willst du zum Arzt. Was sagst du in der Praxis?",
+      "fr": "À Buenos Aires, tu veux voir un médecin. Que dis-tu au cabinet ?"
+     },
+     "options": [
+      "Quería sacar turno con el médico.",
+      "Quería sacar una receta de cocina.",
+      "Me lo llevo."
+     ],
+     "answer": "Quería sacar turno con el médico.",
+     "itemId": "es-queria-pedir-cita",
+     "explanation": {
+      "en": "Argentina: sacar turno · Spain: pedir cita · Mexico: hacer una cita.",
+      "bg": "Аржентина: sacar turno · Испания: pedir cita · Мексико: hacer una cita.",
+      "de": "Argentinien: sacar turno · Spanien: pedir cita · Mexiko: hacer una cita.",
+      "fr": "Argentine : sacar turno · Espagne : pedir cita · Mexique : hacer una cita."
+     }
+    },
+    {
+     "type": "order_words",
+     "sentence": "me duele la garganta desde hace dos días",
+     "itemId": "es-desde-hace-dos-dias",
+     "translation": {
+      "en": "I've had a sore throat for two days",
+      "bg": "боли ме гърлото от два дни",
+      "de": "ich habe seit zwei Tagen Halsschmerzen",
+      "fr": "j'ai mal à la gorge depuis deux jours"
+     }
+    }
+   ]
   }
  ],
  "phrasePacks": [
@@ -7993,6 +8949,383 @@
       "bg": "Няма защо, миличък! Приятно прекарване в Хавана.",
       "de": "Gern geschehen, mein Lieber! Genießen Sie Havanna.",
       "fr": "De rien, mon chou ! Profitez bien de La Havane."
+     }
+    }
+   ]
+  },
+  {
+   "id": "es-d-panama",
+   "level": "A2",
+   "icon": "💊",
+   "title": {
+    "en": "At a pharmacy in Panama City",
+    "bg": "В аптека в Панама Сити",
+    "de": "In einer Apotheke in Panama-Stadt",
+    "fr": "Dans une pharmacie à Panama City"
+   },
+   "situation": {
+    "en": "It's hot and humid, you've had a sore throat since your flight, and you walk into a small pharmacy in Casco Viejo. Yariela, the pharmacist, smiles at you.",
+    "bg": "Горещо и влажно е, гърлото те боли от полета насам и влизаш в малка аптека в Каско Виехо. Фармацевтката Яриела ти се усмихва.",
+    "de": "Es ist heiß und schwül, seit dem Flug hast du Halsschmerzen, und du betrittst eine kleine Apotheke im Casco Viejo. Die Apothekerin Yariela lächelt dich an.",
+    "fr": "Il fait chaud et humide, tu as mal à la gorge depuis ton vol, et tu entres dans une petite pharmacie du Casco Viejo. Yariela, la pharmacienne, te sourit."
+   },
+   "speakers": {
+    "yariela": {
+     "name": "Yariela",
+     "accessory": "sombrero"
+    },
+    "you": {
+     "name": "Tú",
+     "accessory": "sombrero"
+    }
+   },
+   "lines": [
+    {
+     "speaker": "yariela",
+     "text": "¡Buenas! ¿En qué le puedo ayudar?",
+     "translations": {
+      "en": "Hello! How can I help you?",
+      "bg": "Добър ден! С какво мога да ви помогна?",
+      "de": "Hallo! Wie kann ich Ihnen helfen?",
+      "fr": "Bonjour ! Je peux vous aider ?"
+     }
+    },
+    {
+     "speaker": "you",
+     "text": "",
+     "translations": {},
+     "choices": [
+      {
+       "text": "Buenas. ¿Tiene algo para la garganta? Me duele mucho.",
+       "correct": true,
+       "translations": {
+        "en": "Hello. Do you have something for the throat? It really hurts.",
+        "bg": "Добър ден. Имате ли нещо за гърло? Много ме боли.",
+        "de": "Hallo. Haben Sie etwas für den Hals? Er tut sehr weh.",
+        "fr": "Bonjour. Vous avez quelque chose pour la gorge ? J'ai très mal."
+       }
+      },
+      {
+       "text": "Una mesa para dos, por favor.",
+       "correct": false,
+       "translations": {
+        "en": "A table for two, please.",
+        "bg": "Маса за двама, моля.",
+        "de": "Einen Tisch für zwei, bitte.",
+        "fr": "Une table pour deux, s'il vous plaît."
+       },
+       "feedback": {
+        "en": "That's for a restaurant! Here, tell her what hurts.",
+        "bg": "Това е за ресторант! Тук ѝ кажи какво те боли.",
+        "de": "Das ist fürs Restaurant! Hier sagst du, was dir wehtut.",
+        "fr": "Ça, c'est pour le restaurant ! Ici, dis-lui où tu as mal."
+       }
+      },
+      {
+       "text": "Me lo llevo.",
+       "correct": false,
+       "translations": {
+        "en": "I'll take it.",
+        "bg": "Ще го взема.",
+        "de": "Ich nehme es.",
+        "fr": "Je le prends."
+       },
+       "feedback": {
+        "en": "You haven't chosen anything yet! First explain your problem.",
+        "bg": "Още нищо не си избрал! Първо обясни какъв е проблемът.",
+        "de": "Du hast noch nichts ausgesucht! Erklär zuerst dein Problem.",
+        "fr": "Tu n'as encore rien choisi ! Explique d'abord ton problème."
+       }
+      }
+     ]
+    },
+    {
+     "speaker": "yariela",
+     "text": "¡Ay, pobre! ¿Desde cuándo le duele?",
+     "translations": {
+      "en": "Oh, you poor thing! Since when has it been hurting?",
+      "bg": "Ох, горкичкият! От кога ви боли?",
+      "de": "Oh je! Seit wann tut es weh?",
+      "fr": "Oh, le pauvre ! Depuis quand vous avez mal ?"
+     }
+    },
+    {
+     "speaker": "you",
+     "text": "",
+     "translations": {},
+     "choices": [
+      {
+       "text": "Desde hace dos días, desde el vuelo.",
+       "correct": true,
+       "translations": {
+        "en": "For two days, since the flight.",
+        "bg": "От два дни, от полета.",
+        "de": "Seit zwei Tagen, seit dem Flug.",
+        "fr": "Depuis deux jours, depuis le vol."
+       }
+      },
+      {
+       "text": "A las ocho y media.",
+       "correct": false,
+       "translations": {
+        "en": "At half past eight.",
+        "bg": "В осем и половина.",
+        "de": "Um halb neun.",
+        "fr": "À huit heures et demie."
+       },
+       "feedback": {
+        "en": "That's a time of day. She wants to know how long – use “desde hace…”.",
+        "bg": "Това е час. Тя иска да знае от колко време – кажи „desde hace…“.",
+        "de": "Das ist eine Uhrzeit. Sie will wissen, wie lange – sag „desde hace…“.",
+        "fr": "Ça, c'est une heure. Elle veut savoir depuis combien de temps – dis « desde hace… »."
+       }
+      },
+      {
+       "text": "Hasta luego.",
+       "correct": false,
+       "translations": {
+        "en": "See you later.",
+        "bg": "До после.",
+        "de": "Bis später.",
+        "fr": "À plus tard."
+       },
+       "feedback": {
+        "en": "Don't leave yet – you still need your medicine!",
+        "bg": "Не си тръгвай още – още ти трябва лекарство!",
+        "de": "Geh noch nicht – du brauchst doch noch deine Medizin!",
+        "fr": "Ne pars pas encore – il te faut encore ton médicament !"
+       }
+      }
+     ]
+    },
+    {
+     "speaker": "yariela",
+     "text": "¿Y tiene fiebre?",
+     "translations": {
+      "en": "And do you have a temperature?",
+      "bg": "А имате ли температура?",
+      "de": "Und haben Sie Fieber?",
+      "fr": "Et vous avez de la fièvre ?"
+     }
+    },
+    {
+     "speaker": "you",
+     "text": "",
+     "translations": {},
+     "choices": [
+      {
+       "text": "No, fiebre no, pero estoy un poco resfriado.",
+       "correct": true,
+       "translations": {
+        "en": "No, no temperature, but I have a bit of a cold.",
+        "bg": "Не, температура нямам, но съм малко настинал.",
+        "de": "Nein, kein Fieber, aber ich bin ein bisschen erkältet.",
+        "fr": "Non, pas de fièvre, mais je suis un peu enrhumé."
+       }
+      },
+      {
+       "text": "Tengo dos hermanos.",
+       "correct": false,
+       "translations": {
+        "en": "I have two brothers.",
+        "bg": "Имам двама братя.",
+        "de": "Ich habe zwei Brüder.",
+        "fr": "J'ai deux frères."
+       },
+       "feedback": {
+        "en": "Wrong kind of “tengo”! She's asking about fever.",
+        "bg": "Не това „tengo“! Тя пита за температура.",
+        "de": "Falsches „tengo“! Sie fragt nach Fieber.",
+        "fr": "Mauvais « tengo » ! Elle te demande si tu as de la fièvre."
+       }
+      },
+      {
+       "text": "Estoy trabajando.",
+       "correct": false,
+       "translations": {
+        "en": "I'm working.",
+        "bg": "Работя.",
+        "de": "Ich arbeite gerade.",
+        "fr": "Je suis en train de travailler."
+       },
+       "feedback": {
+        "en": "You're on holiday in Panama! Just answer: do you have a fever or not?",
+        "bg": "Ти си на почивка в Панама! Просто отговори: имаш ли температура или не?",
+        "de": "Du bist im Urlaub in Panama! Sag einfach: Fieber oder nicht?",
+        "fr": "Tu es en vacances au Panama ! Réponds juste : fièvre ou pas ?"
+       }
+      }
+     ]
+    },
+    {
+     "speaker": "yariela",
+     "text": "Mire, estas pastillas son muy buenas para la garganta. Una cada ocho horas. Si mañana tiene fiebre, vaya al médico.",
+     "translations": {
+      "en": "Look, these tablets are very good for the throat. One every eight hours. If you have a temperature tomorrow, go to the doctor.",
+      "bg": "Вижте, тези хапчета са много добри за гърло. По едно на всеки осем часа. Ако утре имате температура, отидете на лекар.",
+      "de": "Schauen Sie, diese Tabletten sind sehr gut für den Hals. Alle acht Stunden eine. Wenn Sie morgen Fieber haben, gehen Sie zum Arzt.",
+      "fr": "Regardez, ces comprimés sont très bien pour la gorge. Un toutes les huit heures. Si demain vous avez de la fièvre, allez chez le médecin."
+     }
+    },
+    {
+     "speaker": "you",
+     "text": "",
+     "translations": {},
+     "choices": [
+      {
+       "text": "Perfecto. ¿Necesito receta?",
+       "correct": true,
+       "translations": {
+        "en": "Perfect. Do I need a prescription?",
+        "bg": "Чудесно. Трябва ли ми рецепта?",
+        "de": "Perfekt. Brauche ich ein Rezept?",
+        "fr": "Parfait. Il me faut une ordonnance ?"
+       }
+      },
+      {
+       "text": "¿Qué me recomienda de postre?",
+       "correct": false,
+       "translations": {
+        "en": "What do you recommend for dessert?",
+        "bg": "Какво ми препоръчвате за десерт?",
+        "de": "Was empfehlen Sie zum Nachtisch?",
+        "fr": "Qu'est-ce que vous me conseillez comme dessert ?"
+       },
+       "feedback": {
+        "en": "Nice try, but this is a pharmacy, not a restaurant!",
+        "bg": "Добър опит, но това е аптека, не ресторант!",
+        "de": "Netter Versuch, aber das ist eine Apotheke, kein Restaurant!",
+        "fr": "Bien essayé, mais ici c'est une pharmacie, pas un restaurant !"
+       }
+      },
+      {
+       "text": "¿Cuál es la clave del wifi?",
+       "correct": false,
+       "translations": {
+        "en": "What's the wifi password?",
+        "bg": "Каква е паролата за wifi?",
+        "de": "Wie ist das WLAN-Passwort?",
+        "fr": "C'est quoi le code du wifi ?"
+       },
+       "feedback": {
+        "en": "Maybe later! First ask about the tablets – do you need a prescription?",
+        "bg": "Може би по-късно! Първо попитай за хапчетата – трябва ли рецепта?",
+        "de": "Vielleicht später! Frag erst nach den Tabletten – brauchst du ein Rezept?",
+        "fr": "Peut-être plus tard ! Demande d'abord pour les comprimés – faut-il une ordonnance ?"
+       }
+      }
+     ]
+    },
+    {
+     "speaker": "yariela",
+     "text": "No, no hace falta. Son seis dólares con cincuenta.",
+     "translations": {
+      "en": "No, no need. That's six dollars fifty.",
+      "bg": "Не, не е нужно. Шест долара и петдесет цента.",
+      "de": "Nein, nicht nötig. Das macht sechs Dollar fünfzig.",
+      "fr": "Non, pas besoin. Ça fait six dollars cinquante."
+     }
+    },
+    {
+     "speaker": "you",
+     "text": "",
+     "translations": {},
+     "choices": [
+      {
+       "text": "¿Puedo pagar con tarjeta?",
+       "correct": true,
+       "translations": {
+        "en": "Can I pay by card?",
+        "bg": "Мога ли да платя с карта?",
+        "de": "Kann ich mit Karte zahlen?",
+        "fr": "Je peux payer par carte ?"
+       }
+      },
+      {
+       "text": "¿Euros?",
+       "correct": false,
+       "translations": {
+        "en": "Euros?",
+        "bg": "Евро?",
+        "de": "Euro?",
+        "fr": "Des euros ?"
+       },
+       "feedback": {
+        "en": "Panama uses the US dollar – no euros here. Just ask how you can pay.",
+        "bg": "В Панама се плаща с щатски долари – тук няма евро. Просто попитай как можеш да платиш.",
+        "de": "In Panama zahlt man mit US-Dollar – keine Euro. Frag einfach, wie du zahlen kannst.",
+        "fr": "Au Panama, on paie en dollars américains – pas d'euros ici. Demande juste comment payer."
+       }
+      },
+      {
+       "text": "Son las seis y media.",
+       "correct": false,
+       "translations": {
+        "en": "It's half past six.",
+        "bg": "Шест и половина е.",
+        "de": "Es ist halb sieben.",
+        "fr": "Il est six heures et demie."
+       },
+       "feedback": {
+        "en": "That's the time, not the price! She already told you the price.",
+        "bg": "Това е часът, не цената! Тя вече ти каза колко струва.",
+        "de": "Das ist die Uhrzeit, nicht der Preis! Den Preis hat sie schon gesagt.",
+        "fr": "Ça, c'est l'heure, pas le prix ! Elle t'a déjà dit combien ça coûte."
+       }
+      }
+     ]
+    },
+    {
+     "speaker": "yariela",
+     "text": "¡Claro que sí! Listo. ¡Que se mejore! Y tome mucha agua, que aquí hace un calor…",
+     "translations": {
+      "en": "Of course! All done. Get well soon! And drink lots of water – it's so hot here…",
+      "bg": "Разбира се! Готово. Оздравявайте! И пийте много вода, че тук е една жега…",
+      "de": "Aber klar! Fertig. Gute Besserung! Und trinken Sie viel Wasser, hier ist es ja so heiß…",
+      "fr": "Bien sûr ! Voilà. Bon rétablissement ! Et buvez beaucoup d'eau, il fait une de ces chaleurs ici…"
+     }
+    },
+    {
+     "speaker": "you",
+     "text": "",
+     "translations": {},
+     "choices": [
+      {
+       "text": "¡Muchas gracias, muy amable!",
+       "correct": true,
+       "translations": {
+        "en": "Thank you very much, that's very kind!",
+        "bg": "Много благодаря, много мило!",
+        "de": "Vielen Dank, sehr freundlich!",
+        "fr": "Merci beaucoup, c'est très gentil !"
+       }
+      },
+      {
+       "text": "¿Qué xopá?",
+       "correct": false,
+       "translations": {
+        "en": "What's up?",
+        "bg": "Какво става?",
+        "de": "Was geht?",
+        "fr": "Quoi de neuf ?"
+       },
+       "feedback": {
+        "en": "Ha, very Panamanian! But that's a greeting between friends – here simply say thank you.",
+        "bg": "Ха, много панамско! Но това е поздрав между приятели – тук просто благодари.",
+        "de": "Ha, sehr panamaisch! Aber das ist ein Gruß unter Freunden – hier sag einfach danke.",
+        "fr": "Ha, très panaméen ! Mais c'est un salut entre amis – ici, dis simplement merci."
+       }
+      }
+     ]
+    },
+    {
+     "speaker": "yariela",
+     "text": "¡A la orden! Que disfrute Panamá.",
+     "translations": {
+      "en": "You're welcome! Enjoy Panama.",
+      "bg": "Няма защо! Приятно прекарване в Панама.",
+      "de": "Gern geschehen! Genießen Sie Panama.",
+      "fr": "À votre service ! Profitez bien du Panama."
      }
     }
    ]
@@ -9499,6 +10832,27 @@
    ],
    "cultureNote": "es-c-granada",
    "reading": "es-r-granada"
+  },
+  {
+   "id": "es-p-panama",
+   "section": "core",
+   "name": "Ciudad de Panamá",
+   "country": "Panama",
+   "lat": 8.9824,
+   "lng": -79.5199,
+   "unlockAfterLesson": "es-a2-03",
+   "description": {
+    "en": "Skyscrapers by the bay, the colonial Casco Viejo and giant ships in the Canal – Caribbean Spanish where “¿qué pasó?” becomes “¿qué xopá?”.",
+    "bg": "Небостъргачи край залива, колониалният Каско Виехо и огромни кораби в канала – карибски испански, в който „¿qué pasó?“ става „¿qué xopá?“.",
+    "de": "Wolkenkratzer an der Bucht, das koloniale Casco Viejo und riesige Schiffe im Kanal – karibisches Spanisch, in dem aus „¿qué pasó?“ „¿qué xopá?“ wird.",
+    "fr": "Des gratte-ciel au bord de la baie, le Casco Viejo colonial et des navires géants dans le canal – un espagnol des Caraïbes où « ¿qué pasó? » devient « ¿qué xopá? »."
+   },
+   "localItems": [
+    "es-que-xopa",
+    "es-chuleta",
+    "es-un-pelao"
+   ],
+   "cultureNote": "es-c-panama"
   }
  ]
 }

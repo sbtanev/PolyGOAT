@@ -1,5 +1,5 @@
 {
- "version": "1.6.0",
+ "version": "1.7.0",
  "language": {
   "code": "fr",
   "name": {
@@ -4224,6 +4224,541 @@
     "de": "Im Standardfranzösisch ist adieu ein feierliches „Lebewohl für immer“. In Nizza und der Provence (adiéu) ist es ein freundliches Hallo oder Tschüss.",
     "es": "En francés estándar adieu es un solemne «adiós para siempre». En Niza y Provenza (adiéu) es un «hola» o «adiós» amistoso."
    }
+  },
+  {
+   "id": "fr-jaime-bien",
+   "text": "j'aime bien…",
+   "kind": "phrase",
+   "translations": {
+    "en": "I like… / I quite like…",
+    "bg": "харесвам… / доста ми харесва…",
+    "de": "ich mag… / … gefällt mir",
+    "es": "me gusta…"
+   },
+   "translationStatus": {
+    "en": "auto",
+    "bg": "auto",
+    "de": "auto",
+    "es": "auto"
+   },
+   "notes": {
+    "en": "With people, “j'aime bien Paul” = I like Paul (as a friend). “J'aime Paul” = I love Paul!",
+    "bg": "За хора: „j'aime bien Paul“ = харесвам Пол (като приятел). „J'aime Paul“ = обичам Пол!",
+    "de": "Bei Personen: „j'aime bien Paul“ = ich mag Paul (freundschaftlich). „J'aime Paul“ = ich liebe Paul!",
+    "es": "Con personas: «j'aime bien Paul» = Paul me cae bien. «J'aime Paul» = ¡quiero a Paul (estoy enamorado)!"
+   }
+  },
+  {
+   "id": "fr-jadore",
+   "text": "j'adore…",
+   "kind": "phrase",
+   "translations": {
+    "en": "I love… / I really like…",
+    "bg": "обожавам…",
+    "de": "ich liebe… / ich finde … toll",
+    "es": "me encanta…"
+   },
+   "translationStatus": {
+    "en": "auto",
+    "bg": "auto",
+    "de": "auto",
+    "es": "auto"
+   },
+   "notes": {
+    "en": "Very common for things and activities: J'adore le fromage, j'adore voyager.",
+    "bg": "Много често за неща и занимания: J'adore le fromage (обожавам сирене), j'adore voyager (обожавам да пътувам).",
+    "de": "Sehr häufig für Dinge und Aktivitäten: J'adore le fromage, j'adore voyager.",
+    "es": "Muy frecuente para cosas y actividades: J'adore le fromage, j'adore voyager."
+   }
+  },
+  {
+   "id": "fr-je-deteste",
+   "text": "je déteste…",
+   "kind": "phrase",
+   "translations": {
+    "en": "I hate… / I can't stand…",
+    "bg": "мразя… / не понасям…",
+    "de": "ich hasse… / ich kann … nicht ausstehen",
+    "es": "odio… / no soporto…"
+   },
+   "translationStatus": {
+    "en": "auto",
+    "bg": "auto",
+    "de": "auto",
+    "es": "auto"
+   },
+   "notes": {
+    "en": "Softer: je n'aime pas trop… (I don't really like…). Very French: “bof, pas trop” – meh, not really.",
+    "bg": "По-меко: je n'aime pas trop… (не особено харесвам…). Много френско: „bof, pas trop“ – ами, не особено.",
+    "de": "Weicher: je n'aime pas trop… (ich mag … nicht so). Sehr französisch: „bof, pas trop“ – naja, nicht so.",
+    "es": "Más suave: je n'aime pas trop… (no me gusta mucho…). Muy francés: «bof, pas trop» – pse, no mucho."
+   }
+  },
+  {
+   "id": "fr-temps-libre",
+   "text": "qu'est-ce que tu fais pendant ton temps libre ?",
+   "kind": "sentence",
+   "translations": {
+    "en": "what do you do in your free time?",
+    "bg": "какво правиш в свободното си време?",
+    "de": "was machst du in deiner Freizeit?",
+    "es": "¿qué haces en tu tiempo libre?"
+   },
+   "translationStatus": {
+    "en": "auto",
+    "bg": "auto",
+    "de": "auto",
+    "es": "auto"
+   },
+   "notes": {
+    "en": "Formal: Qu'est-ce que vous faites pendant votre temps libre ? Casual: Tu fais quoi le soir, toi ?",
+    "bg": "Учтиво: Qu'est-ce que vous faites pendant votre temps libre ? Разговорно: Tu fais quoi le soir, toi ? (Ти какво правиш вечер?)",
+    "de": "Höflich: Qu'est-ce que vous faites pendant votre temps libre ? Locker: Tu fais quoi le soir, toi ?",
+    "es": "Formal: Qu'est-ce que vous faites pendant votre temps libre ? Coloquial: Tu fais quoi le soir, toi ?"
+   }
+  },
+  {
+   "id": "fr-faire-du-sport",
+   "text": "faire du sport",
+   "kind": "phrase",
+   "translations": {
+    "en": "to do sport, to exercise",
+    "bg": "спортувам",
+    "de": "Sport machen",
+    "es": "hacer deporte"
+   },
+   "translationStatus": {
+    "en": "auto",
+    "bg": "auto",
+    "de": "auto",
+    "es": "auto"
+   },
+   "notes": {
+    "en": "faire + du / de la for activities: faire du vélo (cycling), faire de la natation (swimming), faire du yoga.",
+    "bg": "faire + du / de la за занимания: faire du vélo (карам колело), faire de la natation (плувам), faire du yoga (правя йога).",
+    "de": "faire + du / de la für Aktivitäten: faire du vélo (Rad fahren), faire de la natation (schwimmen), faire du yoga.",
+    "es": "faire + du / de la para actividades: faire du vélo (montar en bici), faire de la natation (nadar), faire du yoga."
+   }
+  },
+  {
+   "id": "fr-jouer-au-foot",
+   "text": "jouer au foot",
+   "kind": "phrase",
+   "translations": {
+    "en": "to play football (soccer)",
+    "bg": "играя футбол",
+    "de": "Fußball spielen",
+    "es": "jugar al fútbol"
+   },
+   "translationStatus": {
+    "en": "auto",
+    "bg": "auto",
+    "de": "auto",
+    "es": "auto"
+   },
+   "slang": {
+    "fr-FR": "jouer au foot",
+    "fr-BE": "jouer au foot",
+    "fr-CH": "jouer au foot",
+    "fr-CA": "jouer au soccer (le football = American football)"
+   },
+   "notes": {
+    "en": "jouer à + game or sport: jouer au tennis, jouer aux cartes. But jouer de + instrument: jouer de la guitare.",
+    "bg": "jouer à + игра или спорт: jouer au tennis (тенис), jouer aux cartes (карти). Но jouer de + инструмент: jouer de la guitare (свиря на китара).",
+    "de": "jouer à + Spiel oder Sport: jouer au tennis, jouer aux cartes. Aber jouer de + Instrument: jouer de la guitare.",
+    "es": "jouer à + juego o deporte: jouer au tennis, jouer aux cartes. Pero jouer de + instrumento: jouer de la guitare (tocar la guitarra)."
+   }
+  },
+  {
+   "id": "fr-sortir-avec-des-amis",
+   "text": "sortir avec des amis",
+   "kind": "phrase",
+   "translations": {
+    "en": "to go out with friends",
+    "bg": "излизам с приятели",
+    "de": "mit Freunden ausgehen",
+    "es": "salir con amigos"
+   },
+   "translationStatus": {
+    "en": "auto",
+    "bg": "auto",
+    "de": "auto",
+    "es": "auto"
+   },
+   "notes": {
+    "en": "Careful: “sortir avec quelqu'un” (with one person) = to date someone!",
+    "bg": "Внимание: „sortir avec quelqu'un“ (с един човек) = да ходиш с някого (да имаш връзка)!",
+    "de": "Vorsicht: „sortir avec quelqu'un“ (mit einer Person) = mit jemandem zusammen sein!",
+    "es": "¡Ojo!: «sortir avec quelqu'un» (con una persona) = salir con alguien (ser pareja)."
+   }
+  },
+  {
+   "id": "fr-un-afterwork",
+   "text": "un afterwork",
+   "kind": "word",
+   "translations": {
+    "en": "after-work drinks (with colleagues)",
+    "bg": "афтъруърк – питие с колеги след работа",
+    "de": "ein Afterwork (Drinks mit Kollegen nach der Arbeit)",
+    "es": "unas copas después del trabajo (con compañeros)"
+   },
+   "translationStatus": {
+    "en": "auto",
+    "bg": "auto",
+    "de": "auto",
+    "es": "auto"
+   },
+   "pos": "noun",
+   "gender": "m",
+   "slang": {
+    "fr-FR": "un afterwork / un apéro",
+    "fr-BE": "un afterwork / un verre après le boulot",
+    "fr-CH": "un afterwork / un apéro",
+    "fr-CA": "un 5 à 7"
+   },
+   "notes": {
+    "en": "In Québec it's “un 5 à 7” (from 5 to 7 p.m.). In France an “apéro” with colleagues is just as common.",
+    "bg": "В Квебек се казва „un 5 à 7“ (от 5 до 7 вечерта). Във Франция „apéro“ с колегите е също толкова разпространено.",
+    "de": "In Québec sagt man „un 5 à 7“ (von 17 bis 19 Uhr). In Frankreich ist ein „apéro“ mit Kollegen genauso üblich.",
+    "es": "En Quebec se dice «un 5 à 7» (de 5 a 7 de la tarde). En Francia, un «apéro» con los compañeros es igual de habitual."
+   }
+  },
+  {
+   "id": "fr-moi-aussi",
+   "text": "moi aussi",
+   "kind": "phrase",
+   "translations": {
+    "en": "me too",
+    "bg": "и аз",
+    "de": "ich auch",
+    "es": "yo también"
+   },
+   "translationStatus": {
+    "en": "auto",
+    "bg": "auto",
+    "de": "auto",
+    "es": "auto"
+   }
+  },
+  {
+   "id": "fr-moi-non-plus",
+   "text": "moi non plus",
+   "kind": "phrase",
+   "translations": {
+    "en": "me neither",
+    "bg": "и аз не",
+    "de": "ich auch nicht",
+    "es": "yo tampoco"
+   },
+   "translationStatus": {
+    "en": "auto",
+    "bg": "auto",
+    "de": "auto",
+    "es": "auto"
+   },
+   "notes": {
+    "en": "Answer a negative sentence: Je n'aime pas le lundi. – Moi non plus ! (Not “moi aussi”.)",
+    "bg": "Отговор на отрицателно изречение: Je n'aime pas le lundi. (Не обичам понеделниците.) – Moi non plus ! (А не „moi aussi“.)",
+    "de": "Antwort auf einen verneinten Satz: Je n'aime pas le lundi. – Moi non plus ! (Nicht „moi aussi“.)",
+    "es": "Respuesta a una frase negativa: Je n'aime pas le lundi. – Moi non plus ! (No «moi aussi».)"
+   }
+  },
+  {
+   "id": "fr-tu-as-passe-un-bon-week-end",
+   "text": "tu as passé un bon week-end ?",
+   "kind": "sentence",
+   "translations": {
+    "en": "did you have a good weekend?",
+    "bg": "добре ли мина уикендът ти?",
+    "de": "hattest du ein schönes Wochenende?",
+    "es": "¿qué tal el fin de semana?"
+   },
+   "translationStatus": {
+    "en": "auto",
+    "bg": "auto",
+    "de": "auto",
+    "es": "auto"
+   },
+   "slang": {
+    "fr-FR": "t'as passé un bon week-end ?",
+    "fr-BE": "tu as passé un bon week-end ?",
+    "fr-CH": "tu as passé un bon week-end ?",
+    "fr-CA": "t'as passé une belle fin de semaine ?"
+   },
+   "notes": {
+    "en": "The Monday-morning question at the coffee machine. In Québec the weekend is “la fin de semaine”.",
+    "bg": "Въпросът в понеделник сутрин пред кафе машината. В Квебек уикендът е „la fin de semaine“.",
+    "de": "Die Montagmorgen-Frage am Kaffeeautomaten. In Québec heißt das Wochenende „la fin de semaine“.",
+    "es": "La pregunta del lunes por la mañana junto a la máquina de café. En Quebec, el fin de semana es «la fin de semaine»."
+   }
+  },
+  {
+   "id": "fr-hier",
+   "text": "hier",
+   "kind": "word",
+   "translations": {
+    "en": "yesterday",
+    "bg": "вчера",
+    "de": "gestern",
+    "es": "ayer"
+   },
+   "translationStatus": {
+    "en": "auto",
+    "bg": "auto",
+    "de": "auto",
+    "es": "auto"
+   }
+  },
+  {
+   "id": "fr-hier-soir",
+   "text": "hier soir",
+   "kind": "phrase",
+   "translations": {
+    "en": "last night, yesterday evening",
+    "bg": "снощи, вчера вечерта",
+    "de": "gestern Abend",
+    "es": "anoche, ayer por la noche"
+   },
+   "translationStatus": {
+    "en": "auto",
+    "bg": "auto",
+    "de": "auto",
+    "es": "auto"
+   }
+  },
+  {
+   "id": "fr-samedi-dernier",
+   "text": "samedi dernier",
+   "kind": "phrase",
+   "translations": {
+    "en": "last Saturday",
+    "bg": "миналата събота",
+    "de": "letzten Samstag",
+    "es": "el sábado pasado"
+   },
+   "translationStatus": {
+    "en": "auto",
+    "bg": "auto",
+    "de": "auto",
+    "es": "auto"
+   },
+   "notes": {
+    "en": "No article: samedi dernier, la semaine dernière, le mois dernier (last month).",
+    "bg": "Без член: samedi dernier, la semaine dernière (миналата седмица), le mois dernier (миналия месец).",
+    "de": "Ohne Präposition: samedi dernier, la semaine dernière, le mois dernier (letzten Monat).",
+    "es": "Sin artículo delante del día: samedi dernier, la semaine dernière, le mois dernier (el mes pasado)."
+   }
+  },
+  {
+   "id": "fr-je-suis-alle",
+   "text": "je suis allé(e) à…",
+   "kind": "sentence",
+   "translations": {
+    "en": "I went to…",
+    "bg": "отидох в… / ходих до…",
+    "de": "ich bin nach … gefahren / gegangen",
+    "es": "fui a…"
+   },
+   "translationStatus": {
+    "en": "auto",
+    "bg": "auto",
+    "de": "auto",
+    "es": "auto"
+   },
+   "notes": {
+    "en": "aller takes être in the past – and agrees: il est allé, elle est allée, ils sont allés.",
+    "bg": "aller се спряга с être в минало време и се съгласува: il est allé, elle est allée, ils sont allés.",
+    "de": "aller bildet die Vergangenheit mit être – und wird angeglichen: il est allé, elle est allée, ils sont allés.",
+    "es": "aller forma el pasado con être y concuerda: il est allé, elle est allée, ils sont allés."
+   }
+  },
+  {
+   "id": "fr-jai-vu-un-film",
+   "text": "j'ai vu un film",
+   "kind": "sentence",
+   "translations": {
+    "en": "I watched / saw a film",
+    "bg": "гледах филм",
+    "de": "ich habe einen Film gesehen",
+    "es": "vi una película"
+   },
+   "translationStatus": {
+    "en": "auto",
+    "bg": "auto",
+    "de": "auto",
+    "es": "auto"
+   }
+  },
+  {
+   "id": "fr-on-a-mange-au-resto",
+   "text": "on a mangé au resto",
+   "kind": "sentence",
+   "translations": {
+    "en": "we ate out (at a restaurant)",
+    "bg": "ядохме навън (на ресторант)",
+    "de": "wir haben im Restaurant gegessen",
+    "es": "comimos fuera (en un restaurante)"
+   },
+   "translationStatus": {
+    "en": "auto",
+    "bg": "auto",
+    "de": "auto",
+    "es": "auto"
+   },
+   "notes": {
+    "en": "“Le resto” is everyday French for le restaurant. “On” = we in conversation.",
+    "bg": "„Le resto“ е разговорното le restaurant. „On“ = ние в разговорна реч.",
+    "de": "„Le resto“ ist umgangssprachlich für le restaurant. „On“ = wir im Gespräch.",
+    "es": "«Le resto» es la forma coloquial de le restaurant. «On» = nosotros en la conversación."
+   }
+  },
+  {
+   "id": "fr-je-nai-rien-fait",
+   "text": "je n'ai rien fait de spécial",
+   "kind": "sentence",
+   "translations": {
+    "en": "I didn't do anything special",
+    "bg": "не направих нищо особено",
+    "de": "ich habe nichts Besonderes gemacht",
+    "es": "no hice nada especial"
+   },
+   "translationStatus": {
+    "en": "auto",
+    "bg": "auto",
+    "de": "auto",
+    "es": "auto"
+   },
+   "notes": {
+    "en": "The negation wraps the helper verb: je **n'ai rien** fait, je **n'ai pas** vu. In speech: j'ai rien fait.",
+    "bg": "Отрицанието обгражда спомагателния глагол: je **n'ai rien** fait, je **n'ai pas** vu. В разговор: j'ai rien fait.",
+    "de": "Die Verneinung umschließt das Hilfsverb: je **n'ai rien** fait, je **n'ai pas** vu. Gesprochen: j'ai rien fait.",
+    "es": "La negación rodea el verbo auxiliar: je **n'ai rien** fait, je **n'ai pas** vu. Hablando: j'ai rien fait."
+   }
+  },
+  {
+   "id": "fr-cetait-super",
+   "text": "c'était super !",
+   "kind": "sentence",
+   "translations": {
+    "en": "it was great!",
+    "bg": "беше супер!",
+    "de": "es war super!",
+    "es": "¡estuvo genial!"
+   },
+   "translationStatus": {
+    "en": "auto",
+    "bg": "auto",
+    "de": "auto",
+    "es": "auto"
+   },
+   "slang": {
+    "fr-FR": "c'était super / c'était top !",
+    "fr-BE": "c'était chouette !",
+    "fr-CH": "c'était top / c'était génial !",
+    "fr-CA": "c'était le fun !"
+   },
+   "notes": {
+    "en": "“C'était” (it was) is a ready-made chunk for describing how something went: c'était nul (rubbish), c'était sympa (nice).",
+    "bg": "„C'était“ (беше) е готов израз за това как е минало нещо: c'était nul (беше пълен провал), c'était sympa (беше приятно).",
+    "de": "„C'était“ (es war) ist ein fertiger Baustein, um zu sagen, wie etwas war: c'était nul (mies), c'était sympa (nett).",
+    "es": "«C'était» (era / estuvo) es una fórmula hecha para contar cómo fue algo: c'était nul (fatal), c'était sympa (agradable)."
+   }
+  },
+  {
+   "id": "fr-jai-eu-une-semaine-chargee",
+   "text": "j'ai eu une semaine chargée",
+   "kind": "sentence",
+   "translations": {
+    "en": "I've had a busy week",
+    "bg": "имах натоварена седмица",
+    "de": "ich hatte eine volle Woche",
+    "es": "he tenido una semana muy cargada"
+   },
+   "translationStatus": {
+    "en": "auto",
+    "bg": "auto",
+    "de": "auto",
+    "es": "auto"
+   },
+   "notes": {
+    "en": "Useful at work. The past participle of avoir is “eu” (pronounced like “u”). Also: j'ai eu beaucoup de réunions.",
+    "bg": "Полезно в работата. Миналото причастие на avoir е „eu“ (произнася се „ю“). Още: j'ai eu beaucoup de réunions (имах много срещи).",
+    "de": "Nützlich im Job. Das Partizip von avoir ist „eu“ (gesprochen wie „ü“). Auch: j'ai eu beaucoup de réunions.",
+    "es": "Útil en el trabajo. El participio de avoir es «eu» (suena como una «u» francesa). También: j'ai eu beaucoup de réunions."
+   }
+  },
+  {
+   "id": "fr-une-chocolatine",
+   "text": "une chocolatine",
+   "kind": "word",
+   "translations": {
+    "en": "a pain au chocolat (south-west France)",
+    "bg": "кроасан с шоколад – „pain au chocolat“ (Югозападна Франция)",
+    "de": "ein Pain au chocolat (Südwestfrankreich)",
+    "es": "un pain au chocolat, napolitana de chocolate (suroeste de Francia)"
+   },
+   "translationStatus": {
+    "en": "auto",
+    "bg": "auto",
+    "de": "auto",
+    "es": "auto"
+   },
+   "pos": "noun",
+   "gender": "f",
+   "notes": {
+    "en": "The great French debate: Paris says “pain au chocolat”, Bordeaux and Toulouse say “chocolatine”. Pick a side carefully!",
+    "bg": "Големият френски спор: в Париж казват „pain au chocolat“, в Бордо и Тулуза – „chocolatine“. Избирай страна внимателно!",
+    "de": "Die große französische Debatte: Paris sagt „pain au chocolat“, Bordeaux und Toulouse „chocolatine“. Wähle deine Seite mit Bedacht!",
+    "es": "El gran debate francés: en París dicen «pain au chocolat», en Burdeos y Toulouse «chocolatine». ¡Elige bando con cuidado!"
+   }
+  },
+  {
+   "id": "fr-gave",
+   "text": "gavé",
+   "kind": "word",
+   "translations": {
+    "en": "really, very (Bordeaux slang)",
+    "bg": "много, адски (жаргон в Бордо)",
+    "de": "voll, total (Slang in Bordeaux)",
+    "es": "muy, súper (jerga de Burdeos)"
+   },
+   "translationStatus": {
+    "en": "auto",
+    "bg": "auto",
+    "de": "auto",
+    "es": "auto"
+   },
+   "notes": {
+    "en": "Used before adjectives: c'est gavé bien (it's really good), il fait gavé chaud. In standard French gavé means “stuffed full”.",
+    "bg": "Поставя се пред прилагателни: c'est gavé bien (адски добре е), il fait gavé chaud (адски горещо е). В стандартния френски gavé значи „натъпкан“.",
+    "de": "Vor Adjektiven: c'est gavé bien (voll gut), il fait gavé chaud. Im Standardfranzösisch heißt gavé „vollgestopft“.",
+    "es": "Se pone delante de adjetivos: c'est gavé bien (está súper bien), il fait gavé chaud. En francés estándar, gavé significa «atiborrado»."
+   }
+  },
+  {
+   "id": "fr-une-poche",
+   "text": "une poche",
+   "kind": "word",
+   "translations": {
+    "en": "a (plastic) bag – in south-west France",
+    "bg": "найлонова торбичка (Югозападна Франция)",
+    "de": "eine (Plastik-)Tüte – in Südwestfrankreich",
+    "es": "una bolsa (de plástico) – en el suroeste de Francia"
+   },
+   "translationStatus": {
+    "en": "auto",
+    "bg": "auto",
+    "de": "auto",
+    "es": "auto"
+   },
+   "pos": "noun",
+   "gender": "f",
+   "notes": {
+    "en": "At the checkout in Bordeaux: “Vous voulez une poche ?” Elsewhere in France une poche is a pocket, and the bag is un sac.",
+    "bg": "На касата в Бордо: „Vous voulez une poche ?“ (Искате ли торбичка?) Другаде във Франция une poche е джоб, а торбичката е un sac.",
+    "de": "An der Kasse in Bordeaux: „Vous voulez une poche ?“ Sonst ist une poche in Frankreich eine Hosentasche, die Tüte heißt un sac.",
+    "es": "En la caja en Burdeos: «Vous voulez une poche ?» En el resto de Francia, une poche es un bolsillo y la bolsa es un sac."
+   }
   }
  ],
  "grammarNotes": [
@@ -4466,6 +5001,38 @@
     "de": "**chez** + Person = bei / zu jemandem (nach Hause):\n\n- **chez moi** · **chez toi** · **chez nous** · **chez Paul** · **chez le médecin** (beim Arzt)\n- Viens dîner **chez moi** samedi ! = Komm am Samstag zu mir zum Abendessen!\n\n**dans** + Raum = in: **dans** la cuisine, **dans** ma chambre.\n\n**il y a** = es gibt: **Il y a** deux chambres et un balcon. Verneint: Il n'y a **pas de** balcon.\n\nWo genau: **à côté de** (neben) · **en face de** (gegenüber) · **en haut** (oben) · **en bas** (unten). de + le → **du**: à côté **du** salon.\n\nStockwerke: **le rez-de-chaussée** (Erdgeschoss) · **au premier étage** (im ersten Stock) · **au troisième étage**.",
     "es": "**chez** + persona = en / a casa de alguien:\n\n- **chez moi** (en mi casa) · **chez toi** · **chez nous** · **chez Paul** · **chez le médecin** (en el médico)\n- Viens dîner **chez moi** samedi ! = ¡Ven a cenar a mi casa el sábado!\n\n**dans** + habitación = en: **dans** la cuisine, **dans** ma chambre.\n\n**il y a** = hay: **Il y a** deux chambres et un balcon. Negación: Il n'y a **pas de** balcon.\n\nDónde exactamente: **à côté de** (al lado de) · **en face de** (enfrente de) · **en haut** (arriba) · **en bas** (abajo). de + le → **du**: à côté **du** salon.\n\nPisos: **le rez-de-chaussée** (planta baja) · **au premier étage** (en el primer piso) · **au troisième étage**."
    }
+  },
+  {
+   "id": "fr-g-aimer",
+   "level": "A1",
+   "title": {
+    "en": "J'adore le cinéma – likes, dislikes and hobbies",
+    "bg": "J'adore le cinéma – какво харесваш и хобита",
+    "de": "J'adore le cinéma – Vorlieben, Abneigungen und Hobbys",
+    "es": "J'adore le cinéma – gustos y aficiones"
+   },
+   "body": {
+    "en": "After **aimer**, **adorer**, **détester** and **préférer**, use **le / la / les** – you're talking about things in general:\n\n- J'adore **le** cinéma. Je déteste **la** pluie. J'aime bien **les** séries.\n\nCompare with the partitive when you eat or buy some: Je mange **du** fromage, but J'adore **le** fromage.\n\nOr add a verb in the infinitive: J'aime **lire**. Je déteste **courir**.\n\nScale: j'adore > j'aime (beaucoup) > j'aime bien > je n'aime pas trop > je n'aime pas > je déteste.\n\nHobbies:\n\n- **faire du / de la / de l'** + activity: faire **du** sport, faire **de la** natation, faire **de l'**escalade\n- **jouer au / à la / aux** + game or sport: jouer **au** foot, jouer **aux** cartes\n- **jouer du / de la** + instrument: jouer **de la** guitare, jouer **du** piano\n\nAgree or disagree: Moi aussi (me too) · Moi non plus (me neither, after a negative) · Pas moi ! (not me!)",
+    "bg": "След **aimer** (харесвам, обичам), **adorer** (обожавам), **détester** (мразя) и **préférer** (предпочитам) се използва **le / la / les** – говориш за нещата по принцип:\n\n- J'adore **le** cinéma. (Обожавам киното.) Je déteste **la** pluie. (Мразя дъжда.) J'aime bien **les** séries. (Харесвам сериали.)\n\nСравни с частичния член, когато ядеш или купуваш малко от нещо: Je mange **du** fromage (ям сирене), но J'adore **le** fromage (обожавам сирене).\n\nМоже да добавиш и глагол в инфинитив: J'aime **lire**. (Обичам да чета.) Je déteste **courir**. (Мразя да тичам.)\n\nСкала: j'adore > j'aime (beaucoup) > j'aime bien > je n'aime pas trop > je n'aime pas > je déteste.\n\nХобита:\n\n- **faire du / de la / de l'** + занимание: faire **du** sport (спортувам), faire **de la** natation (плувам), faire **de l'**escalade (катеря се)\n- **jouer au / à la / aux** + игра или спорт: jouer **au** foot (играя футбол), jouer **aux** cartes (играя карти)\n- **jouer du / de la** + инструмент: jouer **de la** guitare (свиря на китара), jouer **du** piano (свиря на пиано)\n\nСъгласие и несъгласие: Moi aussi (и аз) · Moi non plus (и аз не – след отрицание) · Pas moi ! (аз не!)",
+    "de": "Nach **aimer**, **adorer**, **détester** und **préférer** steht **le / la / les** – du sprichst ganz allgemein über etwas:\n\n- J'adore **le** cinéma. Je déteste **la** pluie. J'aime bien **les** séries.\n\nVergleich mit dem Teilungsartikel beim Essen oder Kaufen: Je mange **du** fromage, aber J'adore **le** fromage.\n\nOder ein Verb im Infinitiv: J'aime **lire**. Je déteste **courir**.\n\nSkala: j'adore > j'aime (beaucoup) > j'aime bien > je n'aime pas trop > je n'aime pas > je déteste.\n\nHobbys:\n\n- **faire du / de la / de l'** + Aktivität: faire **du** sport, faire **de la** natation, faire **de l'**escalade (klettern)\n- **jouer au / à la / aux** + Spiel oder Sport: jouer **au** foot, jouer **aux** cartes\n- **jouer du / de la** + Instrument: jouer **de la** guitare, jouer **du** piano\n\nZustimmen oder nicht: Moi aussi (ich auch) · Moi non plus (ich auch nicht, nach einer Verneinung) · Pas moi ! (ich nicht!)",
+    "es": "Después de **aimer**, **adorer**, **détester** y **préférer** se usa **le / la / les**: hablas de las cosas en general.\n\n- J'adore **le** cinéma. Je déteste **la** pluie. J'aime bien **les** séries.\n\nCompara con el partitivo cuando comes o compras algo: Je mange **du** fromage, pero J'adore **le** fromage.\n\nO añade un verbo en infinitivo: J'aime **lire**. Je déteste **courir**.\n\nEscala: j'adore > j'aime (beaucoup) > j'aime bien > je n'aime pas trop > je n'aime pas > je déteste.\n\nAficiones:\n\n- **faire du / de la / de l'** + actividad: faire **du** sport, faire **de la** natation, faire **de l'**escalade (escalada)\n- **jouer au / à la / aux** + juego o deporte: jouer **au** foot, jouer **aux** cartes\n- **jouer du / de la** + instrumento: jouer **de la** guitare, jouer **du** piano\n\nEstar de acuerdo o no: Moi aussi (yo también) · Moi non plus (yo tampoco, tras una negación) · Pas moi ! (¡yo no!)"
+   }
+  },
+  {
+   "id": "fr-g-passe-compose",
+   "level": "A2",
+   "title": {
+    "en": "The passé composé – what you did",
+    "bg": "Passé composé – какво направи",
+    "de": "Das Passé composé – was du gemacht hast",
+    "es": "El passé composé – lo que hiciste"
+   },
+   "body": {
+    "en": "To talk about something finished in the past, spoken French uses the **passé composé**: **avoir** (present) + **past participle**.\n\n- -er verbs → **-é**: manger → j'ai mang**é**, regarder → j'ai regard**é**\n- -ir verbs → **-i**: finir → j'ai fin**i**\n- common irregulars: faire → **fait**, voir → **vu**, avoir → **eu**, prendre → **pris**, boire → **bu**, lire → **lu**\n\nj'ai mangé · tu as mangé · il / elle / on a mangé · nous avons mangé · vous avez mangé · ils ont mangé\n\nAbout 15 verbs of movement and change use **être** instead, and the participle agrees like an adjective: **aller, venir, partir, arriver, rentrer, sortir, rester, naître, mourir…** + all reflexive verbs.\n\n- Je **suis** allé (man) / je **suis** allé**e** (woman), nous **sommes** parti**s**, elle s'**est** levé**e** tôt.\n\nNegation goes around the helper verb: je **n'ai pas** vu le film, je **ne suis pas** sorti.\n\nTo say how it was, use **c'était**: c'était super, c'était nul.",
+    "bg": "За приключено действие в миналото говоримият френски използва **passé composé**: **avoir** (в сегашно време) + **минало причастие**.\n\n- глаголи на -er → **-é**: manger → j'ai mang**é** (ядох), regarder → j'ai regard**é** (гледах)\n- глаголи на -ir → **-i**: finir → j'ai fin**i** (свърших)\n- чести неправилни: faire → **fait**, voir → **vu**, avoir → **eu**, prendre → **pris**, boire → **bu**, lire → **lu**\n\nj'ai mangé · tu as mangé · il / elle / on a mangé · nous avons mangé · vous avez mangé · ils ont mangé\n\nОколо 15 глагола за движение и промяна използват **être** и причастието се съгласува като прилагателно: **aller, venir, partir, arriver, rentrer, sortir, rester, naître, mourir…** + всички възвратни глаголи.\n\n- Je **suis** allé (мъж) / je **suis** allé**e** (жена), nous **sommes** parti**s** (тръгнахме), elle s'**est** levé**e** tôt (тя стана рано).\n\nОтрицанието обгражда спомагателния глагол: je **n'ai pas** vu le film (не гледах филма), je **ne suis pas** sorti (не излязох).\n\nЗа да кажеш как е било, използвай **c'était**: c'était super (беше супер), c'était nul (беше скучно / зле).",
+    "de": "Für Abgeschlossenes in der Vergangenheit nimmt das gesprochene Französisch das **Passé composé**: **avoir** (Präsens) + **Partizip** – fast wie das deutsche Perfekt.\n\n- Verben auf -er → **-é**: manger → j'ai mang**é**, regarder → j'ai regard**é**\n- Verben auf -ir → **-i**: finir → j'ai fin**i**\n- häufige unregelmäßige: faire → **fait**, voir → **vu**, avoir → **eu**, prendre → **pris**, boire → **bu**, lire → **lu**\n\nj'ai mangé · tu as mangé · il / elle / on a mangé · nous avons mangé · vous avez mangé · ils ont mangé\n\nEtwa 15 Verben der Bewegung und Veränderung nehmen **être** – wie im Deutschen „ich bin gegangen“ – und das Partizip wird angeglichen: **aller, venir, partir, arriver, rentrer, sortir, rester, naître, mourir…** + alle reflexiven Verben.\n\n- Je **suis** allé (Mann) / je **suis** allé**e** (Frau), nous **sommes** parti**s**, elle s'**est** levé**e** tôt.\n\nDie Verneinung umschließt das Hilfsverb: je **n'ai pas** vu le film, je **ne suis pas** sorti.\n\nWie es war, sagst du mit **c'était**: c'était super, c'était nul.",
+    "es": "Para algo terminado en el pasado, el francés hablado usa el **passé composé**: **avoir** (en presente) + **participio**, como el pretérito perfecto español (he comido), pero se usa también para ayer o el sábado pasado.\n\n- verbos en -er → **-é**: manger → j'ai mang**é**, regarder → j'ai regard**é**\n- verbos en -ir → **-i**: finir → j'ai fin**i**\n- irregulares frecuentes: faire → **fait**, voir → **vu**, avoir → **eu**, prendre → **pris**, boire → **bu**, lire → **lu**\n\nj'ai mangé · tu as mangé · il / elle / on a mangé · nous avons mangé · vous avez mangé · ils ont mangé\n\nUnos 15 verbos de movimiento y cambio usan **être**, y el participio concuerda como un adjetivo: **aller, venir, partir, arriver, rentrer, sortir, rester, naître, mourir…** + todos los verbos pronominales.\n\n- Je **suis** allé (hombre) / je **suis** allé**e** (mujer), nous **sommes** parti**s**, elle s'**est** levé**e** tôt.\n\nLa negación rodea el auxiliar: je **n'ai pas** vu le film, je **ne suis pas** sorti.\n\nPara decir cómo fue, usa **c'était**: c'était super, c'était nul."
+   }
   }
  ],
  "cultureNotes": [
@@ -4572,6 +5139,21 @@
     "bg": "Ница става част от Франция чак през 1860 г. – дотогава принадлежи на Кралство Сардиния, затова старият град изглежда италиански, а местният език, нисар, звучи близко до италианския. Всяка сутрин без понеделник Кур Салея се изпълва със сергии с плодове, зеленчуци и цветя; в понеделник там има антикварен пазар. Местните ядат сока направо от горещата тава с много черен пипер и носят пан баня на плажа. Вечер всички се разхождат по Promenade des Anglais – седемкилометровата крайбрежна алея, кръстена на англичаните, които зимували тук през XIX век.",
     "de": "Nizza wurde erst 1860 französisch – vorher gehörte es zum Königreich Sardinien. Deshalb sieht die Altstadt italienisch aus, und die Lokalsprache Nissart klingt nah am Italienischen. Jeden Morgen außer montags füllt sich der Cours Saleya mit Ständen voller Obst, Gemüse und Blumen; montags ist dort Antiquitätenmarkt. Die Einheimischen essen Socca direkt aus der heißen Pfanne mit viel schwarzem Pfeffer und nehmen ein Pan bagnat mit an den Strand. Abends flaniert man über die Promenade des Anglais, die sieben Kilometer lange Uferpromenade, benannt nach den Engländern, die hier im 19. Jahrhundert überwinterten.",
     "es": "Niza no fue francesa hasta 1860: antes pertenecía al Reino de Cerdeña, por eso el casco antiguo parece italiano y la lengua local, el nizardo, suena cercana al italiano. Cada mañana, salvo los lunes, el Cours Saleya se llena de puestos de fruta, verdura y flores; los lunes se convierte en un mercado de antigüedades. Los nizardos comen la socca directamente de la bandeja caliente con mucha pimienta negra y se llevan un pan bagnat a la playa. Por la tarde, todo el mundo pasea por la Promenade des Anglais, el paseo marítimo de siete kilómetros que debe su nombre a los ingleses que pasaban aquí el invierno en el siglo XIX."
+   }
+  },
+  {
+   "id": "fr-c-bordeaux",
+   "title": {
+    "en": "Bordeaux – wine, the water mirror and the chocolatine war",
+    "bg": "Бордо – вино, водното огледало и войната за шоколадовия кроасан",
+    "de": "Bordeaux – Wein, der Wasserspiegel und der Chocolatine-Krieg",
+    "es": "Burdeos – vino, el espejo de agua y la guerra de la chocolatine"
+   },
+   "body": {
+    "en": "Bordeaux sits on a bend of the Garonne river, its long golden stone façades lining the quays. In front of the Place de la Bourse, the Miroir d'eau – a huge, very shallow water mirror – reflects the buildings, and on hot days children run through its mist. The city is surrounded by vineyards, and many locals are happy to explain the difference between the wines of the Médoc and Saint-Émilion. For dessert, try a canelé, a small cake with a caramelised crust and a soft vanilla-and-rum centre. Locals call a pain au chocolat “une chocolatine” and a plastic bag “une poche” – and if something is really good, it's “gavé bien”. At the weekend, many go to the Arcachon basin to eat oysters and climb the Dune du Pilat, the highest sand dune in Europe.",
+    "bg": "Бордо е разположен на завой на река Гарона, а дългите му фасади от златист камък се редят покрай кейовете. Пред площад „Бурс“ Водното огледало (Miroir d'eau) – огромна, съвсем плитка водна повърхност – отразява сградите, а в горещи дни децата тичат през мъглата му. Градът е заобиколен от лозя и мнозина местни с удоволствие ще ти обяснят разликата между вината от Медок и Сент Емилион. За десерт опитай канеле – малко кексче с карамелизирана коричка и мек център с ванилия и ром. Местните наричат кроасана с шоколад „une chocolatine“, а найлоновата торбичка – „une poche“; а ако нещо е много хубаво, то е „gavé bien“. През уикенда мнозина отиват до залива Аркашон да ядат стриди и да се изкачат на дюната Пила – най-високата пясъчна дюна в Европа.",
+    "de": "Bordeaux liegt an einer Biegung der Garonne, lange Fassaden aus goldenem Stein säumen die Kais. Vor der Place de la Bourse spiegelt der Miroir d'eau – eine riesige, ganz flache Wasserfläche – die Gebäude, und an heißen Tagen laufen Kinder durch seinen Nebel. Rund um die Stadt liegen Weinberge, und viele Einheimische erklären dir gern den Unterschied zwischen den Weinen aus dem Médoc und aus Saint-Émilion. Zum Nachtisch probierst du ein Canelé, ein kleines Küchlein mit karamellisierter Kruste und weichem Kern mit Vanille und Rum. Ein Pain au chocolat heißt hier „une chocolatine“, eine Plastiktüte „une poche“ – und was richtig gut ist, ist „gavé bien“. Am Wochenende fahren viele ans Becken von Arcachon, essen Austern und steigen auf die Dune du Pilat, die höchste Sanddüne Europas.",
+    "es": "Burdeos se extiende en una curva del río Garona, con largas fachadas de piedra dorada a lo largo de los muelles. Frente a la Place de la Bourse, el Miroir d'eau – un enorme espejo de agua muy poco profundo – refleja los edificios, y en los días de calor los niños corren entre su bruma. La ciudad está rodeada de viñedos, y muchos vecinos te explicarán encantados la diferencia entre los vinos del Médoc y los de Saint-Émilion. De postre, prueba un canelé, un pastelito con costra caramelizada y el interior tierno de vainilla y ron. Aquí al pain au chocolat lo llaman «une chocolatine» y a la bolsa de plástico «une poche»; y si algo está muy bueno, está «gavé bien». El fin de semana, muchos van a la bahía de Arcachon a comer ostras y a subir la Duna de Pilat, la duna de arena más alta de Europa."
    }
   }
  ],
@@ -7040,6 +7622,373 @@
      }
     }
    ]
+  },
+  {
+   "id": "fr-a1-18",
+   "level": "A1",
+   "section": "core",
+   "title": {
+    "en": "J'adore ça ! – Free time and hobbies",
+    "bg": "J'adore ça ! – Свободно време и хобита",
+    "de": "J'adore ça ! – Freizeit und Hobbys",
+    "es": "J'adore ça ! – Tiempo libre y aficiones"
+   },
+   "description": {
+    "en": "Say what you love and hate, talk about sport and going out, and chat with colleagues at an afterwork",
+    "bg": "Кажи какво обожаваш и какво мразиш, говори за спорт и излизания и си побъбри с колеги на афтъруърк",
+    "de": "Sagen, was du liebst und hasst, über Sport und Ausgehen reden und mit Kollegen beim Afterwork plaudern",
+    "es": "Decir lo que te encanta y lo que odias, hablar de deporte y de salir, y charlar con compañeros en un afterwork"
+   },
+   "items": [
+    "fr-jaime-bien",
+    "fr-jadore",
+    "fr-je-deteste",
+    "fr-temps-libre",
+    "fr-faire-du-sport",
+    "fr-jouer-au-foot",
+    "fr-sortir-avec-des-amis",
+    "fr-un-afterwork",
+    "fr-moi-aussi",
+    "fr-moi-non-plus"
+   ],
+   "grammar": [
+    "fr-g-aimer"
+   ],
+   "exercises": [
+    {
+     "type": "fill_blank",
+     "prompt": "J'adore ___ cinéma, j'y vais tous les week-ends.",
+     "answer": "le",
+     "options": [
+      "le",
+      "du",
+      "au"
+     ],
+     "itemId": "fr-jadore",
+     "explanation": {
+      "en": "After adorer / aimer / détester: le, la, les (in general).",
+      "bg": "След adorer / aimer / détester: le, la, les (по принцип).",
+      "de": "Nach adorer / aimer / détester: le, la, les (allgemein).",
+      "es": "Después de adorer / aimer / détester: le, la, les (en general)."
+     }
+    },
+    {
+     "type": "fill_blank",
+     "prompt": "Le mardi soir, je fais ___ yoga.",
+     "answer": "du",
+     "options": [
+      "du",
+      "le",
+      "au"
+     ],
+     "itemId": "fr-faire-du-sport",
+     "explanation": {
+      "en": "faire + du / de la + activity.",
+      "bg": "faire + du / de la + занимание.",
+      "de": "faire + du / de la + Aktivität.",
+      "es": "faire + du / de la + actividad."
+     }
+    },
+    {
+     "type": "fill_blank",
+     "prompt": "Le samedi, je joue ___ tennis avec mon frère.",
+     "answer": "au",
+     "options": [
+      "au",
+      "du",
+      "le"
+     ],
+     "itemId": "fr-jouer-au-foot",
+     "explanation": {
+      "en": "jouer à + sport: à + le → au.",
+      "bg": "jouer à + спорт: à + le → au.",
+      "de": "jouer à + Sport: à + le → au.",
+      "es": "jouer à + deporte: à + le → au."
+     }
+    },
+    {
+     "type": "choose",
+     "prompt": {
+      "en": "A colleague says: “Je n'aime pas les réunions le lundi matin.” You agree. What do you answer?",
+      "bg": "Колега казва: „Je n'aime pas les réunions le lundi matin.“ Ти си съгласен. Какво отговаряш?",
+      "de": "Eine Kollegin sagt: „Je n'aime pas les réunions le lundi matin.“ Du stimmst zu. Was antwortest du?",
+      "es": "Un compañero dice: «Je n'aime pas les réunions le lundi matin.» Estás de acuerdo. ¿Qué contestas?"
+     },
+     "options": [
+      "Moi non plus !",
+      "Moi aussi !",
+      "J'adore !"
+     ],
+     "answer": "Moi non plus !",
+     "itemId": "fr-moi-non-plus",
+     "explanation": {
+      "en": "After a negative sentence, “me neither” = moi non plus.",
+      "bg": "След отрицателно изречение „и аз не“ = moi non plus.",
+      "de": "Nach einem verneinten Satz: „ich auch nicht“ = moi non plus.",
+      "es": "Tras una frase negativa, «yo tampoco» = moi non plus."
+     }
+    },
+    {
+     "type": "choose",
+     "prompt": {
+      "en": "Your French colleague says about the new manager: “J'aime bien Sophie.” What does she mean?",
+      "bg": "Френската ти колежка казва за новата шефка: „J'aime bien Sophie.“ Какво има предвид?",
+      "de": "Deine französische Kollegin sagt über die neue Chefin: „J'aime bien Sophie.“ Was meint sie?",
+      "es": "Tu compañera francesa dice de la nueva jefa: «J'aime bien Sophie.» ¿Qué quiere decir?"
+     },
+     "options": [
+      {
+       "en": "She likes her – Sophie seems nice",
+       "bg": "Харесва я – Софи изглежда симпатична",
+       "de": "Sie mag sie – Sophie ist sympathisch",
+       "es": "Le cae bien: Sophie parece maja"
+      },
+      {
+       "en": "She's in love with Sophie",
+       "bg": "Влюбена е в Софи",
+       "de": "Sie ist in Sophie verliebt",
+       "es": "Está enamorada de Sophie"
+      },
+      {
+       "en": "She doesn't like Sophie at all",
+       "bg": "Изобщо не харесва Софи",
+       "de": "Sie mag Sophie überhaupt nicht",
+       "es": "Sophie no le gusta nada"
+      }
+     ],
+     "answer": {
+      "en": "She likes her – Sophie seems nice",
+      "bg": "Харесва я – Софи изглежда симпатична",
+      "de": "Sie mag sie – Sophie ist sympathisch",
+      "es": "Le cae bien: Sophie parece maja"
+     },
+     "itemId": "fr-jaime-bien",
+     "explanation": {
+      "en": "With people, “bien” makes “aimer” friendly, not romantic.",
+      "bg": "При хора „bien“ прави „aimer“ приятелско, а не романтично.",
+      "de": "Bei Personen macht „bien“ aus „aimer“ etwas Freundschaftliches, nichts Romantisches.",
+      "es": "Con personas, «bien» hace que «aimer» sea amistoso, no romántico."
+     }
+    },
+    {
+     "type": "choose",
+     "prompt": {
+      "en": "In Montréal your colleagues invite you to “un 5 à 7” on Thursday. What is it?",
+      "bg": "В Монреал колегите те канят на „un 5 à 7“ в четвъртък. Какво е това?",
+      "de": "In Montréal laden dich die Kollegen am Donnerstag zu „un 5 à 7“ ein. Was ist das?",
+      "es": "En Montreal tus compañeros te invitan a «un 5 à 7» el jueves. ¿Qué es?"
+     },
+     "options": [
+      {
+       "en": "After-work drinks",
+       "bg": "Питие след работа",
+       "de": "Drinks nach der Arbeit",
+       "es": "Unas copas después del trabajo"
+      },
+      {
+       "en": "A meeting from 5 to 7 a.m.",
+       "bg": "Среща от 5 до 7 сутринта",
+       "de": "Ein Meeting von 5 bis 7 Uhr morgens",
+       "es": "Una reunión de 5 a 7 de la mañana"
+      },
+      {
+       "en": "A football match, 5 against 7",
+       "bg": "Футболен мач, петима срещу седем",
+       "de": "Ein Fußballspiel, fünf gegen sieben",
+       "es": "Un partido de fútbol, cinco contra siete"
+      }
+     ],
+     "answer": {
+      "en": "After-work drinks",
+      "bg": "Питие след работа",
+      "de": "Drinks nach der Arbeit",
+      "es": "Unas copas después del trabajo"
+     },
+     "itemId": "fr-un-afterwork"
+    },
+    {
+     "type": "order_words",
+     "sentence": "j'aime bien sortir avec des amis le vendredi soir",
+     "itemId": "fr-sortir-avec-des-amis",
+     "translation": {
+      "en": "I like going out with friends on Friday evenings",
+      "bg": "обичам да излизам с приятели в петък вечер",
+      "de": "ich gehe gern freitagabends mit Freunden aus",
+      "es": "me gusta salir con amigos los viernes por la noche"
+     }
+    }
+   ]
+  },
+  {
+   "id": "fr-a2-01",
+   "level": "A2",
+   "section": "core",
+   "title": {
+    "en": "Tu as passé un bon week-end ? – Talking about the past",
+    "bg": "Tu as passé un bon week-end ? – Разказ за миналото",
+    "de": "Tu as passé un bon week-end ? – Über Vergangenes sprechen",
+    "es": "Tu as passé un bon week-end ? – Hablar del pasado"
+   },
+   "description": {
+    "en": "Your first past tense: tell colleagues what you did at the weekend, ask how theirs went and say how your week was",
+    "bg": "Първото ти минало време: разкажи на колегите какво прави през уикенда, попитай как е минал техният и кажи каква седмица си имал",
+    "de": "Deine erste Vergangenheitsform: Kollegen erzählen, was du am Wochenende gemacht hast, nach ihrem fragen und sagen, wie deine Woche war",
+    "es": "Tu primer tiempo del pasado: contar a tus compañeros qué hiciste el fin de semana, preguntar por el suyo y decir qué tal tu semana"
+   },
+   "items": [
+    "fr-tu-as-passe-un-bon-week-end",
+    "fr-hier",
+    "fr-hier-soir",
+    "fr-samedi-dernier",
+    "fr-je-suis-alle",
+    "fr-jai-vu-un-film",
+    "fr-on-a-mange-au-resto",
+    "fr-je-nai-rien-fait",
+    "fr-cetait-super",
+    "fr-jai-eu-une-semaine-chargee"
+   ],
+   "grammar": [
+    "fr-g-passe-compose"
+   ],
+   "exercises": [
+    {
+     "type": "fill_blank",
+     "prompt": "Samedi dernier, je ___ allée à la plage avec ma sœur.",
+     "answer": "suis",
+     "options": [
+      "suis",
+      "ai",
+      "est"
+     ],
+     "itemId": "fr-je-suis-alle",
+     "explanation": {
+      "en": "aller takes être: je suis allé(e).",
+      "bg": "aller се спряга с être: je suis allé(e).",
+      "de": "aller bildet das Passé composé mit être: je suis allé(e).",
+      "es": "aller va con être: je suis allé(e)."
+     }
+    },
+    {
+     "type": "fill_blank",
+     "prompt": "Hier soir, on ___ mangé au resto avec des collègues.",
+     "answer": "a",
+     "options": [
+      "a",
+      "est",
+      "ont"
+     ],
+     "itemId": "fr-on-a-mange-au-resto",
+     "explanation": {
+      "en": "manger takes avoir, and “on” is conjugated like il: on a.",
+      "bg": "manger се спряга с avoir, а „on“ се спряга като il: on a.",
+      "de": "manger bildet das Passé composé mit avoir, und „on“ wird wie il konjugiert: on a.",
+      "es": "manger va con avoir, y «on» se conjuga como il: on a."
+     }
+    },
+    {
+     "type": "fill_blank",
+     "prompt": "Dimanche, j'ai ___ un très bon film.",
+     "answer": "vu",
+     "options": [
+      "vu",
+      "voir",
+      "vois"
+     ],
+     "itemId": "fr-jai-vu-un-film",
+     "explanation": {
+      "en": "voir → vu.",
+      "bg": "voir → vu.",
+      "de": "voir → vu.",
+      "es": "voir → vu."
+     }
+    },
+    {
+     "type": "fill_blank",
+     "prompt": "Ce week-end, je n'ai ___ fait de spécial.",
+     "answer": "rien",
+     "options": [
+      "rien",
+      "pas",
+      "jamais"
+     ],
+     "itemId": "fr-je-nai-rien-fait"
+    },
+    {
+     "type": "choose",
+     "prompt": {
+      "en": "Monday, 9 a.m., your manager asks: “Vous avez passé un bon week-end ?” Which answer fits best?",
+      "bg": "Понеделник, 9 сутринта, шефът ти пита: „Vous avez passé un bon week-end ?“ Кой отговор е най-подходящ?",
+      "de": "Montag, 9 Uhr, deine Chefin fragt: „Vous avez passé un bon week-end ?“ Welche Antwort passt am besten?",
+      "es": "Lunes, 9 de la mañana, tu jefe pregunta: «Vous avez passé un bon week-end ?» ¿Qué respuesta encaja mejor?"
+     },
+     "options": [
+      "Oui, très bien, merci ! Je suis allé à la montagne. Et vous ?",
+      "Oui, je vais aller à la montagne.",
+      "Non, je déteste le lundi."
+     ],
+     "answer": "Oui, très bien, merci ! Je suis allé à la montagne. Et vous ?",
+     "itemId": "fr-tu-as-passe-un-bon-week-end",
+     "explanation": {
+      "en": "Answer in the past, add one detail and ask back – that's small talk the French way.",
+      "bg": "Отговори в минало време, добави една подробност и попитай обратно – така се води лек разговор по френски.",
+      "de": "Antworte in der Vergangenheit, nenne ein Detail und frag zurück – so geht Smalltalk auf Französisch.",
+      "es": "Responde en pasado, añade un detalle y pregunta tú también: así es la charla informal a la francesa."
+     }
+    },
+    {
+     "type": "choose",
+     "prompt": {
+      "en": "A friend from Québec says about a concert: “C'était le fun !” How was it?",
+      "bg": "Приятел от Квебек казва за концерт: „C'était le fun !“ Как е било?",
+      "de": "Ein Freund aus Québec sagt über ein Konzert: „C'était le fun !“ Wie war es?",
+      "es": "Un amigo de Quebec dice de un concierto: «C'était le fun !» ¿Qué tal estuvo?"
+     },
+     "options": [
+      {
+       "en": "Great fun",
+       "bg": "Много забавно",
+       "de": "Richtig lustig, super",
+       "es": "Muy divertido"
+      },
+      {
+       "en": "Boring",
+       "bg": "Скучно",
+       "de": "Langweilig",
+       "es": "Aburrido"
+      },
+      {
+       "en": "Too loud",
+       "bg": "Твърде шумно",
+       "de": "Zu laut",
+       "es": "Demasiado ruidoso"
+      }
+     ],
+     "answer": {
+      "en": "Great fun",
+      "bg": "Много забавно",
+      "de": "Richtig lustig, super",
+      "es": "Muy divertido"
+     },
+     "itemId": "fr-cetait-super",
+     "explanation": {
+      "en": "France: c'était super · Belgium: c'était chouette · Québec: c'était le fun.",
+      "bg": "Франция: c'était super · Белгия: c'était chouette · Квебек: c'était le fun.",
+      "de": "Frankreich: c'était super · Belgien: c'était chouette · Québec: c'était le fun.",
+      "es": "Francia: c'était super · Bélgica: c'était chouette · Quebec: c'était le fun."
+     }
+    },
+    {
+     "type": "order_words",
+     "sentence": "samedi dernier je suis allé au cinéma avec des amis",
+     "itemId": "fr-samedi-dernier",
+     "translation": {
+      "en": "last Saturday I went to the cinema with friends",
+      "bg": "миналата събота отидох на кино с приятели",
+      "de": "letzten Samstag bin ich mit Freunden ins Kino gegangen",
+      "es": "el sábado pasado fui al cine con unos amigos"
+     }
+    }
+   ]
   }
  ],
  "phrasePacks": [
@@ -8135,6 +9084,281 @@
       "bg": "Няма защо! Приятна вечер и си сложете шапката – навън е кучешки студ!",
       "de": "Gern geschehen! Schönen Abend, und setzen Sie Ihre Mütze auf – draußen ist es eiskalt!",
       "es": "¡De nada! Buenas noches, y póngase el gorro: ¡hace un frío que pela!"
+     }
+    }
+   ]
+  },
+  {
+   "id": "fr-d-bordeaux",
+   "level": "A2",
+   "icon": "☕",
+   "title": {
+    "en": "Monday morning at the office in Bordeaux",
+    "bg": "Понеделник сутрин в офиса в Бордо",
+    "de": "Montagmorgen im Büro in Bordeaux",
+    "es": "Lunes por la mañana en la oficina de Burdeos"
+   },
+   "situation": {
+    "en": "You work for a company in Bordeaux. It's Monday, 9 a.m., and your colleague Léa is at the coffee machine with a paper bag from the bakery.",
+    "bg": "Работиш във фирма в Бордо. Понеделник е, 9 сутринта, а колежката ти Леа е до кафе машината с хартиен плик от пекарната.",
+    "de": "Du arbeitest bei einer Firma in Bordeaux. Es ist Montag, 9 Uhr, und deine Kollegin Léa steht mit einer Bäckertüte am Kaffeeautomaten.",
+    "es": "Trabajas en una empresa de Burdeos. Es lunes, las 9 de la mañana, y tu compañera Léa está junto a la máquina de café con una bolsa de la panadería."
+   },
+   "speakers": {
+    "lea": {
+     "name": "Léa",
+     "accessory": "beret"
+    },
+    "you": {
+     "name": "Toi",
+     "accessory": "beret"
+    }
+   },
+   "lines": [
+    {
+     "speaker": "lea",
+     "text": "Salut ! Alors, tu as passé un bon week-end ?",
+     "translations": {
+      "en": "Hi! So, did you have a good weekend?",
+      "bg": "Здрасти! Е, как мина уикендът?",
+      "de": "Hallo! Na, hattest du ein schönes Wochenende?",
+      "es": "¡Hola! Bueno, ¿qué tal el fin de semana?"
+     }
+    },
+    {
+     "speaker": "you",
+     "text": "",
+     "translations": {},
+     "choices": [
+      {
+       "text": "Oui, super ! Samedi, je suis allé à Arcachon.",
+       "correct": true,
+       "translations": {
+        "en": "Yes, great! On Saturday I went to Arcachon.",
+        "bg": "Да, супер! В събота ходих до Аркашон.",
+        "de": "Ja, super! Am Samstag war ich in Arcachon.",
+        "es": "¡Sí, genial! El sábado fui a Arcachon."
+       }
+      },
+      {
+       "text": "Oui, je vais aller à Arcachon.",
+       "correct": false,
+       "translations": {
+        "en": "Yes, I'm going to go to Arcachon.",
+        "bg": "Да, ще отида до Аркашон.",
+        "de": "Ja, ich werde nach Arcachon fahren.",
+        "es": "Sí, voy a ir a Arcachon."
+       },
+       "feedback": {
+        "en": "That's the future! The weekend is over – use the passé composé: je suis allé…",
+        "bg": "Това е бъдеще време! Уикендът мина – използвай passé composé: je suis allé…",
+        "de": "Das ist Zukunft! Das Wochenende ist vorbei – nimm das Passé composé: je suis allé…",
+        "es": "¡Eso es futuro! El fin de semana ya pasó: usa el passé composé: je suis allé…"
+       }
+      },
+      {
+       "text": "Je déteste le lundi.",
+       "correct": false,
+       "translations": {
+        "en": "I hate Mondays.",
+        "bg": "Мразя понеделниците.",
+        "de": "Ich hasse Montage.",
+        "es": "Odio los lunes."
+       },
+       "feedback": {
+        "en": "Very relatable, but Léa asked about your weekend!",
+        "bg": "Напълно разбираемо, но Леа пита за уикенда ти!",
+        "de": "Sehr verständlich, aber Léa hat nach deinem Wochenende gefragt!",
+        "es": "Muy comprensible, ¡pero Léa te ha preguntado por tu fin de semana!"
+       }
+      }
+     ]
+    },
+    {
+     "speaker": "lea",
+     "text": "Ah, sympa ! Il a fait beau ?",
+     "translations": {
+      "en": "Oh, nice! Was the weather good?",
+      "bg": "О, яко! Хубаво ли беше времето?",
+      "de": "Oh, schön! War das Wetter gut?",
+      "es": "¡Ah, qué bien! ¿Hizo buen tiempo?"
+     }
+    },
+    {
+     "speaker": "you",
+     "text": "",
+     "translations": {},
+     "choices": [
+      {
+       "text": "Oui, très beau. On a mangé des huîtres et on a vu la dune du Pilat.",
+       "correct": true,
+       "translations": {
+        "en": "Yes, really nice. We ate oysters and saw the Dune du Pilat.",
+        "bg": "Да, много хубаво. Ядохме стриди и видяхме дюната Пила.",
+        "de": "Ja, sehr schön. Wir haben Austern gegessen und die Dune du Pilat gesehen.",
+        "es": "Sí, muy bueno. Comimos ostras y vimos la duna de Pilat."
+       }
+      },
+      {
+       "text": "Il pleut.",
+       "correct": false,
+       "translations": {
+        "en": "It's raining.",
+        "bg": "Вали.",
+        "de": "Es regnet.",
+        "es": "Está lloviendo."
+       },
+       "feedback": {
+        "en": "That's the weather now. She's asking about Saturday – il a fait beau / il a plu.",
+        "bg": "Това е времето сега. Тя пита за събота – il a fait beau / il a plu.",
+        "de": "Das ist das Wetter jetzt. Sie fragt nach Samstag – il a fait beau / il a plu.",
+        "es": "Ese es el tiempo de ahora. Pregunta por el sábado: il a fait beau / il a plu."
+       }
+      },
+      {
+       "text": "Saignant, s'il vous plaît.",
+       "correct": false,
+       "translations": {
+        "en": "Rare, please.",
+        "bg": "Алангле, моля.",
+        "de": "Englisch (blutig), bitte.",
+        "es": "Poco hecho, por favor."
+       },
+       "feedback": {
+        "en": "Ha, that's for ordering a steak! Tell her about the weather.",
+        "bg": "Ха, това е за поръчка на пържола! Разкажи ѝ за времето.",
+        "de": "Ha, das sagt man beim Steak-Bestellen! Erzähl ihr vom Wetter.",
+        "es": "¡Ja, eso es para pedir un filete! Cuéntale qué tiempo hizo."
+       }
+      }
+     ]
+    },
+    {
+     "speaker": "lea",
+     "text": "Trop bien ! Moi, je n'ai rien fait de spécial. J'ai vu un film hier soir… Tiens, tu veux une chocolatine ?",
+     "translations": {
+      "en": "So cool! Me, I didn't do anything special. I watched a film last night… Here, do you want a chocolatine?",
+      "bg": "Супер! Аз не направих нищо особено. Гледах филм снощи… Ето, искаш ли шоколадов кроасан?",
+      "de": "Wie toll! Ich habe nichts Besonderes gemacht. Gestern Abend habe ich einen Film gesehen… Hier, willst du eine Chocolatine?",
+      "es": "¡Qué guay! Yo no hice nada especial. Anoche vi una película… Toma, ¿quieres una chocolatine?"
+     }
+    },
+    {
+     "speaker": "you",
+     "text": "",
+     "translations": {},
+     "choices": [
+      {
+       "text": "Avec plaisir, merci ! J'adore les chocolatines.",
+       "correct": true,
+       "translations": {
+        "en": "With pleasure, thanks! I love chocolatines.",
+        "bg": "С удоволствие, благодаря! Обожавам шоколадовите кроасани.",
+        "de": "Sehr gern, danke! Ich liebe Chocolatines.",
+        "es": "¡Con mucho gusto, gracias! Me encantan las chocolatines."
+       }
+      },
+      {
+       "text": "Une chocolatine ? Ça s'appelle un pain au chocolat !",
+       "correct": false,
+       "translations": {
+        "en": "A chocolatine? It's called a pain au chocolat!",
+        "bg": "Шоколадов кроасан „chocolatine“? Казва се „pain au chocolat“!",
+        "de": "Eine Chocolatine? Das heißt Pain au chocolat!",
+        "es": "¿Una chocolatine? ¡Se llama pain au chocolat!"
+       },
+       "feedback": {
+        "en": "Dangerous in Bordeaux! Here it's “chocolatine” – and people take it very seriously. 😄",
+        "bg": "Опасно в Бордо! Тук се казва „chocolatine“ – и хората го приемат много сериозно. 😄",
+        "de": "Gefährlich in Bordeaux! Hier heißt es „chocolatine“ – und das nimmt man sehr ernst. 😄",
+        "es": "¡Peligroso en Burdeos! Aquí se dice «chocolatine», y la gente se lo toma muy en serio. 😄"
+       }
+      },
+      {
+       "text": "Moi non plus.",
+       "correct": false,
+       "translations": {
+        "en": "Me neither.",
+        "bg": "И аз не.",
+        "de": "Ich auch nicht.",
+        "es": "Yo tampoco."
+       },
+       "feedback": {
+        "en": "“Moi non plus” answers a negative sentence. She's offering you something – accept or say no thanks.",
+        "bg": "„Moi non plus“ е отговор на отрицателно изречение. Тя ти предлага нещо – приеми или откажи учтиво.",
+        "de": "„Moi non plus“ antwortet auf einen verneinten Satz. Sie bietet dir etwas an – nimm an oder sag nein danke.",
+        "es": "«Moi non plus» responde a una frase negativa. Te está ofreciendo algo: acepta o di que no, gracias."
+       }
+      }
+     ]
+    },
+    {
+     "speaker": "lea",
+     "text": "Bon, la semaine va être chargée. On a une réunion avec le client à dix heures. Et jeudi, il y a un afterwork sur les quais. Tu viens ?",
+     "translations": {
+      "en": "Right, it's going to be a busy week. We have a meeting with the client at ten. And on Thursday there's an afterwork on the quays. Are you coming?",
+      "bg": "Добре, седмицата ще е натоварена. В десет имаме среща с клиента. А в четвъртък има афтъруърк на кея. Идваш ли?",
+      "de": "Gut, die Woche wird voll. Um zehn haben wir ein Meeting mit dem Kunden. Und am Donnerstag gibt es ein Afterwork an den Kais. Kommst du?",
+      "es": "Bueno, la semana va a ser intensa. Tenemos una reunión con el cliente a las diez. Y el jueves hay un afterwork en los muelles. ¿Vienes?"
+     }
+    },
+    {
+     "speaker": "you",
+     "text": "",
+     "translations": {},
+     "choices": [
+      {
+       "text": "Oui, avec plaisir ! J'aime bien les afterworks.",
+       "correct": true,
+       "translations": {
+        "en": "Yes, with pleasure! I like afterworks.",
+        "bg": "Да, с удоволствие! Харесвам афтъруърковете.",
+        "de": "Ja, gern! Ich mag Afterworks.",
+        "es": "¡Sí, con mucho gusto! Me gustan los afterworks."
+       }
+      },
+      {
+       "text": "Je suis allé à l'afterwork.",
+       "correct": false,
+       "translations": {
+        "en": "I went to the afterwork.",
+        "bg": "Ходих на афтъруърка.",
+        "de": "Ich bin zum Afterwork gegangen.",
+        "es": "Fui al afterwork."
+       },
+       "feedback": {
+        "en": "Thursday hasn't happened yet – no passé composé here! Just say yes or no.",
+        "bg": "Четвъртък още не е дошъл – тук не трябва passé composé! Просто кажи да или не.",
+        "de": "Der Donnerstag ist noch nicht vorbei – hier kein Passé composé! Sag einfach ja oder nein.",
+        "es": "El jueves todavía no ha llegado: ¡aquí no va el passé composé! Di simplemente sí o no."
+       }
+      },
+      {
+       "text": "Cordialement.",
+       "correct": false,
+       "translations": {
+        "en": "Kind regards.",
+        "bg": "С уважение.",
+        "de": "Mit freundlichen Grüßen.",
+        "es": "Un saludo cordial."
+       },
+       "feedback": {
+        "en": "That's how you end an email, not a chat at the coffee machine!",
+        "bg": "Така се завършва имейл, а не разговор до кафе машината!",
+        "de": "So beendet man eine E-Mail, kein Gespräch am Kaffeeautomaten!",
+        "es": "¡Así se termina un correo, no una charla junto a la máquina de café!"
+       }
+      }
+     ]
+    },
+    {
+     "speaker": "lea",
+     "text": "Génial ! Ça va être gavé bien. Allez, au boulot !",
+     "translations": {
+      "en": "Great! It's going to be really good. Right, back to work!",
+      "bg": "Супер! Ще бъде адски яко. Хайде, на работа!",
+      "de": "Super! Das wird voll gut. Also, an die Arbeit!",
+      "es": "¡Genial! Va a estar súper bien. ¡Venga, a trabajar!"
      }
     }
    ]
@@ -9528,6 +10752,27 @@
    ],
    "cultureNote": "fr-c-nice",
    "reading": "fr-r-nice"
+  },
+  {
+   "id": "fr-p-bordeaux",
+   "section": "core",
+   "name": "Bordeaux",
+   "country": "France",
+   "lat": 44.8378,
+   "lng": -0.5792,
+   "unlockAfterLesson": "fr-a2-01",
+   "description": {
+    "en": "Golden stone quays on the Garonne, the Miroir d'eau, world-famous wine and the city that says “chocolatine” – south-west France at its most elegant.",
+    "bg": "Кейове от златист камък на Гарона, Водното огледало, световноизвестно вино и градът, който казва „chocolatine“ – Югозападна Франция в най-елегантния ѝ вид.",
+    "de": "Kais aus goldenem Stein an der Garonne, der Miroir d'eau, weltberühmter Wein und die Stadt, die „chocolatine“ sagt – Südwestfrankreich von seiner elegantesten Seite.",
+    "es": "Muelles de piedra dorada junto al Garona, el Miroir d'eau, vinos famosos en todo el mundo y la ciudad que dice «chocolatine»: el suroeste de Francia en su versión más elegante."
+   },
+   "localItems": [
+    "fr-une-chocolatine",
+    "fr-gave",
+    "fr-une-poche"
+   ],
+   "cultureNote": "fr-c-bordeaux"
   }
  ]
 }
